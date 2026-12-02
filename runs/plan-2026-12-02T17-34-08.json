@@ -1,0 +1,582 @@
+{
+ "at": "2026-12-02T17:34:08.479Z",
+ "totalUsd": 0.6700000000000004,
+ "rows": [
+  {
+   "task": "gas-ethereum",
+   "rank": 1,
+   "miner": "4756 gas-publicnode-rpc",
+   "epoch": 102,
+   "score": 0.8567,
+   "quote": "expected a 402 challenge, got 503"
+  },
+  {
+   "task": "gas-ethereum",
+   "rank": 2,
+   "miner": "6194 truvian-onchain-truth",
+   "epoch": 102,
+   "score": 0.1149,
+   "quote": 0.01
+  },
+  {
+   "task": "gas-ethereum",
+   "rank": 3,
+   "miner": "3386 gas-etherscan-v2",
+   "epoch": 102,
+   "score": 0.0966,
+   "quote": "expected a 402 challenge, got 503"
+  },
+  {
+   "task": "gas-base",
+   "rank": 1,
+   "miner": "4756 gas-publicnode-rpc",
+   "epoch": 102,
+   "score": 0.8567,
+   "quote": "expected a 402 challenge, got 503"
+  },
+  {
+   "task": "gas-base",
+   "rank": 2,
+   "miner": "6194 truvian-onchain-truth",
+   "epoch": 102,
+   "score": 0.1149,
+   "quote": 0.01
+  },
+  {
+   "task": "gas-base",
+   "rank": 3,
+   "miner": "3386 gas-etherscan-v2",
+   "epoch": 102,
+   "score": 0.0966,
+   "quote": "expected a 402 challenge, got 503"
+  },
+  {
+   "task": "gas-arbitrum",
+   "rank": 1,
+   "miner": "4756 gas-publicnode-rpc",
+   "epoch": 102,
+   "score": 0.8567,
+   "quote": 0.01
+  },
+  {
+   "task": "gas-arbitrum",
+   "rank": 2,
+   "miner": "6194 truvian-onchain-truth",
+   "epoch": 102,
+   "score": 0.1149,
+   "quote": 0.01
+  },
+  {
+   "task": "gas-arbitrum",
+   "rank": 3,
+   "miner": "3386 gas-etherscan-v2",
+   "epoch": 102,
+   "score": 0.0966,
+   "quote": 0.01
+  },
+  {
+   "task": "gas-polygon",
+   "rank": 1,
+   "miner": "4756 gas-publicnode-rpc",
+   "epoch": 102,
+   "score": 0.8567,
+   "quote": 0.01
+  },
+  {
+   "task": "gas-polygon",
+   "rank": 2,
+   "miner": "6194 truvian-onchain-truth",
+   "epoch": 102,
+   "score": 0.1149,
+   "quote": 0.01
+  },
+  {
+   "task": "gas-polygon",
+   "rank": 3,
+   "miner": "3386 gas-etherscan-v2",
+   "epoch": 102,
+   "score": 0.0966,
+   "quote": "expected a 402 challenge, got 503"
+  },
+  {
+   "task": "price-btc",
+   "rank": 1,
+   "miner": "6282 0-zk-usd-price",
+   "epoch": 103,
+   "score": 0.998333,
+   "quote": 0.01
+  },
+  {
+   "task": "price-btc",
+   "rank": 2,
+   "miner": "193 cryptopulse-multisource-price",
+   "epoch": 103,
+   "score": 0.998333,
+   "quote": 0.01
+  },
+  {
+   "task": "price-btc",
+   "rank": 3,
+   "miner": "5406 finwire-crypto-price",
+   "epoch": 103,
+   "score": 0.996666,
+   "quote": 0.01
+  },
+  {
+   "task": "price-eth",
+   "rank": 1,
+   "miner": "6282 0-zk-usd-price",
+   "epoch": 103,
+   "score": 0.998333,
+   "quote": 0.01
+  },
+  {
+   "task": "price-eth",
+   "rank": 2,
+   "miner": "193 cryptopulse-multisource-price",
+   "epoch": 103,
+   "score": 0.998333,
+   "quote": 0.01
+  },
+  {
+   "task": "price-eth",
+   "rank": 3,
+   "miner": "5406 finwire-crypto-price",
+   "epoch": 103,
+   "score": 0.996666,
+   "quote": 0.01
+  },
+  {
+   "task": "price-sol",
+   "rank": 1,
+   "miner": "6282 0-zk-usd-price",
+   "epoch": 103,
+   "score": 0.998333,
+   "quote": 0.01
+  },
+  {
+   "task": "price-sol",
+   "rank": 2,
+   "miner": "193 cryptopulse-multisource-price",
+   "epoch": 103,
+   "score": 0.998333,
+   "quote": 0.01
+  },
+  {
+   "task": "price-sol",
+   "rank": 3,
+   "miner": "5406 finwire-crypto-price",
+   "epoch": 103,
+   "score": 0.996666,
+   "quote": 0.01
+  },
+  {
+   "task": "price-bnb",
+   "rank": 1,
+   "miner": "6282 0-zk-usd-price",
+   "epoch": 103,
+   "score": 0.998333,
+   "quote": 0.01
+  },
+  {
+   "task": "price-bnb",
+   "rank": 2,
+   "miner": "193 cryptopulse-multisource-price",
+   "epoch": 103,
+   "score": 0.998333,
+   "quote": 0.01
+  },
+  {
+   "task": "price-bnb",
+   "rank": 3,
+   "miner": "5406 finwire-crypto-price",
+   "epoch": 103,
+   "score": 0.996666,
+   "quote": 0.01
+  },
+  {
+   "task": "cve-2021-44228",
+   "rank": 1,
+   "miner": "6186 plumb",
+   "epoch": 102,
+   "score": 0.231166,
+   "quote": 0.01
+  },
+  {
+   "task": "cve-2021-44228",
+   "rank": 2,
+   "miner": "6227 nightshift-cve",
+   "epoch": 102,
+   "score": 0.130533,
+   "quote": 0.01
+  },
+  {
+   "task": "cve-2021-44228",
+   "rank": 3,
+   "miner": "5021 zk-cvss",
+   "epoch": 102,
+   "score": 0.1297,
+   "quote": 0.01
+  },
+  {
+   "task": "cve-2014-0160",
+   "rank": 1,
+   "miner": "6186 plumb",
+   "epoch": 102,
+   "score": 0.231166,
+   "quote": 0.01
+  },
+  {
+   "task": "cve-2014-0160",
+   "rank": 2,
+   "miner": "6227 nightshift-cve",
+   "epoch": 102,
+   "score": 0.130533,
+   "quote": 0.01
+  },
+  {
+   "task": "cve-2014-0160",
+   "rank": 3,
+   "miner": "5021 zk-cvss",
+   "epoch": 102,
+   "score": 0.1297,
+   "quote": 0.01
+  },
+  {
+   "task": "cve-2023-4863",
+   "rank": 1,
+   "miner": "6186 plumb",
+   "epoch": 102,
+   "score": 0.231166,
+   "quote": 0.01
+  },
+  {
+   "task": "cve-2023-4863",
+   "rank": 2,
+   "miner": "6227 nightshift-cve",
+   "epoch": 102,
+   "score": 0.130533,
+   "quote": 0.01
+  },
+  {
+   "task": "cve-2023-4863",
+   "rank": 3,
+   "miner": "5021 zk-cvss",
+   "epoch": 102,
+   "score": 0.1297,
+   "quote": 0.01
+  },
+  {
+   "task": "cve-2024-3094",
+   "rank": 1,
+   "miner": "6186 plumb",
+   "epoch": 102,
+   "score": 0.231166,
+   "quote": 0.01
+  },
+  {
+   "task": "cve-2024-3094",
+   "rank": 2,
+   "miner": "6227 nightshift-cve",
+   "epoch": 102,
+   "score": 0.130533,
+   "quote": 0.01
+  },
+  {
+   "task": "cve-2024-3094",
+   "rank": 3,
+   "miner": "5021 zk-cvss",
+   "epoch": 102,
+   "score": 0.1297,
+   "quote": 0.01
+  },
+  {
+   "task": "sanctions-garantex-europe",
+   "rank": 1,
+   "miner": "6209 cachet-sanctions",
+   "epoch": 102,
+   "score": 0.8071,
+   "quote": 0.01
+  },
+  {
+   "task": "sanctions-garantex-europe",
+   "rank": 2,
+   "miner": "4860 zk-sanctions",
+   "epoch": 102,
+   "score": 0.7209,
+   "quote": 0.01
+  },
+  {
+   "task": "sanctions-garantex-europe",
+   "rank": 3,
+   "miner": "5241 zk-sanction",
+   "epoch": 102,
+   "score": 0.5143,
+   "quote": 0.01
+  },
+  {
+   "task": "sanctions-lazarus",
+   "rank": 1,
+   "miner": "6209 cachet-sanctions",
+   "epoch": 102,
+   "score": 0.8071,
+   "quote": 0.01
+  },
+  {
+   "task": "sanctions-lazarus",
+   "rank": 2,
+   "miner": "4860 zk-sanctions",
+   "epoch": 102,
+   "score": 0.7209,
+   "quote": 0.01
+  },
+  {
+   "task": "sanctions-lazarus",
+   "rank": 3,
+   "miner": "5241 zk-sanction",
+   "epoch": 102,
+   "score": 0.5143,
+   "quote": 0.01
+  },
+  {
+   "task": "sanctions-grinex",
+   "rank": 1,
+   "miner": "6209 cachet-sanctions",
+   "epoch": 102,
+   "score": 0.8071,
+   "quote": 0.01
+  },
+  {
+   "task": "sanctions-grinex",
+   "rank": 2,
+   "miner": "4860 zk-sanctions",
+   "epoch": 102,
+   "score": 0.7209,
+   "quote": 0.01
+  },
+  {
+   "task": "sanctions-grinex",
+   "rank": 3,
+   "miner": "5241 zk-sanction",
+   "epoch": 102,
+   "score": 0.5143,
+   "quote": 0.01
+  },
+  {
+   "task": "sanctions-nvidia",
+   "rank": 1,
+   "miner": "6209 cachet-sanctions",
+   "epoch": 102,
+   "score": 0.8071,
+   "quote": 0.01
+  },
+  {
+   "task": "sanctions-nvidia",
+   "rank": 2,
+   "miner": "4860 zk-sanctions",
+   "epoch": 102,
+   "score": 0.7209,
+   "quote": 0.01
+  },
+  {
+   "task": "sanctions-nvidia",
+   "rank": 3,
+   "miner": "5241 zk-sanction",
+   "epoch": 102,
+   "score": 0.5143,
+   "quote": 0.01
+  },
+  {
+   "task": "supply-usdc",
+   "rank": 1,
+   "miner": "4865 por-attest",
+   "epoch": 102,
+   "score": 0.9977,
+   "quote": 0.01
+  },
+  {
+   "task": "supply-usdc",
+   "rank": 2,
+   "miner": "6319 noema-economic-object",
+   "epoch": 102,
+   "score": 0.9934,
+   "quote": 0.01
+  },
+  {
+   "task": "supply-usdc",
+   "rank": 3,
+   "miner": "4955 zk-supply-guard",
+   "epoch": 102,
+   "score": 0.9711,
+   "quote": 0.01
+  },
+  {
+   "task": "supply-usdt",
+   "rank": 1,
+   "miner": "4865 por-attest",
+   "epoch": 102,
+   "score": 0.9977,
+   "quote": 0.01
+  },
+  {
+   "task": "supply-usdt",
+   "rank": 2,
+   "miner": "6319 noema-economic-object",
+   "epoch": 102,
+   "score": 0.9934,
+   "quote": 0.01
+  },
+  {
+   "task": "supply-usdt",
+   "rank": 3,
+   "miner": "4955 zk-supply-guard",
+   "epoch": 102,
+   "score": 0.9711,
+   "quote": 0.01
+  },
+  {
+   "task": "supply-ustb",
+   "rank": 1,
+   "miner": "4865 por-attest",
+   "epoch": 102,
+   "score": 0.9977,
+   "quote": 0.01
+  },
+  {
+   "task": "supply-ustb",
+   "rank": 2,
+   "miner": "6319 noema-economic-object",
+   "epoch": 102,
+   "score": 0.9934,
+   "quote": 0.01
+  },
+  {
+   "task": "supply-ustb",
+   "rank": 3,
+   "miner": "4955 zk-supply-guard",
+   "epoch": 102,
+   "score": 0.9711,
+   "quote": 0.01
+  },
+  {
+   "task": "fx-eur",
+   "rank": 1,
+   "miner": "6285 0-fxmix-fawaz",
+   "epoch": 103,
+   "score": 0.99,
+   "quote": 0.01
+  },
+  {
+   "task": "fx-eur",
+   "rank": 2,
+   "miner": "1402 fx-fawaz",
+   "epoch": 103,
+   "score": 0.99,
+   "quote": 0.01
+  },
+  {
+   "task": "fx-eur",
+   "rank": 3,
+   "miner": "5291 gauge-observed",
+   "epoch": 103,
+   "score": 0.99,
+   "quote": 0.01
+  },
+  {
+   "task": "fx-cad",
+   "rank": 1,
+   "miner": "6280 0-verifywire-fx-now",
+   "epoch": 103,
+   "score": 1,
+   "quote": 0.01
+  },
+  {
+   "task": "fx-cad",
+   "rank": 2,
+   "miner": "6255 a1-preflight",
+   "epoch": 103,
+   "score": 1,
+   "quote": 0.01
+  },
+  {
+   "task": "fx-cad",
+   "rank": 3,
+   "miner": "4961 atlas-telegraph",
+   "epoch": 103,
+   "score": 1,
+   "quote": 0.01
+  },
+  {
+   "task": "weather-london",
+   "rank": 1,
+   "miner": "6295 0-zk-airtemp",
+   "epoch": 103,
+   "score": 0.95,
+   "quote": 0.01
+  },
+  {
+   "task": "weather-london",
+   "rank": 2,
+   "miner": "5057 zk-airtemp",
+   "epoch": 103,
+   "score": 0.95,
+   "quote": 0.01
+  },
+  {
+   "task": "weather-london",
+   "rank": 3,
+   "miner": "6126 livecert",
+   "epoch": 103,
+   "score": 0.925,
+   "quote": 0.01
+  },
+  {
+   "task": "weather-tokyo",
+   "rank": 1,
+   "miner": "6295 0-zk-airtemp",
+   "epoch": 103,
+   "score": 0.95,
+   "quote": 0.01
+  },
+  {
+   "task": "weather-tokyo",
+   "rank": 2,
+   "miner": "5057 zk-airtemp",
+   "epoch": 103,
+   "score": 0.95,
+   "quote": 0.01
+  },
+  {
+   "task": "weather-tokyo",
+   "rank": 3,
+   "miner": "6126 livecert",
+   "epoch": 103,
+   "score": 0.925,
+   "quote": 0.01
+  },
+  {
+   "task": "weather-lagos",
+   "rank": 1,
+   "miner": "6295 0-zk-airtemp",
+   "epoch": 103,
+   "score": 0.95,
+   "quote": 0.01
+  },
+  {
+   "task": "weather-lagos",
+   "rank": 2,
+   "miner": "5057 zk-airtemp",
+   "epoch": 103,
+   "score": 0.95,
+   "quote": 0.01
+  },
+  {
+   "task": "weather-lagos",
+   "rank": 3,
+   "miner": "6126 livecert",
+   "epoch": 103,
+   "score": 0.925,
+   "quote": 0.01
+  }
+ ]
+}

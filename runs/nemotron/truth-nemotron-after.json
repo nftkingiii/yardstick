@@ -1,0 +1,428 @@
+{
+ "gas-ethereum": {
+  "ok": true,
+  "at": "2026-12-02T17:54:14.579Z",
+  "sources": [
+   {
+    "name": "eth_gasPrice ethereum-rpc.publicnode.com",
+    "url": "https://ethereum-rpc.publicnode.com",
+    "value": 0.073547894
+   },
+   {
+    "name": "eth_gasPrice eth.drpc.org",
+    "url": "https://eth.drpc.org",
+    "value": 0.073547894
+   },
+   {
+    "name": "eth_gasPrice ethereum.publicnode.com",
+    "url": "https://ethereum.publicnode.com",
+    "value": 0.073547894
+   }
+  ],
+  "lo": 0.034773947,
+  "hi": 0.112321841
+ },
+ "gas-base": {
+  "ok": true,
+  "at": "2026-12-02T17:54:20.910Z",
+  "sources": [
+   {
+    "name": "eth_gasPrice mainnet.base.org",
+    "url": "https://mainnet.base.org",
+    "value": 0.006
+   },
+   {
+    "name": "eth_gasPrice base-rpc.publicnode.com",
+    "url": "https://base-rpc.publicnode.com",
+    "value": 0.006
+   },
+   {
+    "name": "eth_gasPrice 1rpc.io",
+    "url": "https://1rpc.io/base",
+    "value": 0.006
+   }
+  ],
+  "lo": 0.001,
+  "hi": 0.011000000000000001
+ },
+ "gas-arbitrum": {
+  "ok": true,
+  "at": "2026-12-02T17:54:25.128Z",
+  "sources": [
+   {
+    "name": "eth_gasPrice arb1.arbitrum.io",
+    "url": "https://arb1.arbitrum.io/rpc",
+    "value": 0.020002
+   },
+   {
+    "name": "eth_gasPrice arbitrum-one-rpc.publicnode.com",
+    "url": "https://arbitrum-one-rpc.publicnode.com",
+    "value": 0.020002
+   },
+   {
+    "name": "eth_gasPrice 1rpc.io",
+    "url": "https://1rpc.io/arb",
+    "value": 0.020002
+   }
+  ],
+  "lo": 0.008001,
+  "hi": 0.032003
+ },
+ "gas-polygon": {
+  "ok": true,
+  "at": "2026-12-02T17:54:25.922Z",
+  "sources": [
+   {
+    "name": "eth_gasPrice polygon-bor-rpc.publicnode.com",
+    "url": "https://polygon-bor-rpc.publicnode.com",
+    "value": 277.244689872
+   },
+   {
+    "name": "eth_gasPrice 1rpc.io",
+    "url": "https://1rpc.io/matic",
+    "value": 278.215863829
+   }
+  ],
+  "lo": 138.62034493599998,
+  "hi": 417.3257957435
+ },
+ "price-btc": {
+  "ok": true,
+  "at": "2026-12-02T17:54:29.624Z",
+  "sources": [
+   {
+    "name": "CoinGecko simple/price",
+    "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd",
+    "value": 59491
+   },
+   {
+    "name": "Coinpaprika tickers",
+    "url": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+    "value": 59449.105638739275
+   }
+  ],
+  "lo": 58854.61458235188,
+  "hi": 60085.91
+ },
+ "price-eth": {
+  "ok": true,
+  "at": "2026-12-02T17:54:32.266Z",
+  "sources": [
+   {
+    "name": "CoinGecko simple/price",
+    "url": "https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd",
+    "value": 1667.32
+   },
+   {
+    "name": "Coinpaprika tickers",
+    "url": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
+    "value": 1667.1864691979792
+   }
+  ],
+  "lo": 1650.5146045059994,
+  "hi": 1683.9932
+ },
+ "price-sol": {
+  "ok": true,
+  "at": "2026-12-02T17:54:32.501Z",
+  "sources": [
+   {
+    "name": "CoinGecko simple/price",
+    "url": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd",
+    "value": 72.1
+   },
+   {
+    "name": "Coinpaprika tickers",
+    "url": "https://api.coinpaprika.com/v1/tickers/sol-solana",
+    "value": 72.10372130981828
+   }
+  ],
+  "lo": 71.37899999999999,
+  "hi": 72.82475852291647
+ },
+ "price-bnb": {
+  "ok": true,
+  "at": "2026-12-02T17:54:32.749Z",
+  "sources": [
+   {
+    "name": "CoinGecko simple/price",
+    "url": "https://api.coingecko.com/api/v3/simple/price?ids=binancecoin&vs_currencies=usd",
+    "value": 563.57
+   },
+   {
+    "name": "Coinpaprika tickers",
+    "url": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
+    "value": 563.7053909548364
+   }
+  ],
+  "lo": 557.9343,
+  "hi": 569.3424448643848
+ },
+ "cve-2021-44228": {
+  "ok": false,
+  "at": "2026-12-02T17:54:33.057Z",
+  "sources": [
+   {
+    "name": "NVD CVE API 2.0",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2021-44228",
+    "value": null,
+    "error": "fetch failed"
+   }
+  ]
+ },
+ "cve-2014-0160": {
+  "ok": true,
+  "at": "2026-12-02T17:54:33.489Z",
+  "sources": [
+   {
+    "name": "NVD CVE API 2.0 (primary CVSS v3)",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2014-0160",
+    "value": 7.5
+   }
+  ],
+  "lo": 7.45,
+  "hi": 7.55,
+  "alternates": []
+ },
+ "cve-2023-4863": {
+  "ok": true,
+  "at": "2026-12-02T17:54:34.527Z",
+  "sources": [
+   {
+    "name": "NVD CVE API 2.0 (primary CVSS v3)",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-4863",
+    "value": 8.8
+   }
+  ],
+  "lo": 8.75,
+  "hi": 8.850000000000001,
+  "alternates": []
+ },
+ "cve-2024-3094": {
+  "ok": true,
+  "at": "2026-12-02T17:54:34.864Z",
+  "sources": [
+   {
+    "name": "NVD CVE API 2.0 (primary CVSS v3)",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2024-3094",
+    "value": 10
+   }
+  ],
+  "lo": 9.95,
+  "hi": 10.05,
+  "alternates": []
+ },
+ "sanctions-garantex-europe": {
+  "ok": true,
+  "at": "2026-12-02T17:54:35.192Z",
+  "sources": [
+   {
+    "name": "OFAC sdn.csv + alt.csv",
+    "url": "https://www.treasury.gov/ofac/downloads/sdn.csv",
+    "value": true
+   }
+  ],
+  "expected": true,
+  "entry": "36025 GARANTEX EUROPE OU"
+ },
+ "sanctions-lazarus": {
+  "ok": true,
+  "at": "2026-12-02T17:55:11.847Z",
+  "sources": [
+   {
+    "name": "OFAC sdn.csv + alt.csv",
+    "url": "https://www.treasury.gov/ofac/downloads/sdn.csv",
+    "value": true
+   }
+  ],
+  "expected": true,
+  "entry": "27307 LAZARUS GROUP"
+ },
+ "sanctions-grinex": {
+  "ok": true,
+  "at": "2026-12-02T17:55:11.848Z",
+  "sources": [
+   {
+    "name": "OFAC sdn.csv + alt.csv",
+    "url": "https://www.treasury.gov/ofac/downloads/sdn.csv",
+    "value": true
+   }
+  ],
+  "expected": true,
+  "entry": "55045 GRINEX"
+ },
+ "sanctions-nvidia": {
+  "ok": true,
+  "at": "2026-12-02T17:55:11.848Z",
+  "sources": [
+   {
+    "name": "OFAC sdn.csv + alt.csv",
+    "url": "https://www.treasury.gov/ofac/downloads/sdn.csv",
+    "value": false
+   }
+  ],
+  "expected": false
+ },
+ "supply-usdc": {
+  "ok": true,
+  "at": "2026-12-02T17:55:11.909Z",
+  "sources": [
+   {
+    "name": "totalSupply ethereum-rpc.publicnode.com",
+    "url": "https://ethereum-rpc.publicnode.com",
+    "value": 45013619912.02707
+   },
+   {
+    "name": "totalSupply eth.drpc.org",
+    "url": "https://eth.drpc.org",
+    "value": 45013619912.02707
+   },
+   {
+    "name": "totalSupply ethereum.publicnode.com",
+    "url": "https://ethereum.publicnode.com",
+    "value": 45013619912.02707
+   }
+  ],
+  "lo": 44968606292.11504,
+  "hi": 45058633531.939095
+ },
+ "supply-usdt": {
+  "ok": true,
+  "at": "2026-12-02T17:55:13.432Z",
+  "sources": [
+   {
+    "name": "totalSupply ethereum-rpc.publicnode.com",
+    "url": "https://ethereum-rpc.publicnode.com",
+    "value": 80281676136.94473
+   },
+   {
+    "name": "totalSupply eth.drpc.org",
+    "url": "https://eth.drpc.org",
+    "value": null,
+    "error": "rpc eth_call gave no hex result"
+   },
+   {
+    "name": "totalSupply ethereum.publicnode.com",
+    "url": "https://ethereum.publicnode.com",
+    "value": 80281676136.94473
+   }
+  ],
+  "lo": 80201394460.80779,
+  "hi": 80361957813.08167
+ },
+ "supply-ustb": {
+  "ok": true,
+  "at": "2026-12-02T17:55:18.543Z",
+  "sources": [
+   {
+    "name": "totalSupply ethereum-rpc.publicnode.com",
+    "url": "https://ethereum-rpc.publicnode.com",
+    "value": 40267143.910306
+   },
+   {
+    "name": "totalSupply eth.drpc.org",
+    "url": "https://eth.drpc.org",
+    "value": 40267143.910306
+   },
+   {
+    "name": "totalSupply ethereum.publicnode.com",
+    "url": "https://ethereum.publicnode.com",
+    "value": 40267143.910306
+   }
+  ],
+  "lo": 40226876.766395696,
+  "hi": 40307411.0542163
+ },
+ "fx-eur": {
+  "ok": true,
+  "at": "2026-12-02T17:55:21.338Z",
+  "sources": [
+   {
+    "name": "Frankfurter (ECB reference)",
+    "url": "https://api.frankfurter.app/latest?from=USD&to=EUR",
+    "value": 0.92115
+   },
+   {
+    "name": "open.er-api.com",
+    "url": "https://open.er-api.com/v6/latest/USD",
+    "value": 0.919351
+   }
+  ],
+  "lo": 0.91015749,
+  "hi": 0.9303615000000001,
+  "note": "EUR per 1 USD; the inverse (USD per EUR) is also accepted because the intent does not fix the quote direction"
+ },
+ "fx-cad": {
+  "ok": true,
+  "at": "2026-12-02T17:55:25.842Z",
+  "sources": [
+   {
+    "name": "Frankfurter (ECB reference)",
+    "url": "https://api.frankfurter.app/latest?from=USD&to=CAD",
+    "value": 1.4257
+   },
+   {
+    "name": "open.er-api.com",
+    "url": "https://open.er-api.com/v6/latest/USD",
+    "value": 1.426232
+   }
+  ],
+  "lo": 1.411443,
+  "hi": 1.44049432,
+  "note": "CAD per 1 USD; the inverse (USD per CAD) is also accepted because the intent does not fix the quote direction"
+ },
+ "weather-london": {
+  "ok": true,
+  "at": "2026-12-02T17:55:26.208Z",
+  "sources": [
+   {
+    "name": "Open-Meteo current",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=51.5072&longitude=-0.1276&current=temperature_2m",
+    "value": 10.3
+   },
+   {
+    "name": "MET Norway locationforecast (nearest hour)",
+    "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=51.5072&lon=-0.1276",
+    "value": 9.5
+   }
+  ],
+  "lo": 7.5,
+  "hi": 12.3
+ },
+ "weather-tokyo": {
+  "ok": true,
+  "at": "2026-12-02T17:55:27.339Z",
+  "sources": [
+   {
+    "name": "Open-Meteo current",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=35.6762&longitude=139.6503&current=temperature_2m",
+    "value": 10.7
+   },
+   {
+    "name": "MET Norway locationforecast (nearest hour)",
+    "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=35.6762&lon=139.6503",
+    "value": 9.8
+   }
+  ],
+  "lo": 7.800000000000001,
+  "hi": 12.7
+ },
+ "weather-lagos": {
+  "ok": true,
+  "at": "2026-12-02T17:55:27.580Z",
+  "sources": [
+   {
+    "name": "Open-Meteo current",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=6.5244&longitude=3.3792&current=temperature_2m",
+    "value": 28.2
+   },
+   {
+    "name": "MET Norway locationforecast (nearest hour)",
+    "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=6.5244&lon=3.3792",
+    "value": 28.1
+   }
+  ],
+  "lo": 26.1,
+  "hi": 30.2
+ }
+}

@@ -1,0 +1,123 @@
+wallet 0xd2A44aae0251330302FCd8F47fd071de86bBEaE0; committed so far $0 of $0.8
+gas-ethereum             telegraph-r1 4756 expected a 402 challenge, got 503
+gas-ethereum             telegraph-r2 6194 {"chain":"ethereum","gas_price_gwei":0.159482699,"transfer_fee_usd":null,"as_of":"2026-12-02T17:34:23.000Z"}
+gas-ethereum             telegraph-r3 3386 expected a 402 challenge, got 503
+gas-base                 telegraph-r1 4756 {"chain":"ethereum","gas_price_gwei":null,"transfer_fee_usd":null,"as_of":null}
+gas-base                 telegraph-r2 6194 {"chain":"base","gas_price_gwei":0.006,"transfer_fee_usd":null,"as_of":"2026-12-02T17:34:47.000Z"}
+gas-base                 telegraph-r3 3386 {"message":"NOTOK","result":"Missing or unsupported chainid parameter (required for v2 api), please see https:
+gas-arbitrum             telegraph-r1 4756 {"chain":"ethereum","gas_price_gwei":null,"transfer_fee_usd":null,"as_of":null}
+gas-arbitrum             telegraph-r2 6194 {"chain":"arbitrum","gas_price_gwei":0.020002,"transfer_fee_usd":null,"as_of":"2026-12-02T17:35:19.000Z"}
+gas-arbitrum             telegraph-r3 3386 {"message":"NOTOK","result":"Missing or unsupported chainid parameter (required for v2 api), please see https:
+gas-polygon              telegraph-r1 4756 expected a 402 challenge, got 503
+gas-polygon              telegraph-r2 6194 {"chain":"polygon","gas_price_gwei":279.68096012,"transfer_fee_usd":null,"as_of":"2026-12-02T17:35:58.000Z"}
+gas-polygon              telegraph-r3 3386 expected a 402 challenge, got 503
+price-btc                telegraph-r1 6282 {"price_usd":59489.8}
+price-btc                telegraph-r2 193 {"price_usd":59489.162500000006}
+price-btc                telegraph-r3 5406 {"price_usd":59486.8}
+price-eth                telegraph-r1 6282 {"price_usd":1667.66}
+price-eth                telegraph-r2 193 {"price_usd":1667.5825}
+price-eth                telegraph-r3 5406 {"price_usd":1667.66}
+price-sol                telegraph-r1 6282 {"price_usd":72.25}
+price-sol                telegraph-r2 193 {"price_usd":72.25141515}
+price-sol                telegraph-r3 5406 {"price_usd":72.25}
+price-bnb                telegraph-r1 6282 {"price_usd":563.58}
+price-bnb                telegraph-r2 193 {"price_usd":563.7360769190166}
+price-bnb                telegraph-r3 5406 {"price_usd":563.58}
+cve-2021-44228           telegraph-r1 6186 {"cve_id":null,"cvss_score":10,"severity":null,"description":null,"published":null,"references":null}
+cve-2021-44228           telegraph-r2 6227 {"cve_id":"CVE-2021-44228","cvss_score":10,"severity":"CRITICAL","description":"Apache Log4j2 2.0-beta9 throug
+cve-2021-44228           telegraph-r3 5021 {"cve_id":null,"cvss_score":10,"severity":null,"description":null,"published":null,"references":null}
+cve-2014-0160            telegraph-r1 6186 {"cve_id":null,"cvss_score":7.5,"severity":null,"description":null,"published":null,"references":null}
+cve-2014-0160            telegraph-r2 6227 {"cve_id":"CVE-2014-0160","cvss_score":7.5,"severity":"HIGH","description":"The (1) TLS and (2) DTLS implement
+cve-2014-0160            telegraph-r3 5021 {"cve_id":null,"cvss_score":7.5,"severity":null,"description":null,"published":null,"references":null}
+cve-2023-4863            telegraph-r1 6186 {"cve_id":null,"cvss_score":8.8,"severity":null,"description":null,"published":null,"references":null}
+cve-2023-4863            telegraph-r2 6227 {"cve_id":"CVE-2023-4863","cvss_score":8.8,"severity":"HIGH","description":"Heap buffer overflow in libwebp in
+cve-2023-4863            telegraph-r3 5021 {"cve_id":"CVE-2023-4863","cvss_score":8.8,"severity":"HIGH","description":"Heap buffer overflow in libwebp in
+cve-2024-3094            telegraph-r1 6186 {"cve_id":null,"cvss_score":10,"severity":null,"description":null,"published":null,"references":null}
+cve-2024-3094            telegraph-r2 6227 {"cve_id":"CVE-2024-3094","cvss_score":10,"severity":"CRITICAL","description":"Malicious code was discovered i
+cve-2024-3094            telegraph-r3 5021 {"cve_id":null,"cvss_score":10,"severity":null,"description":null,"published":null,"references":null}
+sanctions-garantex-europe telegraph-r1 6209 {"name":"Garantex Europe OU","matched":true,"matches":["GARANTEX EUROPE OU | OFAC SDN entry 36025 | programme 
+sanctions-garantex-europe telegraph-r2 4860 {"name":null,"matched":null,"matches":null,"lists":null,"match_score":1}
+sanctions-garantex-europe telegraph-r3 5241 {"confidence":0,"error":{"code":"source_changed","message":"An official list has changed; recompilation is req
+sanctions-lazarus        telegraph-r1 6209 {"name":"Lazarus Group","matched":true,"matches":["LAZARUS GROUP | OFAC SDN entry 27307 | programme DPRK3 | ht
+sanctions-lazarus        telegraph-r2 4860 {"name":null,"matched":null,"matches":null,"lists":null,"match_score":1}
+sanctions-lazarus        telegraph-r3 5241 {"confidence":0,"error":{"code":"source_changed","message":"An official list has changed; recompilation is req
+sanctions-grinex         telegraph-r1 6209 paid ask failed: The operation was aborted due to timeout
+sanctions-grinex         telegraph-r2 4860 paid ask failed: The operation was aborted due to timeout
+sanctions-grinex         telegraph-r3 5241 {"confidence":0,"error":{"code":"source_changed","message":"An official list has changed; recompilation is req
+sanctions-nvidia         telegraph-r1 6209 fetch failed
+sanctions-nvidia         telegraph-r2 4860 fetch failed
+sanctions-nvidia         telegraph-r3 5241 fetch failed
+supply-usdc              telegraph-r1 4865 fetch failed
+supply-usdc              telegraph-r2 6319 fetch failed
+supply-usdc              telegraph-r3 4955 fetch failed
+supply-usdt              telegraph-r1 4865 fetch failed
+supply-usdt              telegraph-r2 6319 fetch failed
+supply-usdt              telegraph-r3 4955 fetch failed
+supply-ustb              telegraph-r1 4865 fetch failed
+supply-ustb              telegraph-r2 6319 fetch failed
+supply-ustb              telegraph-r3 4955 fetch failed
+fx-eur                   telegraph-r1 6285 {"rate":0.9207413}
+fx-eur                   telegraph-r2 1402 {"rate":1.0860814}
+fx-eur                   telegraph-r3 5291 {"rate":0.920946}
+fx-cad                   telegraph-r1 6280 {"rate":0.7014279253085223}
+fx-cad                   telegraph-r2 6255 {"rate":1.42566322770818}
+fx-cad                   telegraph-r3 4961 {"rate":1.4257}
+weather-london           telegraph-r1 6295 {"temperature_c":11}
+weather-london           telegraph-r2 5057 {"temperature_c":11}
+weather-london           telegraph-r3 6126 {"temperature_c":11}
+weather-tokyo            telegraph-r1 6295 {"temperature_c":13}
+weather-tokyo            telegraph-r2 5057 {"temperature_c":13}
+weather-tokyo            telegraph-r3 6126 {"temperature_c":13}
+weather-lagos            telegraph-r1 6295 paid ask failed: The operation was aborted due to timeout
+weather-lagos            telegraph-r2 5057 paid ask failed: The operation was aborted due to timeout
+weather-lagos            telegraph-r3 6126 {"temperature_c":28.5}
+ledger before {"available":7.23,"charged":27.71,"unbilled":0.06} after {"error":"fetch failed"}; committed $0.56 of $0.8
+# Yardstick scorecard
+
+Generated 2026-12-02T17:47:01.153Z from run(s) telegraph 2026-12-02T17:47:00.794Z.
+
+Providers:
+- **telegraph-r1**: Telegraph rank-1 miner for the intent (live ranking, latest epoch), paid in test USDC via escrow (Sepolia)
+- **telegraph-r2**: Telegraph rank-2 miner for the intent (live ranking, latest epoch), paid in test USDC via escrow (Sepolia)
+- **telegraph-r3**: Telegraph rank-3 miner for the intent (live ranking, latest epoch), paid in test USDC via escrow (Sepolia)
+- **telegraph-routed**: Ranks 1-3 in order, first answer that passes the usability check (Kiosk routing); pays for every answer bought
+
+## Overall
+
+| Provider | Tasks | Usable | Correct | Fulfilled (usable and correct) | Spend | Cost per fulfilled task | Latency p50 / p90 | Tokens |
+|---|---|---|---|---|---|---|---|---|
+| telegraph-r1 | 24 | 10 (42%) | 11 (46%) | 7 (29%) | $0.1800 | $0.0257 | 19.4 s / 66.6 s | - |
+| telegraph-r2 | 24 | 16 (67%) | 13 (54%) | 13 (54%) | $0.2000 | $0.0154 | 13.2 s / 67.9 s | - |
+| telegraph-r3 | 24 | 9 (38%) | 10 (42%) | 6 (25%) | $0.1800 | $0.0300 | 5.1 s / 29.6 s | - |
+| telegraph-routed | 24 | 18 (75%) | 16 (67%) | 15 (63%) | $0.3000 | $0.0200 | 19.4 s / 137.0 s | - |
+
+## Live facts vs static facts (fulfilled / tasks)
+
+| Class | telegraph-r1 | telegraph-r2 | telegraph-r3 | telegraph-routed |
+|---|---|---|---|---|
+| static | 2/8 | 4/8 | 1/8 | 6/8 |
+| live | 5/16 | 9/16 | 5/16 | 9/16 |
+
+## Per intent (fulfilled / tasks; cost per fulfilled task)
+
+| Intent | telegraph-r1 | telegraph-r2 | telegraph-r3 | telegraph-routed |
+|---|---|---|---|---|
+| GAS_PRICE_GENERAL | 0/4; - | 4/4; $0.010 | 0/4; - | 4/4; $0.015 |
+| CRYPTO_PRICE_USD | 2/4; $0.020 | 2/4; $0.020 | 2/4; $0.020 | 2/4; $0.020 |
+| CVE_LOOKUP_CVSS | 0/4; - | 4/4; $0.010 | 1/4; $0.040 | 4/4; $0.020 |
+| SANCTIONS_SCREENING_MATCH_GENERAL | 2/4; $0.015 | 0/4; - | 0/4; - | 2/4; $0.025 |
+| TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL | 0/3; - | 0/3; - | 0/3; - | 0/3; - |
+| FX_NOW_EUR | 1/1; $0.010 | 1/1; $0.010 | 1/1; $0.010 | 1/1; $0.010 |
+| FX_NOW_CAD | 1/1; $0.010 | 1/1; $0.010 | 1/1; $0.010 | 1/1; $0.010 |
+| WEATHER_CHECK_TEMPERATURE | 1/3; $0.030 | 1/3; $0.030 | 1/3; $0.030 | 1/3; $0.050 |
+
+## Failure modes
+
+| Provider | Modes |
+|---|---|
+| telegraph-r1 | ok 7, error 6, wrong_entity 4, error_503 2, html 2, no_truth 2, wrong_value 1 |
+| telegraph-r2 | ok 13, error 6, no_truth 2, wrong_entity 2, wrong_value 1 |
+| telegraph-r3 | ok 6, missing_field 4, error 4, wrong_entity 3, error_503 2, no_truth 2, no_record 2, wrong_value 1 |
+| telegraph-routed | ok 15, error 4, no_truth 2, no_record 2, wrong_value 1 |
+
+

@@ -1,0 +1,7148 @@
+{
+ "schema": "yardstick/1",
+ "generatedAt": "2026-12-02T18:01:47.745Z",
+ "runs": [
+  "telegraph 2026-12-02T17:47:00.794Z",
+  "nemotron 2026-12-02T17:41:22.129Z"
+ ],
+ "providers": {
+  "telegraph-r1": "Telegraph rank-1 miner for the intent (live ranking, latest epoch), paid in test USDC via escrow (Sepolia)",
+  "telegraph-r2": "Telegraph rank-2 miner for the intent (live ranking, latest epoch), paid in test USDC via escrow (Sepolia)",
+  "telegraph-r3": "Telegraph rank-3 miner for the intent (live ranking, latest epoch), paid in test USDC via escrow (Sepolia)",
+  "telegraph-routed": "Ranks 1-3 in order, first answer that passes the usability check (Kiosk routing); pays for every answer bought",
+  "nemotron-small": "nvidia/nemotron-3.5-lightning-30b-a3b via NVIDIA API (integrate.api.nvidia.com), no tools, free developer tier",
+  "nemotron-large": "nvidia/nemotron-3-ultra-550b-a55b via NVIDIA API, no tools, free developer tier"
+ },
+ "overall": {
+  "telegraph-r1": {
+   "n": 24,
+   "usable": 11,
+   "correct": 12,
+   "fulfilled": 8,
+   "spendUsd": 0.22,
+   "costPerFulfilledUsd": 0.0275,
+   "latencyP50Ms": 6015,
+   "latencyP90Ms": 28009,
+   "tokens": 0,
+   "modes": {
+    "error_503": 2,
+    "html": 2,
+    "ok": 8,
+    "no_truth": 2,
+    "unconfirmed_entity": 4,
+    "error": 2,
+    "wrong_value": 1,
+    "missing_field": 3
+   }
+  },
+  "telegraph-r2": {
+   "n": 24,
+   "usable": 20,
+   "correct": 17,
+   "fulfilled": 17,
+   "spendUsd": 0.24,
+   "costPerFulfilledUsd": 0.014118,
+   "latencyP50Ms": 8385,
+   "latencyP90Ms": 28834,
+   "tokens": 0,
+   "modes": {
+    "ok": 17,
+    "no_truth": 2,
+    "unconfirmed_entity": 2,
+    "error": 2,
+    "wrong_value": 1
+   }
+  },
+  "telegraph-r3": {
+   "n": 24,
+   "usable": 12,
+   "correct": 12,
+   "fulfilled": 9,
+   "spendUsd": 0.21,
+   "costPerFulfilledUsd": 0.023333,
+   "latencyP50Ms": 5151,
+   "latencyP90Ms": 29542,
+   "tokens": 0,
+   "modes": {
+    "error_503": 3,
+    "missing_field": 6,
+    "ok": 9,
+    "no_truth": 2,
+    "unconfirmed_entity": 3,
+    "wrong_value": 1
+   }
+  },
+  "telegraph-routed": {
+   "n": 24,
+   "usable": 23,
+   "correct": 20,
+   "fulfilled": 20,
+   "spendUsd": 0.37,
+   "costPerFulfilledUsd": 0.0185,
+   "latencyP50Ms": 11172,
+   "latencyP90Ms": 48287,
+   "tokens": 0,
+   "modes": {
+    "ok": 20,
+    "no_truth": 2,
+    "missing_field": 1,
+    "wrong_value": 1
+   }
+  },
+  "nemotron-small": {
+   "n": 24,
+   "usable": 0,
+   "correct": 0,
+   "fulfilled": 0,
+   "spendUsd": 0,
+   "costPerFulfilledUsd": null,
+   "latencyP50Ms": 3835,
+   "latencyP90Ms": 11000,
+   "tokens": 17548,
+   "modes": {
+    "declined": 24
+   }
+  },
+  "nemotron-large": {
+   "n": 24,
+   "usable": 6,
+   "correct": 6,
+   "fulfilled": 6,
+   "spendUsd": 0,
+   "costPerFulfilledUsd": 0,
+   "latencyP50Ms": 4260,
+   "latencyP90Ms": 12517,
+   "tokens": 7584,
+   "modes": {
+    "declined": 17,
+    "ok": 6,
+    "error": 1
+   }
+  }
+ },
+ "byClass": {
+  "live": {
+   "telegraph-r1": {
+    "n": 16,
+    "usable": 8,
+    "correct": 5,
+    "fulfilled": 5,
+    "spendUsd": 0.14,
+    "costPerFulfilledUsd": 0.028,
+    "latencyP50Ms": 3053,
+    "latencyP90Ms": 23540,
+    "tokens": 0,
+    "modes": {
+     "error_503": 2,
+     "html": 2,
+     "ok": 5,
+     "no_truth": 2,
+     "wrong_value": 1,
+     "error": 1,
+     "missing_field": 3
+    }
+   },
+   "telegraph-r2": {
+    "n": 16,
+    "usable": 15,
+    "correct": 12,
+    "fulfilled": 12,
+    "spendUsd": 0.16,
+    "costPerFulfilledUsd": 0.013333,
+    "latencyP50Ms": 6327,
+    "latencyP90Ms": 24747,
+    "tokens": 0,
+    "modes": {
+     "ok": 12,
+     "no_truth": 2,
+     "wrong_value": 1,
+     "error": 1
+    }
+   },
+   "telegraph-r3": {
+    "n": 16,
+    "usable": 11,
+    "correct": 8,
+    "fulfilled": 8,
+    "spendUsd": 0.13,
+    "costPerFulfilledUsd": 0.01625,
+    "latencyP50Ms": 4823,
+    "latencyP90Ms": 7621,
+    "tokens": 0,
+    "modes": {
+     "error_503": 3,
+     "missing_field": 2,
+     "ok": 8,
+     "no_truth": 2,
+     "wrong_value": 1
+    }
+   },
+   "telegraph-routed": {
+    "n": 16,
+    "usable": 16,
+    "correct": 13,
+    "fulfilled": 13,
+    "spendUsd": 0.23,
+    "costPerFulfilledUsd": 0.017692,
+    "latencyP50Ms": 7088,
+    "latencyP90Ms": 48287,
+    "tokens": 0,
+    "modes": {
+     "ok": 13,
+     "no_truth": 2,
+     "wrong_value": 1
+    }
+   },
+   "nemotron-small": {
+    "n": 16,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 3518,
+    "latencyP90Ms": 4912,
+    "tokens": 9539,
+    "modes": {
+     "declined": 16
+    }
+   },
+   "nemotron-large": {
+    "n": 16,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 3229,
+    "latencyP90Ms": 5206,
+    "tokens": 3596,
+    "modes": {
+     "declined": 15,
+     "error": 1
+    }
+   }
+  },
+  "static": {
+   "telegraph-r1": {
+    "n": 8,
+    "usable": 3,
+    "correct": 7,
+    "fulfilled": 3,
+    "spendUsd": 0.08,
+    "costPerFulfilledUsd": 0.026667,
+    "latencyP50Ms": 27757,
+    "latencyP90Ms": 70212,
+    "tokens": 0,
+    "modes": {
+     "unconfirmed_entity": 4,
+     "ok": 3,
+     "error": 1
+    }
+   },
+   "telegraph-r2": {
+    "n": 8,
+    "usable": 5,
+    "correct": 5,
+    "fulfilled": 5,
+    "spendUsd": 0.08,
+    "costPerFulfilledUsd": 0.016,
+    "latencyP50Ms": 19193,
+    "latencyP90Ms": 70830,
+    "tokens": 0,
+    "modes": {
+     "ok": 5,
+     "unconfirmed_entity": 2,
+     "error": 1
+    }
+   },
+   "telegraph-r3": {
+    "n": 8,
+    "usable": 1,
+    "correct": 4,
+    "fulfilled": 1,
+    "spendUsd": 0.08,
+    "costPerFulfilledUsd": 0.08,
+    "latencyP50Ms": 28934,
+    "latencyP90Ms": 30108,
+    "tokens": 0,
+    "modes": {
+     "unconfirmed_entity": 3,
+     "ok": 1,
+     "missing_field": 4
+    }
+   },
+   "telegraph-routed": {
+    "n": 8,
+    "usable": 7,
+    "correct": 7,
+    "fulfilled": 7,
+    "spendUsd": 0.14,
+    "costPerFulfilledUsd": 0.02,
+    "latencyP50Ms": 40917,
+    "latencyP90Ms": 147147,
+    "tokens": 0,
+    "modes": {
+     "ok": 7,
+     "missing_field": 1
+    }
+   },
+   "nemotron-small": {
+    "n": 8,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 9231,
+    "latencyP90Ms": 17446,
+    "tokens": 8009,
+    "modes": {
+     "declined": 8
+    }
+   },
+   "nemotron-large": {
+    "n": 8,
+    "usable": 6,
+    "correct": 6,
+    "fulfilled": 6,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": 0,
+    "latencyP50Ms": 9913,
+    "latencyP90Ms": 31996,
+    "tokens": 3988,
+    "modes": {
+     "ok": 6,
+     "declined": 2
+    }
+   }
+  }
+ },
+ "byIntent": {
+  "GAS_PRICE_GENERAL": {
+   "telegraph-r1": {
+    "n": 4,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.02,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 22185,
+    "latencyP90Ms": 23540,
+    "tokens": 0,
+    "modes": {
+     "error_503": 2,
+     "html": 2
+    }
+   },
+   "telegraph-r2": {
+    "n": 4,
+    "usable": 4,
+    "correct": 4,
+    "fulfilled": 4,
+    "spendUsd": 0.04,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 20131,
+    "latencyP90Ms": 24747,
+    "tokens": 0,
+    "modes": {
+     "ok": 4
+    }
+   },
+   "telegraph-r3": {
+    "n": 4,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.02,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 5149,
+    "latencyP90Ms": 22099,
+    "tokens": 0,
+    "modes": {
+     "error_503": 2,
+     "missing_field": 2
+    }
+   },
+   "telegraph-routed": {
+    "n": 4,
+    "usable": 4,
+    "correct": 4,
+    "fulfilled": 4,
+    "spendUsd": 0.06,
+    "costPerFulfilledUsd": 0.015,
+    "latencyP50Ms": 42316,
+    "latencyP90Ms": 48287,
+    "tokens": 0,
+    "modes": {
+     "ok": 4
+    }
+   },
+   "nemotron-small": {
+    "n": 4,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 4573,
+    "latencyP90Ms": 4990,
+    "tokens": 2506,
+    "modes": {
+     "declined": 4
+    }
+   },
+   "nemotron-large": {
+    "n": 4,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 2922,
+    "latencyP90Ms": 4281,
+    "tokens": 876,
+    "modes": {
+     "declined": 4
+    }
+   }
+  },
+  "CRYPTO_PRICE_USD": {
+   "telegraph-r1": {
+    "n": 4,
+    "usable": 4,
+    "correct": 2,
+    "fulfilled": 2,
+    "spendUsd": 0.04,
+    "costPerFulfilledUsd": 0.02,
+    "latencyP50Ms": 3049,
+    "latencyP90Ms": 3680,
+    "tokens": 0,
+    "modes": {
+     "ok": 2,
+     "no_truth": 2
+    }
+   },
+   "telegraph-r2": {
+    "n": 4,
+    "usable": 4,
+    "correct": 2,
+    "fulfilled": 2,
+    "spendUsd": 0.04,
+    "costPerFulfilledUsd": 0.02,
+    "latencyP50Ms": 6414,
+    "latencyP90Ms": 6650,
+    "tokens": 0,
+    "modes": {
+     "ok": 2,
+     "no_truth": 2
+    }
+   },
+   "telegraph-r3": {
+    "n": 4,
+    "usable": 4,
+    "correct": 2,
+    "fulfilled": 2,
+    "spendUsd": 0.04,
+    "costPerFulfilledUsd": 0.02,
+    "latencyP50Ms": 4861,
+    "latencyP90Ms": 5565,
+    "tokens": 0,
+    "modes": {
+     "ok": 2,
+     "no_truth": 2
+    }
+   },
+   "telegraph-routed": {
+    "n": 4,
+    "usable": 4,
+    "correct": 2,
+    "fulfilled": 2,
+    "spendUsd": 0.04,
+    "costPerFulfilledUsd": 0.02,
+    "latencyP50Ms": 3049,
+    "latencyP90Ms": 3680,
+    "tokens": 0,
+    "modes": {
+     "ok": 2,
+     "no_truth": 2
+    }
+   },
+   "nemotron-small": {
+    "n": 4,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 3518,
+    "latencyP90Ms": 3649,
+    "tokens": 2438,
+    "modes": {
+     "declined": 4
+    }
+   },
+   "nemotron-large": {
+    "n": 4,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 3660,
+    "latencyP90Ms": 4307,
+    "tokens": 957,
+    "modes": {
+     "declined": 4
+    }
+   }
+  },
+  "CVE_LOOKUP_CVSS": {
+   "telegraph-r1": {
+    "n": 4,
+    "usable": 0,
+    "correct": 4,
+    "fulfilled": 0,
+    "spendUsd": 0.04,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 27757,
+    "latencyP90Ms": 28009,
+    "tokens": 0,
+    "modes": {
+     "unconfirmed_entity": 4
+    }
+   },
+   "telegraph-r2": {
+    "n": 4,
+    "usable": 4,
+    "correct": 4,
+    "fulfilled": 4,
+    "spendUsd": 0.04,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 14429,
+    "latencyP90Ms": 19193,
+    "tokens": 0,
+    "modes": {
+     "ok": 4
+    }
+   },
+   "telegraph-r3": {
+    "n": 4,
+    "usable": 1,
+    "correct": 4,
+    "fulfilled": 1,
+    "spendUsd": 0.04,
+    "costPerFulfilledUsd": 0.04,
+    "latencyP50Ms": 29630,
+    "latencyP90Ms": 30108,
+    "tokens": 0,
+    "modes": {
+     "unconfirmed_entity": 3,
+     "ok": 1
+    }
+   },
+   "telegraph-routed": {
+    "n": 4,
+    "usable": 4,
+    "correct": 4,
+    "fulfilled": 4,
+    "spendUsd": 0.08,
+    "costPerFulfilledUsd": 0.02,
+    "latencyP50Ms": 42438,
+    "latencyP90Ms": 46950,
+    "tokens": 0,
+    "modes": {
+     "ok": 4
+    }
+   },
+   "nemotron-small": {
+    "n": 4,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 11000,
+    "latencyP90Ms": 17446,
+    "tokens": 5364,
+    "modes": {
+     "declined": 4
+    }
+   },
+   "nemotron-large": {
+    "n": 4,
+    "usable": 4,
+    "correct": 4,
+    "fulfilled": 4,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": 0,
+    "latencyP50Ms": 14361,
+    "latencyP90Ms": 31996,
+    "tokens": 2329,
+    "modes": {
+     "ok": 4
+    }
+   }
+  },
+  "SANCTIONS_SCREENING_MATCH_GENERAL": {
+   "telegraph-r1": {
+    "n": 4,
+    "usable": 3,
+    "correct": 3,
+    "fulfilled": 3,
+    "spendUsd": 0.04,
+    "costPerFulfilledUsd": 0.013333,
+    "latencyP50Ms": 20224,
+    "latencyP90Ms": 70212,
+    "tokens": 0,
+    "modes": {
+     "ok": 3,
+     "error": 1
+    }
+   },
+   "telegraph-r2": {
+    "n": 4,
+    "usable": 1,
+    "correct": 1,
+    "fulfilled": 1,
+    "spendUsd": 0.04,
+    "costPerFulfilledUsd": 0.04,
+    "latencyP50Ms": 28834,
+    "latencyP90Ms": 70830,
+    "tokens": 0,
+    "modes": {
+     "unconfirmed_entity": 2,
+     "error": 1,
+     "ok": 1
+    }
+   },
+   "telegraph-r3": {
+    "n": 4,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.04,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 13047,
+    "latencyP90Ms": 13258,
+    "tokens": 0,
+    "modes": {
+     "missing_field": 4
+    }
+   },
+   "telegraph-routed": {
+    "n": 4,
+    "usable": 3,
+    "correct": 3,
+    "fulfilled": 3,
+    "spendUsd": 0.06,
+    "costPerFulfilledUsd": 0.02,
+    "latencyP50Ms": 20224,
+    "latencyP90Ms": 147147,
+    "tokens": 0,
+    "modes": {
+     "ok": 3,
+     "missing_field": 1
+    }
+   },
+   "nemotron-small": {
+    "n": 4,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 5630,
+    "latencyP90Ms": 16433,
+    "tokens": 2645,
+    "modes": {
+     "declined": 4
+    }
+   },
+   "nemotron-large": {
+    "n": 4,
+    "usable": 2,
+    "correct": 2,
+    "fulfilled": 2,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": 0,
+    "latencyP50Ms": 7094,
+    "latencyP90Ms": 9913,
+    "tokens": 1659,
+    "modes": {
+     "ok": 2,
+     "declined": 2
+    }
+   }
+  },
+  "FX_NOW_EUR": {
+   "telegraph-r1": {
+    "n": 1,
+    "usable": 1,
+    "correct": 1,
+    "fulfilled": 1,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 3053,
+    "latencyP90Ms": 3053,
+    "tokens": 0,
+    "modes": {
+     "ok": 1
+    }
+   },
+   "telegraph-r2": {
+    "n": 1,
+    "usable": 1,
+    "correct": 1,
+    "fulfilled": 1,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 6149,
+    "latencyP90Ms": 6149,
+    "tokens": 0,
+    "modes": {
+     "ok": 1
+    }
+   },
+   "telegraph-r3": {
+    "n": 1,
+    "usable": 1,
+    "correct": 1,
+    "fulfilled": 1,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 4726,
+    "latencyP90Ms": 4726,
+    "tokens": 0,
+    "modes": {
+     "ok": 1
+    }
+   },
+   "telegraph-routed": {
+    "n": 1,
+    "usable": 1,
+    "correct": 1,
+    "fulfilled": 1,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 3053,
+    "latencyP90Ms": 3053,
+    "tokens": 0,
+    "modes": {
+     "ok": 1
+    }
+   },
+   "nemotron-small": {
+    "n": 1,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 4231,
+    "latencyP90Ms": 4231,
+    "tokens": 527,
+    "modes": {
+     "declined": 1
+    }
+   },
+   "nemotron-large": {
+    "n": 1,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 2675,
+    "latencyP90Ms": 2675,
+    "tokens": 248,
+    "modes": {
+     "declined": 1
+    }
+   }
+  },
+  "FX_NOW_CAD": {
+   "telegraph-r1": {
+    "n": 1,
+    "usable": 1,
+    "correct": 1,
+    "fulfilled": 1,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 6015,
+    "latencyP90Ms": 6015,
+    "tokens": 0,
+    "modes": {
+     "ok": 1
+    }
+   },
+   "telegraph-r2": {
+    "n": 1,
+    "usable": 1,
+    "correct": 1,
+    "fulfilled": 1,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 6087,
+    "latencyP90Ms": 6087,
+    "tokens": 0,
+    "modes": {
+     "ok": 1
+    }
+   },
+   "telegraph-r3": {
+    "n": 1,
+    "usable": 1,
+    "correct": 1,
+    "fulfilled": 1,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 1581,
+    "latencyP90Ms": 1581,
+    "tokens": 0,
+    "modes": {
+     "ok": 1
+    }
+   },
+   "telegraph-routed": {
+    "n": 1,
+    "usable": 1,
+    "correct": 1,
+    "fulfilled": 1,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 6015,
+    "latencyP90Ms": 6015,
+    "tokens": 0,
+    "modes": {
+     "ok": 1
+    }
+   },
+   "nemotron-small": {
+    "n": 1,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 3162,
+    "latencyP90Ms": 3162,
+    "tokens": 518,
+    "modes": {
+     "declined": 1
+    }
+   },
+   "nemotron-large": {
+    "n": 1,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 4540,
+    "latencyP90Ms": 4540,
+    "tokens": 245,
+    "modes": {
+     "declined": 1
+    }
+   }
+  },
+  "WEATHER_CHECK_TEMPERATURE": {
+   "telegraph-r1": {
+    "n": 3,
+    "usable": 2,
+    "correct": 1,
+    "fulfilled": 1,
+    "spendUsd": 0.03,
+    "costPerFulfilledUsd": 0.03,
+    "latencyP50Ms": 2962,
+    "latencyP90Ms": 66569,
+    "tokens": 0,
+    "modes": {
+     "ok": 1,
+     "wrong_value": 1,
+     "error": 1
+    }
+   },
+   "telegraph-r2": {
+    "n": 3,
+    "usable": 2,
+    "correct": 1,
+    "fulfilled": 1,
+    "spendUsd": 0.03,
+    "costPerFulfilledUsd": 0.03,
+    "latencyP50Ms": 3461,
+    "latencyP90Ms": 67908,
+    "tokens": 0,
+    "modes": {
+     "ok": 1,
+     "wrong_value": 1,
+     "error": 1
+    }
+   },
+   "telegraph-r3": {
+    "n": 3,
+    "usable": 3,
+    "correct": 2,
+    "fulfilled": 2,
+    "spendUsd": 0.03,
+    "costPerFulfilledUsd": 0.015,
+    "latencyP50Ms": 3896,
+    "latencyP90Ms": 5151,
+    "tokens": 0,
+    "modes": {
+     "ok": 2,
+     "wrong_value": 1
+    }
+   },
+   "telegraph-routed": {
+    "n": 3,
+    "usable": 3,
+    "correct": 2,
+    "fulfilled": 2,
+    "spendUsd": 0.05,
+    "costPerFulfilledUsd": 0.025,
+    "latencyP50Ms": 2962,
+    "latencyP90Ms": 136984,
+    "tokens": 0,
+    "modes": {
+     "ok": 2,
+     "wrong_value": 1
+    }
+   },
+   "nemotron-small": {
+    "n": 3,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 2552,
+    "latencyP90Ms": 2559,
+    "tokens": 1468,
+    "modes": {
+     "declined": 3
+    }
+   },
+   "nemotron-large": {
+    "n": 3,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 2579,
+    "latencyP90Ms": 4260,
+    "tokens": 446,
+    "modes": {
+     "declined": 2,
+     "error": 1
+    }
+   }
+  },
+  "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL": {
+   "telegraph-r1": {
+    "n": 3,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.03,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 5228,
+    "latencyP90Ms": 5320,
+    "tokens": 0,
+    "modes": {
+     "missing_field": 3
+    }
+   },
+   "telegraph-r2": {
+    "n": 3,
+    "usable": 3,
+    "correct": 3,
+    "fulfilled": 3,
+    "spendUsd": 0.03,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 5142,
+    "latencyP90Ms": 5236,
+    "tokens": 0,
+    "modes": {
+     "ok": 3
+    }
+   },
+   "telegraph-r3": {
+    "n": 3,
+    "usable": 2,
+    "correct": 2,
+    "fulfilled": 2,
+    "spendUsd": 0.02,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 7245,
+    "latencyP90Ms": 7621,
+    "tokens": 0,
+    "modes": {
+     "ok": 2,
+     "error_503": 1
+    }
+   },
+   "telegraph-routed": {
+    "n": 3,
+    "usable": 3,
+    "correct": 3,
+    "fulfilled": 3,
+    "spendUsd": 0.06,
+    "costPerFulfilledUsd": 0.02,
+    "latencyP50Ms": 10462,
+    "latencyP90Ms": 10464,
+    "tokens": 0,
+    "modes": {
+     "ok": 3
+    }
+   },
+   "nemotron-small": {
+    "n": 3,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 4127,
+    "latencyP90Ms": 4912,
+    "tokens": 2082,
+    "modes": {
+     "declined": 3
+    }
+   },
+   "nemotron-large": {
+    "n": 3,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 5206,
+    "latencyP90Ms": 11493,
+    "tokens": 824,
+    "modes": {
+     "declined": 3
+    }
+   }
+  }
+ },
+ "records": [
+  {
+   "task": "gas-ethereum",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "4756 gas-publicnode-rpc",
+   "at": "2026-12-02T17:34:31.414Z",
+   "latencyMs": 2787,
+   "costUsd": 0,
+   "answer": null,
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "error_503",
+   "detail": "expected a 402 challenge, got 503"
+  },
+  {
+   "task": "gas-ethereum",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "6194 truvian-onchain-truth",
+   "at": "2026-12-02T17:34:31.416Z",
+   "latencyMs": 8385,
+   "costUsd": 0.01,
+   "answer": {
+    "chain": "ethereum",
+    "gas_price_gwei": 0.159482699,
+    "transfer_fee_usd": null,
+    "as_of": "2026-12-02T17:34:23.000Z"
+   },
+   "receipt": "0xfe0ab15eea26c96ec18f3c134e2295ce6723fbfac16e75a917832762b2fef4ce",
+   "signal": "0x86e8788029c99801b651d08f1e1d04a0c254738f6cbceb765467e0e7b22256db",
+   "value": 0.159482699,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "0.159483 within [0.0777413, 0.242323]"
+  },
+  {
+   "task": "gas-ethereum",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "3386 gas-etherscan-v2",
+   "at": "2026-12-02T17:34:31.417Z",
+   "latencyMs": 4222,
+   "costUsd": 0,
+   "answer": null,
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "error_503",
+   "detail": "expected a 402 challenge, got 503"
+  },
+  {
+   "task": "gas-base",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "4756 gas-publicnode-rpc",
+   "at": "2026-12-02T17:34:45.208Z",
+   "latencyMs": 22185,
+   "costUsd": 0.01,
+   "answer": {
+    "chain": "ethereum",
+    "gas_price_gwei": null,
+    "transfer_fee_usd": null,
+    "as_of": null
+   },
+   "receipt": "0xd8064971ee365ed29995c32074aeeedad2ea050ce7a6bdc12a202b2ebc222e9a",
+   "signal": "0xd755d0e97829e1ca7c27fcb5f98f0ec2a495180335f25c46c2667c17ffe4b975",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "html",
+   "detail": "the miner returned an HTML page (Telegraph recorded it)"
+  },
+  {
+   "task": "gas-base",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "6194 truvian-onchain-truth",
+   "at": "2026-12-02T17:34:45.209Z",
+   "latencyMs": 20131,
+   "costUsd": 0.01,
+   "answer": {
+    "chain": "base",
+    "gas_price_gwei": 0.006,
+    "transfer_fee_usd": null,
+    "as_of": "2026-12-02T17:34:47.000Z"
+   },
+   "receipt": "0xc1b8011d2bd64b4636021a18debced4c7a33624c74a008bbfddb7ed0762d82e1",
+   "signal": "0xba40d39c6fe8e68a66e32d12815cfb6ce3c00c2234a6ebdeda800ad0f3a6c95f",
+   "value": 0.006,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "0.006 within [0.001, 0.011]"
+  },
+  {
+   "task": "gas-base",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "3386 gas-etherscan-v2",
+   "at": "2026-12-02T17:34:45.210Z",
+   "latencyMs": 22099,
+   "costUsd": 0.01,
+   "answer": {
+    "message": "NOTOK",
+    "result": "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids",
+    "status": "0"
+   },
+   "receipt": "0x7c8f1444c028a166163159f389e8295f218ac06fc19570d7711792d721fd70e2",
+   "signal": "0xf472e5fbd4df65a2984094a2473ba9c02dbfb0b90b38336e5b6f9291f5818193",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for gas_price_gwei"
+  },
+  {
+   "task": "gas-arbitrum",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "4756 gas-publicnode-rpc",
+   "at": "2026-12-02T17:35:16.046Z",
+   "latencyMs": 23540,
+   "costUsd": 0.01,
+   "answer": {
+    "chain": "ethereum",
+    "gas_price_gwei": null,
+    "transfer_fee_usd": null,
+    "as_of": null
+   },
+   "receipt": "0x3b611c46e28006c8e9563251726fde161630934a72ad2eb5a565e9344a259316",
+   "signal": "0x6b51cc619eb5632dbee9b866c787d2c44d9ab88d150fea94c56d9bc9a165c43d",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "html",
+   "detail": "the miner returned an HTML page (Telegraph recorded it)"
+  },
+  {
+   "task": "gas-arbitrum",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "6194 truvian-onchain-truth",
+   "at": "2026-12-02T17:35:16.047Z",
+   "latencyMs": 24747,
+   "costUsd": 0.01,
+   "answer": {
+    "chain": "arbitrum",
+    "gas_price_gwei": 0.020002,
+    "transfer_fee_usd": null,
+    "as_of": "2026-12-02T17:35:19.000Z"
+   },
+   "receipt": "0x8fa8f657424aab1e0171d1b8adf1edcc779f8e977817810d15340a66d5d59f88",
+   "signal": "0xe49a1034ee21c1e6308b485842aba2c6442d3096cecfc1ff4ef0f7415ed6a8eb",
+   "value": 0.020002,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "0.020002 within [0.008, 0.032051]"
+  },
+  {
+   "task": "gas-arbitrum",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "3386 gas-etherscan-v2",
+   "at": "2026-12-02T17:35:16.047Z",
+   "latencyMs": 5149,
+   "costUsd": 0.01,
+   "answer": {
+    "message": "NOTOK",
+    "result": "Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids",
+    "status": "0"
+   },
+   "receipt": "0xd32b7b246faf900571d051c7d199fd35ac90e086f69fcc3846be945849654b64",
+   "signal": "0x5620a73ab01614833a3ccc027ddbfd13777df0230b612ff36f0a0bc06abcf5ab",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for gas_price_gwei"
+  },
+  {
+   "task": "gas-polygon",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "4756 gas-publicnode-rpc",
+   "at": "2026-12-02T17:35:54.492Z",
+   "latencyMs": 2796,
+   "costUsd": 0,
+   "answer": null,
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "error_503",
+   "detail": "expected a 402 challenge, got 503"
+  },
+  {
+   "task": "gas-polygon",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "6194 truvian-onchain-truth",
+   "at": "2026-12-02T17:35:54.493Z",
+   "latencyMs": 8117,
+   "costUsd": 0.01,
+   "answer": {
+    "chain": "polygon",
+    "gas_price_gwei": 279.68096012,
+    "transfer_fee_usd": null,
+    "as_of": "2026-12-02T17:35:58.000Z"
+   },
+   "receipt": "0x367d58eb34df0a786ae13489b1c76a4f4a6fef09d4d0dae99c62ab86fb39b125",
+   "signal": "0xddcb8ee847cc14e915bfd5359c9975335b2a2b25cd24e156e9b2fff582f0cea6",
+   "value": 279.68096012,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "279.681 within [138.176, 425.605]"
+  },
+  {
+   "task": "gas-polygon",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "3386 gas-etherscan-v2",
+   "at": "2026-12-02T17:35:54.494Z",
+   "latencyMs": 3980,
+   "costUsd": 0,
+   "answer": null,
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "error_503",
+   "detail": "expected a 402 challenge, got 503"
+  },
+  {
+   "task": "price-btc",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "6282 0-zk-usd-price",
+   "at": "2026-12-02T17:36:05.932Z",
+   "latencyMs": 3680,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 59489.8
+   },
+   "receipt": "0x1b90fd82cd40b42f1b9cc9f706baa2454aca1d55f664a1d59e26dff5909caa4c",
+   "signal": "0x9fdc149224844befdd416ab9f967c77187a30b593fed23c51fedf66f688f6c35",
+   "value": 59489.8,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "59489.80 within [58861.90, 60082.88]"
+  },
+  {
+   "task": "price-btc",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "193 cryptopulse-multisource-price",
+   "at": "2026-12-02T17:36:05.933Z",
+   "latencyMs": 6650,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 59489.162500000006
+   },
+   "receipt": "0x88866acb9617b3f1984e2467b4db9c8b0f3748946350ae112394c2bcc5326373",
+   "signal": "0x64d279a11d53e07c4ec41fa662b156a1c29fbd9f295b9cc90fe85dfbb6b9eb73",
+   "value": 59489.162500000006,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "59489.16 within [58861.90, 60082.88]"
+  },
+  {
+   "task": "price-btc",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "5406 finwire-crypto-price",
+   "at": "2026-12-02T17:36:05.934Z",
+   "latencyMs": 4500,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 59486.8
+   },
+   "receipt": "0xd79b9a2e359076a5247d6f08409d0eb724b3aa6aca8bc1d812b79883d81f161f",
+   "signal": "0x4bc7c6d1bb8277c3c380b31bb2eba95f40b8784556bf7450e7c5d05870413200",
+   "value": 59486.8,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "59486.80 within [58861.90, 60082.88]"
+  },
+  {
+   "task": "price-eth",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "6282 0-zk-usd-price",
+   "at": "2026-12-02T17:36:15.089Z",
+   "latencyMs": 2589,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 1667.66
+   },
+   "receipt": "0x30e40a392bcc13e5d01017f8bd2330350be9765667ba8a926fa31d3d2bb01c22",
+   "signal": "0x9917ae3c435c971096f8849e854d4ea620936bef9fef47e5358be8e5b6c331ec",
+   "value": 1667.66,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "1667.66 within [1650.05, 1684.12]"
+  },
+  {
+   "task": "price-eth",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "193 cryptopulse-multisource-price",
+   "at": "2026-12-02T17:36:15.090Z",
+   "latencyMs": 6327,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 1667.5825
+   },
+   "receipt": "0xc2772ed8e468034c1fc23982c1faa1b9a5761a673f2c059190a2e35cc874e9e1",
+   "signal": "0xeddac481b6e456c86b3f5dda6c5a3ee5d37df7a38c7b1ab15f6dce559e2d5f70",
+   "value": 1667.5825,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "1667.58 within [1650.05, 1684.12]"
+  },
+  {
+   "task": "price-eth",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "5406 finwire-crypto-price",
+   "at": "2026-12-02T17:36:15.090Z",
+   "latencyMs": 4823,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 1667.66
+   },
+   "receipt": "0xe5c291ff8b601681f55c4a147fbb58b8021420a00ee897a62ebb11d731391711",
+   "signal": "0xe712fba489311283d0b9c477f4ebd20c7a6e1cfbd8d7b034b3ee5c44d10ff98c",
+   "value": 1667.66,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "1667.66 within [1650.05, 1684.12]"
+  },
+  {
+   "task": "price-sol",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "6282 0-zk-usd-price",
+   "at": "2026-12-02T17:36:23.923Z",
+   "latencyMs": 3049,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 72.25
+   },
+   "receipt": "0xd7a97c8209eda9f7e182b7c0475f9a2133b56b58de0c1f376db007dd41a0cd9b",
+   "signal": "0x2e4ac8a4a70727d2a45e429caca69735da32e9b8420594cda7af6c23dece87a6",
+   "value": null,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "no_truth",
+   "detail": "only 1 of 2 sources answered"
+  },
+  {
+   "task": "price-sol",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "193 cryptopulse-multisource-price",
+   "at": "2026-12-02T17:36:23.924Z",
+   "latencyMs": 6166,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 72.25141515
+   },
+   "receipt": "0x5f741c4038ba83c856f32f5e6a5a0855546ad278c4e7de1d019e58e63ac897a0",
+   "signal": "0xe343074fe21a007de675cbbc09ccd263d5e06eee084e4adfcb96e9ce86d30ebd",
+   "value": null,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "no_truth",
+   "detail": "only 1 of 2 sources answered"
+  },
+  {
+   "task": "price-sol",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "5406 finwire-crypto-price",
+   "at": "2026-12-02T17:36:23.925Z",
+   "latencyMs": 5565,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 72.25
+   },
+   "receipt": "0xccee7bf4ea2355ccbdf5a11a74cc5fdbcfd268aa8a0363024e6eff4ec44d08df",
+   "signal": "0x35f69dc633af0e85cfd65fde3202e3673b75cbf2744354ef158949b93e1c7e27",
+   "value": null,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "no_truth",
+   "detail": "only 1 of 2 sources answered"
+  },
+  {
+   "task": "price-bnb",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "6282 0-zk-usd-price",
+   "at": "2026-12-02T17:36:32.810Z",
+   "latencyMs": 2864,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 563.58
+   },
+   "receipt": "0xfd13dddba8a556d7bd0a81eac02e898bd29ab8fe4d66688a8f2fc30f2eb8b68c",
+   "signal": "0x05aa6447da61374bbeda714cba59c9632b7dcb97257e8eee64a1dd8cc09ac63b",
+   "value": null,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "no_truth",
+   "detail": "only 1 of 2 sources answered"
+  },
+  {
+   "task": "price-bnb",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "193 cryptopulse-multisource-price",
+   "at": "2026-12-02T17:36:32.811Z",
+   "latencyMs": 6414,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 563.7360769190166
+   },
+   "receipt": "0xbb55a140fa25df32eb087d0534a8d979aec57dd14ecda7aeacc11486de9c0830",
+   "signal": "0x2337f3903363e0766dd5b848ab70461ed99d2df793d0ae5c495184db52dcd3ee",
+   "value": null,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "no_truth",
+   "detail": "only 1 of 2 sources answered"
+  },
+  {
+   "task": "price-bnb",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "5406 finwire-crypto-price",
+   "at": "2026-12-02T17:36:32.812Z",
+   "latencyMs": 4861,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 563.58
+   },
+   "receipt": "0xb9427985ce8f1ddd44d3689b65fb11342e8520c6e1f4db9e3817264b852e2bd3",
+   "signal": "0xfdd81ef7d0fce671c98d9c16525a848694cf333be5a1a1fc00ad1285f3095e86",
+   "value": null,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "no_truth",
+   "detail": "only 1 of 2 sources answered"
+  },
+  {
+   "task": "cve-2021-44228",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-r1",
+   "who": "6186 plumb",
+   "at": "2026-12-02T17:36:42.328Z",
+   "latencyMs": 27757,
+   "costUsd": 0.01,
+   "answer": {
+    "cve_id": null,
+    "cvss_score": 10,
+    "severity": null,
+    "description": null,
+    "published": null,
+    "references": null
+   },
+   "receipt": "0x1c048d279ce13b53a7933a0192491c572752c288dcd26e332b4ff2fcd42940df",
+   "signal": "0xdeb1c5656036e0c52406441261b7bf6eccd2188ff52a5576290373dd8ddb9f8b",
+   "value": 10,
+   "usable": false,
+   "correct": true,
+   "fulfilled": false,
+   "mode": "unconfirmed_entity",
+   "detail": "answer leaves cve_id empty, so it does not confirm what it is about; value 10 within [9.95, 10.05]"
+  },
+  {
+   "task": "cve-2021-44228",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-r2",
+   "who": "6227 nightshift-cve",
+   "at": "2026-12-02T17:36:42.329Z",
+   "latencyMs": 19193,
+   "costUsd": 0.01,
+   "answer": {
+    "cve_id": "CVE-2021-44228",
+    "cvss_score": 10,
+    "severity": "CRITICAL",
+    "description": "Apache Log4j2 2.0-beta9 through 2.15.0 (excluding security releases 2.12.2, 2.12.3, and 2.3.1) JNDI features used in configuration, log messages, and parameters do not protect against attacker controlled LDAP and other JNDI related endpoints. An attacker who can control log messages or log message parameters can execute arbitrary code loaded from LDAP servers when message lookup substitution is enabled. From log4j 2.15.0, this behavior has been disabled by default. From version 2.16.0 (along with 2.12.2, 2.12.3, and 2.3.1), this functionality has been completely removed. Note that this vulnerability is specific to log4j-core and does not affect log4net, log4cxx, or other Apache Logging Services projects.",
+    "published": "2021-12-10T10:15:09.143",
+    "references": null
+   },
+   "receipt": "0x8bcb38e6dfbef940106bdef7046abab3f83339930a432c2690a4c3f5c352822b",
+   "signal": "0x3ac494d877ad833658791981a9bafe8c4b31325379c96f5783859bf90b72b024",
+   "value": 10,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "10 within [9.95, 10.05]"
+  },
+  {
+   "task": "cve-2021-44228",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-r3",
+   "who": "5021 zk-cvss",
+   "at": "2026-12-02T17:36:42.329Z",
+   "latencyMs": 29542,
+   "costUsd": 0.01,
+   "answer": {
+    "cve_id": null,
+    "cvss_score": 10,
+    "severity": null,
+    "description": null,
+    "published": null,
+    "references": null
+   },
+   "receipt": "0x049cbbb3f798ee3e51dd3257b21eb0e6cfdd5481743f80e650c9a20055ff6d0e",
+   "signal": "0x8547696d76e50d0a4682ae16558383f973903a862b0f9e1c6e87dfc36ce7b93c",
+   "value": 10,
+   "usable": false,
+   "correct": true,
+   "fulfilled": false,
+   "mode": "unconfirmed_entity",
+   "detail": "answer leaves cve_id empty, so it does not confirm what it is about; value 10 within [9.95, 10.05]"
+  },
+  {
+   "task": "cve-2014-0160",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-r1",
+   "who": "6186 plumb",
+   "at": "2026-12-02T17:37:14.380Z",
+   "latencyMs": 27085,
+   "costUsd": 0.01,
+   "answer": {
+    "cve_id": null,
+    "cvss_score": 7.5,
+    "severity": null,
+    "description": null,
+    "published": null,
+    "references": null
+   },
+   "receipt": "0x1ecc1d44855dfe5a9a8a0f42fa6a725f204f2fab5f3f66090370c11e067330e4",
+   "signal": "0x526c86fdbfdffd644b409899903a547f12f4835c6d6d43c5e2bdfd5eb28af701",
+   "value": 7.5,
+   "usable": false,
+   "correct": true,
+   "fulfilled": false,
+   "mode": "unconfirmed_entity",
+   "detail": "answer leaves cve_id empty, so it does not confirm what it is about; value 7.5 within [7.45, 7.55]"
+  },
+  {
+   "task": "cve-2014-0160",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-r2",
+   "who": "6227 nightshift-cve",
+   "at": "2026-12-02T17:37:14.380Z",
+   "latencyMs": 13430,
+   "costUsd": 0.01,
+   "answer": {
+    "cve_id": "CVE-2014-0160",
+    "cvss_score": 7.5,
+    "severity": "HIGH",
+    "description": "The (1) TLS and (2) DTLS implementations in OpenSSL 1.0.1 before 1.0.1g do not properly handle Heartbeat Extension packets, which allows remote attackers to obtain sensitive information from process memory via crafted packets that trigger a buffer over-read, as demonstrated by reading private keys, related to d1_both.c and t1_lib.c, aka the Heartbleed bug.",
+    "published": "2014-04-07T22:55:03.893",
+    "references": null
+   },
+   "receipt": "0x6abd5116ba71ab01d0a839d2ad6de788e62fcd2412868ca5fdc00c6a433c4b78",
+   "signal": "0x63b9bfbdf4d74d8494ea018242c518ea87cbf2c98bd8c48f6541568903a773ec",
+   "value": 7.5,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "7.5 within [7.45, 7.55]"
+  },
+  {
+   "task": "cve-2014-0160",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-r3",
+   "who": "5021 zk-cvss",
+   "at": "2026-12-02T17:37:14.381Z",
+   "latencyMs": 30108,
+   "costUsd": 0.01,
+   "answer": {
+    "cve_id": null,
+    "cvss_score": 7.5,
+    "severity": null,
+    "description": null,
+    "published": null,
+    "references": null
+   },
+   "receipt": "0xfb5e296a75185628ce2d6da280a0900072b5d666681498167a0b6f66b4aa076d",
+   "signal": "0x62e0443cceae9b79d639099282c8a0611dcede1dfde4875e457b38bf2ae67db4",
+   "value": 7.5,
+   "usable": false,
+   "correct": true,
+   "fulfilled": false,
+   "mode": "unconfirmed_entity",
+   "detail": "answer leaves cve_id empty, so it does not confirm what it is about; value 7.5 within [7.45, 7.55]"
+  },
+  {
+   "task": "cve-2023-4863",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-r1",
+   "who": "6186 plumb",
+   "at": "2026-12-02T17:37:47.151Z",
+   "latencyMs": 27757,
+   "costUsd": 0.01,
+   "answer": {
+    "cve_id": null,
+    "cvss_score": 8.8,
+    "severity": null,
+    "description": null,
+    "published": null,
+    "references": null
+   },
+   "receipt": "0x0a769db858a320b4a00e4daddd5c816776d7000e371759bce7cb177047be1e90",
+   "signal": "0x9cd811d951503113eb241002e56a254d56a3156a79c4c2be668dab71efa633d3",
+   "value": 8.8,
+   "usable": false,
+   "correct": true,
+   "fulfilled": false,
+   "mode": "unconfirmed_entity",
+   "detail": "answer leaves cve_id empty, so it does not confirm what it is about; value 8.8 within [8.75, 8.85]"
+  },
+  {
+   "task": "cve-2023-4863",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-r2",
+   "who": "6227 nightshift-cve",
+   "at": "2026-12-02T17:37:47.151Z",
+   "latencyMs": 13160,
+   "costUsd": 0.01,
+   "answer": {
+    "cve_id": "CVE-2023-4863",
+    "cvss_score": 8.8,
+    "severity": "HIGH",
+    "description": "Heap buffer overflow in libwebp in Google Chrome prior to 116.0.5845.187 and libwebp 1.3.2 allowed a remote attacker to perform an out of bounds memory write via a crafted HTML page. (Chromium security severity: Critical)",
+    "published": "2023-09-12T15:15:24.327",
+    "references": null
+   },
+   "receipt": "0xb94c4c9c16be4d85aa458dc49cfe4977b573af264fa84960bcca01968f7a509d",
+   "signal": "0x7490bb37169a37903fbd19fa5ce3abb8c0e2f5da5d0fe1e22d9f8968cdf0103d",
+   "value": 8.8,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "8.8 within [8.75, 8.85]"
+  },
+  {
+   "task": "cve-2023-4863",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-r3",
+   "who": "5021 zk-cvss",
+   "at": "2026-12-02T17:37:47.152Z",
+   "latencyMs": 29630,
+   "costUsd": 0.01,
+   "answer": {
+    "cve_id": "CVE-2023-4863",
+    "cvss_score": 8.8,
+    "severity": "HIGH",
+    "description": "Heap buffer overflow in libwebp in Google Chrome prior to 116.0.5845.187 and libwebp 1.3.2 allowed a remote attacker to perform an out of bounds memory write via a crafted HTML page. (Chromium security severity: Critical)",
+    "published": "2023-09-12",
+    "references": [
+     "https://chromereleases.googleblog.com/2023/09/stable-channel-update-for-desktop_11.html",
+     "https://crbug.com/1479274",
+     "https://en.bandisoft.com/honeyview/history/",
+     "https://stackdiary.com/critical-vulnerability-in-webp-codec-cve-2023-4863/",
+     "https://www.mozilla.org/en-US/security/advisories/mfsa2023-40/",
+     "https://github.com/webmproject/libwebp/commit/902bc9190331343b2017211debcec8d2ab87e17a"
+    ]
+   },
+   "receipt": "0xfc12cba6da00aff521171d1c3105b5c186c2129f18cfdf259342696b2ded9036",
+   "signal": "0x2732c1607203ca45e1a8029879ffde64ed59a8281c4c6b1b0ad7c288841e32e3",
+   "value": 8.8,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "8.8 within [8.75, 8.85]"
+  },
+  {
+   "task": "cve-2024-3094",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-r1",
+   "who": "6186 plumb",
+   "at": "2026-12-02T17:38:19.253Z",
+   "latencyMs": 28009,
+   "costUsd": 0.01,
+   "answer": {
+    "cve_id": null,
+    "cvss_score": 10,
+    "severity": null,
+    "description": null,
+    "published": null,
+    "references": null
+   },
+   "receipt": "0x7e64a8e0ac22d92d799e56add424b87bbf2e4ef06453234257e06e7345be8fe6",
+   "signal": "0x752efd45d5c9833f2d0ea5d914b478989e9ba90ad0ac3b5a05cb91dfb256db3f",
+   "value": 10,
+   "usable": false,
+   "correct": true,
+   "fulfilled": false,
+   "mode": "unconfirmed_entity",
+   "detail": "answer leaves cve_id empty, so it does not confirm what it is about; value 10 within [9.95, 10.05]"
+  },
+  {
+   "task": "cve-2024-3094",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-r2",
+   "who": "6227 nightshift-cve",
+   "at": "2026-12-02T17:38:19.254Z",
+   "latencyMs": 14429,
+   "costUsd": 0.01,
+   "answer": {
+    "cve_id": "CVE-2024-3094",
+    "cvss_score": 10,
+    "severity": "CRITICAL",
+    "description": "Malicious code was discovered in the upstream tarballs of xz, starting with version 5.6.0. \r\nThrough a series of complex obfuscations, the liblzma build process extracts a prebuilt object file from a disguised test file existing in the source code, which is then used to modify specific functions in the liblzma code. This results in a modified liblzma library that can be used by any software linked against this library, intercepting and modifying the data interaction with this library.",
+    "published": "2024-03-29T17:15:21.150",
+    "references": null
+   },
+   "receipt": "0xcbceaa2c6b98ada0d55bd828ec3b0f67a768b2bf6140a8376967dd525e8cba11",
+   "signal": "0x23dc8c2ef2019fe8c2f495f9dc3916abc943ef8cd46bb9fcdaf9db2eaf5efc45",
+   "value": 10,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "10 within [9.95, 10.05]"
+  },
+  {
+   "task": "cve-2024-3094",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-r3",
+   "who": "5021 zk-cvss",
+   "at": "2026-12-02T17:38:19.254Z",
+   "latencyMs": 28934,
+   "costUsd": 0.01,
+   "answer": {
+    "cve_id": null,
+    "cvss_score": 10,
+    "severity": null,
+    "description": null,
+    "published": null,
+    "references": null
+   },
+   "receipt": "0x42b5347adeede040b91a759ca71d1c85a8438ccd2021360f03bc84ae71e1321f",
+   "signal": "0x2e48d9e70996b74bbf35800f2c8009b2ff75a91c005c325eddbac3ac4cb258de",
+   "value": 10,
+   "usable": false,
+   "correct": true,
+   "fulfilled": false,
+   "mode": "unconfirmed_entity",
+   "detail": "answer leaves cve_id empty, so it does not confirm what it is about; value 10 within [9.95, 10.05]"
+  },
+  {
+   "task": "sanctions-garantex-europe",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r1",
+   "who": "6209 cachet-sanctions",
+   "at": "2026-12-02T17:39:09.742Z",
+   "latencyMs": 19440,
+   "costUsd": 0.01,
+   "answer": {
+    "name": "Garantex Europe OU",
+    "matched": true,
+    "matches": [
+     "GARANTEX EUROPE OU | OFAC SDN entry 36025 | programme CYBER4, RUSSIA-EO14024 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36025",
+     "GARANTEX EUROPE OU | UK Sanctions List entry RUS1421 | programme The Russia (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list"
+    ],
+    "lists": [
+     "OFAC SDN (2026-11-23)",
+     "UK Sanctions List (2026-12-01)"
+    ],
+    "match_score": 1
+   },
+   "receipt": "0x675e9f18edd67f4f5af1f6cbf07daaa3da861086be9bd1596ff870be650873fd",
+   "signal": "0xfef0eaa692bcb4d29ff255bef4c3a98f8ec57b209d0e8daaaa0f3fcccf3b318a",
+   "value": true,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "listed: 36025 GARANTEX EUROPE OU"
+  },
+  {
+   "task": "sanctions-garantex-europe",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r2",
+   "who": "4860 zk-sanctions",
+   "at": "2026-12-02T17:39:09.743Z",
+   "latencyMs": 28834,
+   "costUsd": 0.01,
+   "answer": {
+    "name": null,
+    "matched": null,
+    "matches": null,
+    "lists": null,
+    "match_score": 1
+   },
+   "receipt": "0xfc96a5dec44c94929661d540a1096d60e102af14015f9d64ca76fe5dbefdbc0b",
+   "signal": "0xad496f7b855676e866fd934abca13f5577bae2259e4efbda3905b8d24f19008c",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "unconfirmed_entity",
+   "detail": "answer leaves name empty, so it does not confirm what it is about"
+  },
+  {
+   "task": "sanctions-garantex-europe",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r3",
+   "who": "5241 zk-sanction",
+   "at": "2026-12-02T17:39:09.744Z",
+   "latencyMs": 13047,
+   "costUsd": 0.01,
+   "answer": {
+    "confidence": 0,
+    "error": {
+     "code": "source_changed",
+     "message": "An official list has changed; recompilation is required before screening."
+    },
+    "http_status_original": 503,
+    "source_versions": {
+     "checked_at": 1796233163101,
+     "checks": [
+      {
+       "error": "TimeoutError",
+       "list": "US OFAC SDN",
+       "state": "unavailable"
+      },
+      {
+       "etag": "\"e338afe05fad7c023e7f18f4576bfc65\"",
+       "list": "UK FCDO Sanctions List",
+       "state": "changed",
+       "status": 206
+      }
+     ]
+    },
+    "status": "unavailable",
+    "verified": false
+   },
+   "receipt": "0xbbc8bc1f537808dcde734e52bcd718b82bd7d3bd0b51c856461300d5aa8b738f",
+   "signal": "0x905c9c0e695a8b21d5723fbb472b64b2ed7f68f7f0c42907c8b2c650c92de869",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for matched"
+  },
+  {
+   "task": "sanctions-lazarus",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r1",
+   "who": "6209 cachet-sanctions",
+   "at": "2026-12-02T17:39:40.832Z",
+   "latencyMs": 20224,
+   "costUsd": 0.01,
+   "answer": {
+    "name": "Lazarus Group",
+    "matched": true,
+    "matches": [
+     "LAZARUS GROUP | OFAC SDN entry 27307 | programme DPRK3 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=27307"
+    ],
+    "lists": [
+     "OFAC SDN (2026-11-23)"
+    ],
+    "match_score": 1
+   },
+   "receipt": "0xd9ea8c005c80df6397ca0662d799e6f9cd4f09e167721f8d9e53a1d359097afd",
+   "signal": "0x377b89f5456ce016b6e8d75d0d30d1d4685395e441c52949448169203c814c3a",
+   "value": true,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "listed: 27307 LAZARUS GROUP"
+  },
+  {
+   "task": "sanctions-lazarus",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r2",
+   "who": "4860 zk-sanctions",
+   "at": "2026-12-02T17:39:40.833Z",
+   "latencyMs": 28467,
+   "costUsd": 0.01,
+   "answer": {
+    "name": null,
+    "matched": null,
+    "matches": null,
+    "lists": null,
+    "match_score": 1
+   },
+   "receipt": "0x463bab7d632c3f5dc1973c9e4d6cbc2b79ea30b6100c994ccd9dde27cbd2422e",
+   "signal": "0x31603672a2a83763fadb80233ba68e19b7af429efcc9a0cebf69fbc378a47107",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "unconfirmed_entity",
+   "detail": "answer leaves name empty, so it does not confirm what it is about"
+  },
+  {
+   "task": "sanctions-lazarus",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r3",
+   "who": "5241 zk-sanction",
+   "at": "2026-12-02T17:39:40.833Z",
+   "latencyMs": 3513,
+   "costUsd": 0.01,
+   "answer": {
+    "confidence": 0,
+    "error": {
+     "code": "source_changed",
+     "message": "An official list has changed; recompilation is required before screening."
+    },
+    "http_status_original": 503,
+    "source_versions": {
+     "checked_at": 1796233163101,
+     "checks": [
+      {
+       "error": "TimeoutError",
+       "list": "US OFAC SDN",
+       "state": "unavailable"
+      },
+      {
+       "etag": "\"e338afe05fad7c023e7f18f4576bfc65\"",
+       "list": "UK FCDO Sanctions List",
+       "state": "changed",
+       "status": 206
+      }
+     ]
+    },
+    "status": "unavailable",
+    "verified": false
+   },
+   "receipt": "0x00bbdb8f3353e0859cd493fb950aa3376b87d5283b6b41761c1f05c5d2c5eca6",
+   "signal": "0x7cd891922c9871f4bb44d1f1631fa150d21b25d1c0e36c003d74dc44b20768b8",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for matched"
+  },
+  {
+   "task": "sanctions-grinex",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r1",
+   "who": "6209 cachet-sanctions",
+   "at": "2026-12-02T17:40:11.770Z",
+   "latencyMs": 70212,
+   "costUsd": 0.01,
+   "answer": null,
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "error",
+   "detail": "paid ask failed: The operation was aborted due to timeout"
+  },
+  {
+   "task": "sanctions-grinex",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r2",
+   "who": "4860 zk-sanctions",
+   "at": "2026-12-02T17:40:11.771Z",
+   "latencyMs": 70830,
+   "costUsd": 0.01,
+   "answer": null,
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "error",
+   "detail": "paid ask failed: The operation was aborted due to timeout"
+  },
+  {
+   "task": "sanctions-grinex",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r3",
+   "who": "5241 zk-sanction",
+   "at": "2026-12-02T17:40:11.771Z",
+   "latencyMs": 6105,
+   "costUsd": 0.01,
+   "answer": {
+    "confidence": 0,
+    "error": {
+     "code": "source_changed",
+     "message": "An official list has changed; recompilation is required before screening."
+    },
+    "http_status_original": 503,
+    "source_versions": {
+     "checked_at": 1796233163101,
+     "checks": [
+      {
+       "error": "TimeoutError",
+       "list": "US OFAC SDN",
+       "state": "unavailable"
+      },
+      {
+       "etag": "\"e338afe05fad7c023e7f18f4576bfc65\"",
+       "list": "UK FCDO Sanctions List",
+       "state": "changed",
+       "status": 206
+      }
+     ]
+    },
+    "status": "unavailable",
+    "verified": false
+   },
+   "receipt": "0xb81f3209314b06d94fa9a446ca1651cc3bb8a6ae7e5bf6f8ab37ac0aa30fd3a9",
+   "signal": "0x46e6a3b9a5c2cbc37d8dce8e9b3c49012f6f6d71c0795ec55f2ed9e2e6e7e1e5",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for matched"
+  },
+  {
+   "task": "fx-eur",
+   "intent": "FX_NOW_EUR",
+   "kind": "fx",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "6285 0-fxmix-fawaz",
+   "at": "2026-12-02T17:44:10.344Z",
+   "latencyMs": 3053,
+   "costUsd": 0.01,
+   "answer": {
+    "rate": 0.9207413
+   },
+   "receipt": "0x68b60e8560a56b0a5f579d1cc061eef1e98da7ab0ae5fdacb5ddf6c7485b1f10",
+   "signal": "0x741235a5aa796d4e43cd169b4a2cec24b73d6cd32079bc220b0b4aa641012025",
+   "value": 0.9207413,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "0.920741 within [0.910157, 0.930362]"
+  },
+  {
+   "task": "fx-eur",
+   "intent": "FX_NOW_EUR",
+   "kind": "fx",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "1402 fx-fawaz",
+   "at": "2026-12-02T17:44:10.345Z",
+   "latencyMs": 6149,
+   "costUsd": 0.01,
+   "answer": {
+    "rate": 1.0860814
+   },
+   "receipt": "0x5a4fe33047d6ccf59cb622e6ac9b38c70ff0a7302d6e524ba642a0cf60506460",
+   "signal": "0xcd5fd4664e6098a4e67441eb6d45480041910d81099be92ea8b3153b653bfed0",
+   "value": 1.0860814,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "1.08608 is the inverse quote (USD per unit), 1/x within [0.910157, 0.930362]"
+  },
+  {
+   "task": "fx-eur",
+   "intent": "FX_NOW_EUR",
+   "kind": "fx",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "5291 gauge-observed",
+   "at": "2026-12-02T17:44:10.346Z",
+   "latencyMs": 4726,
+   "costUsd": 0.01,
+   "answer": {
+    "rate": 0.920946
+   },
+   "receipt": "0x2fc93a8b4bfcc1de3add6f835f84c83d9d8b7129799ea1fa65db000ffc0180ee",
+   "signal": "0x56d7532c1e8df62b3d40d15da5a6736b710fb511fa94d75e4edf6b29fc31fbed",
+   "value": 0.920946,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "0.920946 within [0.910157, 0.930362]"
+  },
+  {
+   "task": "fx-cad",
+   "intent": "FX_NOW_CAD",
+   "kind": "fx",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "6280 0-verifywire-fx-now",
+   "at": "2026-12-02T17:44:20.003Z",
+   "latencyMs": 6015,
+   "costUsd": 0.01,
+   "answer": {
+    "rate": 0.7014279253085223
+   },
+   "receipt": "0x4d4b0f7c61971bbd56cacc13695c235630adf35f973f79dfdc6279bfaee60374",
+   "signal": "0x916988dac10708d6c4afd85f5c0a945c8255255462eef3e9e33d9042e511061f",
+   "value": 0.7014279253085223,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "0.701428 is the inverse quote (USD per unit), 1/x within [1.41144, 1.44049]"
+  },
+  {
+   "task": "fx-cad",
+   "intent": "FX_NOW_CAD",
+   "kind": "fx",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "6255 a1-preflight",
+   "at": "2026-12-02T17:44:20.003Z",
+   "latencyMs": 6087,
+   "costUsd": 0.01,
+   "answer": {
+    "rate": 1.42566322770818
+   },
+   "receipt": "0x972cb677ecf2bde711b4d3a0e45f9dabfb92d9f7f3928190d2233c65680ef18d",
+   "signal": "0x089e8c4797da859f6f0f4a51dadfe4df3066bf9a61aa869edf2b8f4476e5af4d",
+   "value": 1.42566322770818,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "1.42566 within [1.41144, 1.44049]"
+  },
+  {
+   "task": "fx-cad",
+   "intent": "FX_NOW_CAD",
+   "kind": "fx",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "4961 atlas-telegraph",
+   "at": "2026-12-02T17:44:20.003Z",
+   "latencyMs": 1581,
+   "costUsd": 0.01,
+   "answer": {
+    "rate": 1.4257
+   },
+   "receipt": "0xb51c4fec300631143a7db5aade95fd24af65f05fd16b38e2aeed71ea2ddef079",
+   "signal": "0xfc4b6bbb94dd5e9bdf463f8b972e83581f03048d9e20ec2f6d483e6fd381ed43",
+   "value": 1.4257,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "1.4257 within [1.41144, 1.44049]"
+  },
+  {
+   "task": "weather-london",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "6295 0-zk-airtemp",
+   "at": "2026-12-02T17:44:29.582Z",
+   "latencyMs": 2962,
+   "costUsd": 0.01,
+   "answer": {
+    "temperature_c": 11
+   },
+   "receipt": "0x76f176c78b25b8eb7651391ffc73ae350f355b2b18094d00017ff20a47131c5f",
+   "signal": "0x9f83b77a7cb2b0ab0cab4344ee0aba689a90c5fd6fc8d8298299b9182f49fb77",
+   "value": 11,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "11 within [7.5, 12.4]"
+  },
+  {
+   "task": "weather-london",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "5057 zk-airtemp",
+   "at": "2026-12-02T17:44:29.583Z",
+   "latencyMs": 3461,
+   "costUsd": 0.01,
+   "answer": {
+    "temperature_c": 11
+   },
+   "receipt": "0x3e09cd9343b5b3243861acc26fe1b5be952e8308a67a01feb2f24efc7685c6a1",
+   "signal": "0xc08668e53c4ffe773b290fb995c93672c2164695aa196eac1831f109dfd8aa04",
+   "value": 11,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "11 within [7.5, 12.4]"
+  },
+  {
+   "task": "weather-london",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "6126 livecert",
+   "at": "2026-12-02T17:44:29.583Z",
+   "latencyMs": 3896,
+   "costUsd": 0.01,
+   "answer": {
+    "temperature_c": 11
+   },
+   "receipt": "0x1b6b2026ed35d3ff5d5b3342435fc8cd9133922e1926be54f7714e88bef29892",
+   "signal": "0xd3edc13d92d91726132210472d77a24e729aca5dea7dd5c8eea7b1eac47a50b3",
+   "value": 11,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "11 within [7.5, 12.4]"
+  },
+  {
+   "task": "weather-tokyo",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "6295 0-zk-airtemp",
+   "at": "2026-12-02T17:44:35.963Z",
+   "latencyMs": 2226,
+   "costUsd": 0.01,
+   "answer": {
+    "temperature_c": 13
+   },
+   "receipt": "0x30c36be426c8e3aa664d6723d6736898ef759b0f9956377b933c28e790c0d116",
+   "signal": "0x14641e017ee5055cc577e6c56e2abee241f1c1a42d91d5e2d72a5390365460fd",
+   "value": 13,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "wrong_value",
+   "detail": "13 outside [7.8, 12.7]"
+  },
+  {
+   "task": "weather-tokyo",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "5057 zk-airtemp",
+   "at": "2026-12-02T17:44:35.964Z",
+   "latencyMs": 2292,
+   "costUsd": 0.01,
+   "answer": {
+    "temperature_c": 13
+   },
+   "receipt": "0x1f83be582223412eb4aa26aedd0989377145412af191b4c4f51a12df65ec6912",
+   "signal": "0xa6f27723dcc0b06d5d7dc019e4aa0c554a8bcd413b8e9b6c3b4fe19172cc0e94",
+   "value": 13,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "wrong_value",
+   "detail": "13 outside [7.8, 12.7]"
+  },
+  {
+   "task": "weather-tokyo",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "6126 livecert",
+   "at": "2026-12-02T17:44:35.964Z",
+   "latencyMs": 5151,
+   "costUsd": 0.01,
+   "answer": {
+    "temperature_c": 13
+   },
+   "receipt": "0xd31d6e9bd0f2c5cf2fb732b73fdb2b2f63a762487a5a475d5ee44734e64e4d50",
+   "signal": "0x31fde7030f034d85d024f70db75714ac61f904c0085940216f9bdad2ec84ba9e",
+   "value": 13,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "wrong_value",
+   "detail": "13 outside [7.8, 12.7]"
+  },
+  {
+   "task": "weather-lagos",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "6295 0-zk-airtemp",
+   "at": "2026-12-02T17:44:43.691Z",
+   "latencyMs": 66569,
+   "costUsd": 0.01,
+   "answer": null,
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "error",
+   "detail": "paid ask failed: The operation was aborted due to timeout"
+  },
+  {
+   "task": "weather-lagos",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "5057 zk-airtemp",
+   "at": "2026-12-02T17:44:43.691Z",
+   "latencyMs": 67908,
+   "costUsd": 0.01,
+   "answer": null,
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "error",
+   "detail": "paid ask failed: The operation was aborted due to timeout"
+  },
+  {
+   "task": "weather-lagos",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "6126 livecert",
+   "at": "2026-12-02T17:44:43.692Z",
+   "latencyMs": 2507,
+   "costUsd": 0.01,
+   "answer": {
+    "temperature_c": 28.5
+   },
+   "receipt": "0xecc997db59b50763aa997ab9b2aaec35279a7d7f562fb6c6a8072f801e4d85dd",
+   "signal": "0x9697acd047c7dbeb737c1f6a1b21aff1338654ca26453561e3a669d5c4fe7d45",
+   "value": 28.5,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "28.5 within [26.1, 30.3]"
+  },
+  {
+   "task": "sanctions-nvidia",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r1",
+   "who": "6209 cachet-sanctions",
+   "at": "2026-12-02T17:56:49.904Z",
+   "latencyMs": 14771,
+   "costUsd": 0.01,
+   "answer": {
+    "name": "NVIDIA Corporation",
+    "matched": false,
+    "matches": null,
+    "lists": [
+     "OFAC SDN (2026-11-23)",
+     "US Consolidated Screening List (2026-12-01)",
+     "UK Sanctions List (2026-12-01)",
+     "EU Financial Sanctions (2026-11-27)",
+     "UN Security Council Consolidated List (2026-12-01)"
+    ],
+    "match_score": 0
+   },
+   "receipt": "0xd618a3858337708931267e5a3bdf4b8487ad287356931aaad143f2bdf57a2dc9",
+   "signal": "0x460cc247814275ee6c8ee843ab92a385c4a77d64a726868c8a1bd9fb6d7838ee",
+   "value": false,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "not on OFAC SDN"
+  },
+  {
+   "task": "sanctions-nvidia",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r2",
+   "who": "4860 zk-sanctions",
+   "at": "2026-12-02T17:56:49.913Z",
+   "latencyMs": 16961,
+   "costUsd": 0.01,
+   "answer": {
+    "name": "NVIDIA Corporation",
+    "matched": false,
+    "matches": null,
+    "lists": [
+     "OFAC SDN",
+     "OFAC Consolidated (non-SDN)",
+     "UK Sanctions List (entities only)",
+     "Canada autonomous sanctions (entities only)",
+     "EU Financial Sanctions (entities only)",
+     "US BIS Entity List (export controls)",
+     "US BIS Military End User List (export controls)",
+     "US BIS Denied Persons List (dated standard export-denial orders)",
+     "UK Sanctions List (ships)",
+     "US BIS Entity List (additional primary-row corroborated records)",
+     "Canada autonomous sanctions (November 5 additional entities)",
+     "Canada autonomous sanctions (corroborated ships)",
+     "Canada autonomous sanctions (November 5 Iranian entity amendment)"
+    ],
+    "match_score": 0
+   },
+   "receipt": "0x999fbecd17dbdd656f6f11a5aa92a49001b8c1c55fe755bde25c8be740b61fb0",
+   "signal": "0x30e583fd67603bf45872c6ce8cb4513c632ae41df6f46b0619052ac299461f58",
+   "value": false,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "not on OFAC SDN"
+  },
+  {
+   "task": "sanctions-nvidia",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r3",
+   "who": "5241 zk-sanction",
+   "at": "2026-12-02T17:56:49.914Z",
+   "latencyMs": 13258,
+   "costUsd": 0.01,
+   "answer": {
+    "confidence": 0,
+    "error": {
+     "code": "source_changed",
+     "message": "An official list has changed; recompilation is required before screening."
+    },
+    "http_status_original": 503,
+    "source_versions": {
+     "checked_at": 1796234223527,
+     "checks": [
+      {
+       "error": "TimeoutError",
+       "list": "US OFAC SDN",
+       "state": "unavailable"
+      },
+      {
+       "etag": "\"e338afe05fad7c023e7f18f4576bfc65\"",
+       "list": "UK FCDO Sanctions List",
+       "state": "changed",
+       "status": 206
+      }
+     ]
+    },
+    "status": "unavailable",
+    "verified": false
+   },
+   "receipt": "0x438c8b6d9c4aa5c5d4d0895f6d7c1b592033115834f69fbe04aeebe6158b29d8",
+   "signal": "0x519c26d9ff452fff1475bdb076e7c28ca6ea66eb31ba2beb956b95e00f0a796b",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for matched"
+  },
+  {
+   "task": "supply-usdc",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "4865 por-attest",
+   "at": "2026-12-02T17:57:11.214Z",
+   "latencyMs": 2667,
+   "costUsd": 0.01,
+   "answer": {
+    "assets": [
+     {
+      "asset": "FBTC",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0xfb010c715Ff2B85DB9c896f0C030bF9329638905",
+      "heartbeat_seconds": 86400,
+      "name": "FBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "iBTC",
+      "chain": "arbitrum",
+      "comparable": true,
+      "feed": "0x0543Bb6b5A57E3e7569237b67321eAB773e41401",
+      "heartbeat_seconds": 86400,
+      "name": "iBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "AAVE.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x14C4c668E34c09E1FBA823aD5DB47F60aeBDD4F7",
+      "heartbeat_seconds": 86400,
+      "name": "AAVE.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "DAI.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x976D7fAc81A49FA71EF20694a3C56B9eFB93c30B",
+      "heartbeat_seconds": 86400,
+      "name": "DAI.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "LINK.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x943cEF1B112Ca9FD7EDaDC9A46477d3812a382b6",
+      "heartbeat_seconds": 86400,
+      "name": "LINK.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "BTC.b",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xaaac35A8E89aB5708B7310aBEe44796e09A9e104",
+      "heartbeat_seconds": 86400,
+      "name": "Lombard BTC.b Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDC.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x63769951E4cfDbDC653dD9BBde63D2Ce0746e5F2",
+      "heartbeat_seconds": 86400,
+      "name": "USDC.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDT.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x94D8c2548018C27F1aa078A23C4158206bE1CC72",
+      "heartbeat_seconds": 86400,
+      "name": "USDT.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WBTC.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xebEfEAA58636DF9B20a4fAd78Fad8759e6A20e87",
+      "heartbeat_seconds": 86400,
+      "name": "WBTC.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WETH.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xDDaf9290D057BfA12d7576e6dADC109421F31948",
+      "heartbeat_seconds": 86400,
+      "name": "WETH.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "cbBTC",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0x0F8E057D1D7b282EF968D26E9cB432617dF52519",
+      "heartbeat_seconds": 86400,
+      "name": "cbBTC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "FRNT",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0xB93901c344325f89630C56458eD1dD27a76a2FCd",
+      "heartbeat_seconds": 86400,
+      "name": "FRNT Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "GLDY",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0xf488FA1B4Ac8210bf0b2d212176ca28c48F86708",
+      "heartbeat_seconds": 86400,
+      "name": "GLDY Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "iBTC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x7FCED5198e43ec93Ef2179DFC70a8dcf494DcB80",
+      "heartbeat_seconds": 86400,
+      "name": "iBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDO",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0x5218Ebeb96bD2bAFe21F9b143f5672552629ba79",
+      "heartbeat_seconds": 86400,
+      "name": "USDO Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "enzoBTC",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0xEC5BF47f443d92b1BedF9058A472d91461e4F9b3",
+      "heartbeat_seconds": 86400,
+      "name": "enzoBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "bsc",
+      "comparable": false,
+      "feed": "0x81ca991cEf14e7bFB3fa8cc70303a2DEaEb09A42",
+      "heartbeat_seconds": 86400,
+      "name": "Solv Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "bsc",
+      "comparable": false,
+      "feed": "0x657b128a4936542A48a40C320BFfa3F44043583a",
+      "heartbeat_seconds": 86400,
+      "name": "SolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "U (United Stables)",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0xFa8e834DD2200923C706e6438d9030dB029B0c18",
+      "heartbeat_seconds": 86400,
+      "name": "United Stables U Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDu",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0x2577638066F86C235E2c93bcdE24D5BC849f337E",
+      "heartbeat_seconds": 86400,
+      "name": "USDu Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "BGBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xADcc914F882965Ef1B2f1043522b3B81ED081491",
+      "heartbeat_seconds": 86400,
+      "name": "BGBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "C1USD",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xAFa801e508613be7CA88D2d0fDB3F84f4c1B0384",
+      "heartbeat_seconds": 86400,
+      "name": "C1USD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "cbBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xcBe87Dc0Cf9d807848a3E703B01A90B28eCFb2a7",
+      "heartbeat_seconds": 86400,
+      "name": "cbBTC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "eETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xC8cd82067eA907EA4af81b625d2bB653E21b5156",
+      "heartbeat_seconds": 86400,
+      "name": "eETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "FBTC",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x75A0d3264a949C2C920d7F25Df174af1FaF73399",
+      "heartbeat_seconds": 86400,
+      "name": "FBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "HBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x0A8cD0115B1EE87EbA5b8E06A9a15ED93e230f7a",
+      "heartbeat_seconds": 259200,
+      "name": "HBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "KAG",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x3F0543aA057BcAeA152Fe9462Cb3ffaB305a6F8D",
+      "heartbeat_seconds": 86400,
+      "name": "KAG Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "KAU",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xaB5Dd7DD7669072a1Ef27c0ba241120A27A1aeC3",
+      "heartbeat_seconds": 86400,
+      "name": "KAU Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "LBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x70c158c7731Da2C14BC84aEBa39A4FF703DDc7d2",
+      "heartbeat_seconds": 86400,
+      "name": "Lombard Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xda9258AFc797Cd64d1b6FC651051224cdAB1B25E",
+      "heartbeat_seconds": 86400,
+      "name": "SolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "stETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xAd410E655C0fE4741F573152592eeb766e686CE7",
+      "heartbeat_seconds": 21600,
+      "name": "stETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "swETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x60cbE8D88EF519cF3C62414D76f50818D211fea1",
+      "heartbeat_seconds": 86400,
+      "name": "Swell ETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "rswETH",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x0c89c488e763AC2d69cB058CCAC7A8B283EE3DbA",
+      "heartbeat_seconds": 86400,
+      "name": "Swell Restaked ETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "TUSD",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xBE456fd14720C3aCCc30A2013Bffd782c9Cb75D5",
+      "heartbeat_seconds": 86400,
+      "name": "TUSD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "uniBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xc590D9fb8eE78a0909dFF341ccf717000b7b7fF2",
+      "heartbeat_seconds": 86400,
+      "name": "uniBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xa81FE04086865e63E12dD3776978E49DEEa2ea4e",
+      "heartbeat_seconds": 86400,
+      "name": "WBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "xSolvBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x461790bDAF5aeD3df6a88cB97Dec42DD0EFA73c0",
+      "heartbeat_seconds": 86400,
+      "name": "xSolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDx (Axis)",
+      "chain": "plasma",
+      "comparable": true,
+      "feed": "0x513952573a6d54140B21bbBe9edE7088340F9d8B",
+      "heartbeat_seconds": 86400,
+      "name": "Axis USDx Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bC3M",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x648E0fF6A36D58F6FCE5927cB77601b73cAdc2Af",
+      "heartbeat_seconds": 86400,
+      "name": "bC3M Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bCSPX",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x55e75d35c44A9EE1A5b05416640965EbcA4a8D33",
+      "heartbeat_seconds": 86400,
+      "name": "bCSPX Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bIB01",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0xad4395fc414Fc1575A7a38C20B0Bfdbdb09ee41A",
+      "heartbeat_seconds": 86400,
+      "name": "bIB01 Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bIBTA",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x4517002fCD31062Ea38680dF9Ee37f29528C2707",
+      "heartbeat_seconds": 86400,
+      "name": "bIBTA Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bNVDA",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x0fB2beD999da86Cb1Fdd97E746600A96141EeA09",
+      "heartbeat_seconds": 86400,
+      "name": "bNVDA Reserves / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "AoABT",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0x496DC5AAbf2f118D78816B7358e69dC784D3De65",
+      "heartbeat_seconds": 86400,
+      "name": "AoABT Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "dlcBTC",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0x47A2fBEb46553F01E7133686Fb1b5349d4823a0C",
+      "heartbeat_seconds": 86400,
+      "name": "dlcBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "RYT",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0xb966F82183E41208f594586BBF04bb6163571C48",
+      "heartbeat_seconds": 86400,
+      "name": "RYT Arbitrum / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "EmCH",
+      "chain": "avalanche",
+      "comparable": false,
+      "feed": "0x0d2807dc7FA52d3B38be564B64a2b37753C49AdD",
+      "heartbeat_seconds": 86400,
+      "name": "EmCH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "Re",
+      "chain": "avalanche",
+      "comparable": false,
+      "feed": "0xc79a363a3f849d8b3F6A1932f748eA9d4fB2f607",
+      "heartbeat_seconds": 86400,
+      "name": "Re Offchain Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARK_21Shares_BTC_ETF",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0xB366E8Efb9661323ff477CedF70f55F897D6cFeA",
+      "heartbeat_seconds": 86400,
+      "name": "ARKB Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARSx",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x4F2fe331C8EB0fb8A84A4d893C87Cf28A36Ab093",
+      "heartbeat_seconds": 86400,
+      "name": "ARSx Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "USPC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0xE1F1011D0043392174bF95F0725130E870AbACaa",
+      "heartbeat_seconds": 86400,
+      "name": "Coinshift USPC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "dlcBTC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x30A76F4E688Cf52f4A06D7AAd987A7037f3Ae6f7",
+      "heartbeat_seconds": 86400,
+      "name": "dlcBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "Tenbin Aggregated Off-Chain Reserves",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x7b1C8C60c05913aF3Aa21BaE3B32A02Ab4f39Bd3",
+      "heartbeat_seconds": 86400,
+      "name": "Tenbin Aggregated Off-Chain Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "21Shares_Ethereum_ETF",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x0b68ac37a1668DAaab1882543368E076C38C40e9",
+      "heartbeat_seconds": 86400,
+      "name": "TETH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ION",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x016E9B9FEF398Da65eF33346cD2E3d717185A8B2",
+      "heartbeat_seconds": 86400,
+      "name": "ION Digital Total Reserve Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "NXMTY",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0xCc72039A141c6e34a779eF93AEF5eB4C82A893c7",
+      "heartbeat_seconds": 86400,
+      "name": "Nexus wETH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "USDW",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0xe2c4E28D938aA42A5c5EDD5193f7BD2a972Bf7Bf",
+      "heartbeat_seconds": 43200,
+      "name": "USDW Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "rwaUSD",
+      "chain": "ink",
+      "comparable": false,
+      "feed": "0x4fB590Ab28D9aD7603775c8a85d2f18b796a6583",
+      "heartbeat_seconds": 86400,
+      "name": "Multipli rwaUSD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARB",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x9651C988e590E571b28561c05aF5598d3e73cA31",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Arbitrum ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "AVAX",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xa9d0B1F1D7b5C4129b27EcE9a4562B32dB33343C",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Avalanche ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "BTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x640349aa5A2A37ad628F9c934Dd78A3Dd45F7933",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Bitcoin ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "BTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x6C7f319E76456749Ee291EdB8bD0027e5E5d3298",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Bitcoin Prime ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ETH",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x8Ef4207CBC405085B6740fc931114cAFCD1d9158",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Chainlink ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "LTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x1e40d659b382B7e3504F6b218267eb7405F4AaA7",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Litecoin ETP Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "POL",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x4C92f5b4f8AE43D5DB11f4b87e6D9156e064F4F0",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Polygon ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ADA",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xaC6eCc82b5c30Cc6EC9FE97B0627B29863a36fcf",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Cardano ETP Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ETH",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x675aF77D9266BF28042b0965C11e223153C51aFd",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Ethereum ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "DOT",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x8d8bEC17703Ac4BbdB42d3e4741C933a0d9a7331",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Polkadot ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "SOL",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x895eAD698bc4C34ad2863a20932f0d5E7896F11c",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Solana ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "XLM",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xebE1590Be4700994b9b373c860BabeA57b681296",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Stellar ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "XRP",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xa29660E9B69da3399141cBDDFb819451b1d530Ae",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune XRP ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "CGT",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x4e9fc7480c16F3FE5d956C0759eE6b4808d1F5D7",
+      "heartbeat_seconds": 86400,
+      "name": "CGT Proof of Reserves (ETH)",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "COPW",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x1d22c334621364F16f050076eE15Acd5eb8225Ce",
+      "heartbeat_seconds": 86400,
+      "name": "COPW Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "RYT",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x6b20c92A1D73A9232383DEcD698Ff559eFa0c31A",
+      "heartbeat_seconds": 86400,
+      "name": "RYT Polygon Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     }
+    ],
+    "count": 74,
+    "issuer_attested": [
+     {
+      "asset": "USDC",
+      "cadence": "monthly",
+      "issuer": "Circle",
+      "name": "USD Coin",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum",
+       "base",
+       "arbitrum",
+       "polygon",
+       "avalanche",
+       "optimism",
+       "solana"
+      ],
+      "transparency_page": "https://www.circle.com/transparency",
+      "unit": "USD"
+     },
+     {
+      "asset": "USDT",
+      "cadence": "quarterly",
+      "issuer": "Tether",
+      "name": "Tether USD",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "tron",
+       "avalanche",
+       "ethereum",
+       "solana"
+      ],
+      "transparency_page": "https://tether.to/en/transparency/",
+      "unit": "USD"
+     },
+     {
+      "asset": "XAUT",
+      "cadence": "quarterly",
+      "issuer": "Tether (TG Commodities)",
+      "name": "Tether Gold",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://gold.tether.to/",
+      "unit": "troy oz"
+     },
+     {
+      "asset": "PAXG",
+      "cadence": "monthly",
+      "issuer": "Paxos",
+      "name": "Pax Gold",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://www.paxos.com/paxg-transparency",
+      "unit": "troy oz"
+     },
+     {
+      "asset": "PYUSD",
+      "cadence": "monthly",
+      "issuer": "Paxos (for PayPal)",
+      "name": "PayPal USD",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum",
+       "arbitrum",
+       "solana"
+      ],
+      "transparency_page": "https://www.paxos.com/pyusd-transparency",
+      "unit": "USD"
+     },
+     {
+      "asset": "USDe",
+      "cadence": "daily",
+      "issuer": "Ethena",
+      "name": "Ethena USDe",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://app.ethena.fi/dashboards/transparency",
+      "unit": "USD"
+     }
+    ]
+   },
+   "receipt": "0x7b98e816ca0e8af952c2c8bc63ec2fec9041a2209242a2524efe214349796894",
+   "signal": "0x69c8522ce8276fc9680bbd75b0e1e8e981812b1edb1fe752f3d7f70f00802a57",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for total_supply"
+  },
+  {
+   "task": "supply-usdc",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "4955 zk-supply-guard",
+   "at": "2026-12-02T17:57:11.215Z",
+   "latencyMs": 4421,
+   "costUsd": 0.01,
+   "answer": {
+    "total_supply": 45010579545.54653
+   },
+   "receipt": "0x86fc7b274da35c6251aa268b9f62d4b0b17fb02e45e8f6149c6341faaa049ea9",
+   "signal": "0xd4d8ccacf7cdf9371b3489c9b03b651cda62d008b9b933f6fe9fdfe9449a59a6",
+   "value": 45010579545.54653,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "45010579545.55 within [44965568966.00, 45055590922.40]"
+  },
+  {
+   "task": "supply-usdc",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "5937 verifywire-token-total-supply",
+   "at": "2026-12-02T17:57:11.216Z",
+   "latencyMs": 7245,
+   "costUsd": 0.01,
+   "answer": {
+    "total_supply": 45010579545.54653
+   },
+   "receipt": "0xcac810fdca0455daa0dc71fb71b370bb9dadf2d2f38781f029555d4c099af5dd",
+   "signal": "0xd4f121d1ba71e1bfaea6845c7db649c7315186e35cd52793dce37c2ae8cd296e",
+   "value": 45010579545.54653,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "45010579545.55 within [44965568966.00, 45055590922.40]"
+  },
+  {
+   "task": "supply-usdt",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "4865 por-attest",
+   "at": "2026-12-02T17:57:26.029Z",
+   "latencyMs": 5228,
+   "costUsd": 0.01,
+   "answer": {
+    "assets": [
+     {
+      "asset": "FBTC",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0xfb010c715Ff2B85DB9c896f0C030bF9329638905",
+      "heartbeat_seconds": 86400,
+      "name": "FBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "iBTC",
+      "chain": "arbitrum",
+      "comparable": true,
+      "feed": "0x0543Bb6b5A57E3e7569237b67321eAB773e41401",
+      "heartbeat_seconds": 86400,
+      "name": "iBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "AAVE.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x14C4c668E34c09E1FBA823aD5DB47F60aeBDD4F7",
+      "heartbeat_seconds": 86400,
+      "name": "AAVE.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "DAI.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x976D7fAc81A49FA71EF20694a3C56B9eFB93c30B",
+      "heartbeat_seconds": 86400,
+      "name": "DAI.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "LINK.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x943cEF1B112Ca9FD7EDaDC9A46477d3812a382b6",
+      "heartbeat_seconds": 86400,
+      "name": "LINK.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "BTC.b",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xaaac35A8E89aB5708B7310aBEe44796e09A9e104",
+      "heartbeat_seconds": 86400,
+      "name": "Lombard BTC.b Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDC.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x63769951E4cfDbDC653dD9BBde63D2Ce0746e5F2",
+      "heartbeat_seconds": 86400,
+      "name": "USDC.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDT.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x94D8c2548018C27F1aa078A23C4158206bE1CC72",
+      "heartbeat_seconds": 86400,
+      "name": "USDT.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WBTC.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xebEfEAA58636DF9B20a4fAd78Fad8759e6A20e87",
+      "heartbeat_seconds": 86400,
+      "name": "WBTC.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WETH.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xDDaf9290D057BfA12d7576e6dADC109421F31948",
+      "heartbeat_seconds": 86400,
+      "name": "WETH.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "cbBTC",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0x0F8E057D1D7b282EF968D26E9cB432617dF52519",
+      "heartbeat_seconds": 86400,
+      "name": "cbBTC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "FRNT",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0xB93901c344325f89630C56458eD1dD27a76a2FCd",
+      "heartbeat_seconds": 86400,
+      "name": "FRNT Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "GLDY",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0xf488FA1B4Ac8210bf0b2d212176ca28c48F86708",
+      "heartbeat_seconds": 86400,
+      "name": "GLDY Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "iBTC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x7FCED5198e43ec93Ef2179DFC70a8dcf494DcB80",
+      "heartbeat_seconds": 86400,
+      "name": "iBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDO",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0x5218Ebeb96bD2bAFe21F9b143f5672552629ba79",
+      "heartbeat_seconds": 86400,
+      "name": "USDO Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "enzoBTC",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0xEC5BF47f443d92b1BedF9058A472d91461e4F9b3",
+      "heartbeat_seconds": 86400,
+      "name": "enzoBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "bsc",
+      "comparable": false,
+      "feed": "0x81ca991cEf14e7bFB3fa8cc70303a2DEaEb09A42",
+      "heartbeat_seconds": 86400,
+      "name": "Solv Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "bsc",
+      "comparable": false,
+      "feed": "0x657b128a4936542A48a40C320BFfa3F44043583a",
+      "heartbeat_seconds": 86400,
+      "name": "SolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "U (United Stables)",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0xFa8e834DD2200923C706e6438d9030dB029B0c18",
+      "heartbeat_seconds": 86400,
+      "name": "United Stables U Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDu",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0x2577638066F86C235E2c93bcdE24D5BC849f337E",
+      "heartbeat_seconds": 86400,
+      "name": "USDu Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "BGBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xADcc914F882965Ef1B2f1043522b3B81ED081491",
+      "heartbeat_seconds": 86400,
+      "name": "BGBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "C1USD",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xAFa801e508613be7CA88D2d0fDB3F84f4c1B0384",
+      "heartbeat_seconds": 86400,
+      "name": "C1USD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "cbBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xcBe87Dc0Cf9d807848a3E703B01A90B28eCFb2a7",
+      "heartbeat_seconds": 86400,
+      "name": "cbBTC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "eETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xC8cd82067eA907EA4af81b625d2bB653E21b5156",
+      "heartbeat_seconds": 86400,
+      "name": "eETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "FBTC",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x75A0d3264a949C2C920d7F25Df174af1FaF73399",
+      "heartbeat_seconds": 86400,
+      "name": "FBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "HBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x0A8cD0115B1EE87EbA5b8E06A9a15ED93e230f7a",
+      "heartbeat_seconds": 259200,
+      "name": "HBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "KAG",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x3F0543aA057BcAeA152Fe9462Cb3ffaB305a6F8D",
+      "heartbeat_seconds": 86400,
+      "name": "KAG Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "KAU",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xaB5Dd7DD7669072a1Ef27c0ba241120A27A1aeC3",
+      "heartbeat_seconds": 86400,
+      "name": "KAU Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "LBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x70c158c7731Da2C14BC84aEBa39A4FF703DDc7d2",
+      "heartbeat_seconds": 86400,
+      "name": "Lombard Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xda9258AFc797Cd64d1b6FC651051224cdAB1B25E",
+      "heartbeat_seconds": 86400,
+      "name": "SolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "stETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xAd410E655C0fE4741F573152592eeb766e686CE7",
+      "heartbeat_seconds": 21600,
+      "name": "stETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "swETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x60cbE8D88EF519cF3C62414D76f50818D211fea1",
+      "heartbeat_seconds": 86400,
+      "name": "Swell ETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "rswETH",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x0c89c488e763AC2d69cB058CCAC7A8B283EE3DbA",
+      "heartbeat_seconds": 86400,
+      "name": "Swell Restaked ETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "TUSD",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xBE456fd14720C3aCCc30A2013Bffd782c9Cb75D5",
+      "heartbeat_seconds": 86400,
+      "name": "TUSD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "uniBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xc590D9fb8eE78a0909dFF341ccf717000b7b7fF2",
+      "heartbeat_seconds": 86400,
+      "name": "uniBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xa81FE04086865e63E12dD3776978E49DEEa2ea4e",
+      "heartbeat_seconds": 86400,
+      "name": "WBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "xSolvBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x461790bDAF5aeD3df6a88cB97Dec42DD0EFA73c0",
+      "heartbeat_seconds": 86400,
+      "name": "xSolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDx (Axis)",
+      "chain": "plasma",
+      "comparable": true,
+      "feed": "0x513952573a6d54140B21bbBe9edE7088340F9d8B",
+      "heartbeat_seconds": 86400,
+      "name": "Axis USDx Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bC3M",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x648E0fF6A36D58F6FCE5927cB77601b73cAdc2Af",
+      "heartbeat_seconds": 86400,
+      "name": "bC3M Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bCSPX",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x55e75d35c44A9EE1A5b05416640965EbcA4a8D33",
+      "heartbeat_seconds": 86400,
+      "name": "bCSPX Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bIB01",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0xad4395fc414Fc1575A7a38C20B0Bfdbdb09ee41A",
+      "heartbeat_seconds": 86400,
+      "name": "bIB01 Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bIBTA",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x4517002fCD31062Ea38680dF9Ee37f29528C2707",
+      "heartbeat_seconds": 86400,
+      "name": "bIBTA Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bNVDA",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x0fB2beD999da86Cb1Fdd97E746600A96141EeA09",
+      "heartbeat_seconds": 86400,
+      "name": "bNVDA Reserves / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "AoABT",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0x496DC5AAbf2f118D78816B7358e69dC784D3De65",
+      "heartbeat_seconds": 86400,
+      "name": "AoABT Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "dlcBTC",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0x47A2fBEb46553F01E7133686Fb1b5349d4823a0C",
+      "heartbeat_seconds": 86400,
+      "name": "dlcBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "RYT",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0xb966F82183E41208f594586BBF04bb6163571C48",
+      "heartbeat_seconds": 86400,
+      "name": "RYT Arbitrum / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "EmCH",
+      "chain": "avalanche",
+      "comparable": false,
+      "feed": "0x0d2807dc7FA52d3B38be564B64a2b37753C49AdD",
+      "heartbeat_seconds": 86400,
+      "name": "EmCH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "Re",
+      "chain": "avalanche",
+      "comparable": false,
+      "feed": "0xc79a363a3f849d8b3F6A1932f748eA9d4fB2f607",
+      "heartbeat_seconds": 86400,
+      "name": "Re Offchain Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARK_21Shares_BTC_ETF",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0xB366E8Efb9661323ff477CedF70f55F897D6cFeA",
+      "heartbeat_seconds": 86400,
+      "name": "ARKB Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARSx",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x4F2fe331C8EB0fb8A84A4d893C87Cf28A36Ab093",
+      "heartbeat_seconds": 86400,
+      "name": "ARSx Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "USPC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0xE1F1011D0043392174bF95F0725130E870AbACaa",
+      "heartbeat_seconds": 86400,
+      "name": "Coinshift USPC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "dlcBTC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x30A76F4E688Cf52f4A06D7AAd987A7037f3Ae6f7",
+      "heartbeat_seconds": 86400,
+      "name": "dlcBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "Tenbin Aggregated Off-Chain Reserves",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x7b1C8C60c05913aF3Aa21BaE3B32A02Ab4f39Bd3",
+      "heartbeat_seconds": 86400,
+      "name": "Tenbin Aggregated Off-Chain Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "21Shares_Ethereum_ETF",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x0b68ac37a1668DAaab1882543368E076C38C40e9",
+      "heartbeat_seconds": 86400,
+      "name": "TETH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ION",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x016E9B9FEF398Da65eF33346cD2E3d717185A8B2",
+      "heartbeat_seconds": 86400,
+      "name": "ION Digital Total Reserve Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "NXMTY",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0xCc72039A141c6e34a779eF93AEF5eB4C82A893c7",
+      "heartbeat_seconds": 86400,
+      "name": "Nexus wETH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "USDW",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0xe2c4E28D938aA42A5c5EDD5193f7BD2a972Bf7Bf",
+      "heartbeat_seconds": 43200,
+      "name": "USDW Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "rwaUSD",
+      "chain": "ink",
+      "comparable": false,
+      "feed": "0x4fB590Ab28D9aD7603775c8a85d2f18b796a6583",
+      "heartbeat_seconds": 86400,
+      "name": "Multipli rwaUSD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARB",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x9651C988e590E571b28561c05aF5598d3e73cA31",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Arbitrum ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "AVAX",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xa9d0B1F1D7b5C4129b27EcE9a4562B32dB33343C",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Avalanche ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "BTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x640349aa5A2A37ad628F9c934Dd78A3Dd45F7933",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Bitcoin ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "BTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x6C7f319E76456749Ee291EdB8bD0027e5E5d3298",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Bitcoin Prime ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ETH",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x8Ef4207CBC405085B6740fc931114cAFCD1d9158",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Chainlink ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "LTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x1e40d659b382B7e3504F6b218267eb7405F4AaA7",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Litecoin ETP Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "POL",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x4C92f5b4f8AE43D5DB11f4b87e6D9156e064F4F0",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Polygon ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ADA",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xaC6eCc82b5c30Cc6EC9FE97B0627B29863a36fcf",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Cardano ETP Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ETH",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x675aF77D9266BF28042b0965C11e223153C51aFd",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Ethereum ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "DOT",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x8d8bEC17703Ac4BbdB42d3e4741C933a0d9a7331",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Polkadot ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "SOL",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x895eAD698bc4C34ad2863a20932f0d5E7896F11c",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Solana ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "XLM",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xebE1590Be4700994b9b373c860BabeA57b681296",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Stellar ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "XRP",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xa29660E9B69da3399141cBDDFb819451b1d530Ae",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune XRP ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "CGT",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x4e9fc7480c16F3FE5d956C0759eE6b4808d1F5D7",
+      "heartbeat_seconds": 86400,
+      "name": "CGT Proof of Reserves (ETH)",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "COPW",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x1d22c334621364F16f050076eE15Acd5eb8225Ce",
+      "heartbeat_seconds": 86400,
+      "name": "COPW Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "RYT",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x6b20c92A1D73A9232383DEcD698Ff559eFa0c31A",
+      "heartbeat_seconds": 86400,
+      "name": "RYT Polygon Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     }
+    ],
+    "count": 74,
+    "issuer_attested": [
+     {
+      "asset": "USDC",
+      "cadence": "monthly",
+      "issuer": "Circle",
+      "name": "USD Coin",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum",
+       "base",
+       "arbitrum",
+       "polygon",
+       "avalanche",
+       "optimism",
+       "solana"
+      ],
+      "transparency_page": "https://www.circle.com/transparency",
+      "unit": "USD"
+     },
+     {
+      "asset": "USDT",
+      "cadence": "quarterly",
+      "issuer": "Tether",
+      "name": "Tether USD",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "tron",
+       "avalanche",
+       "ethereum",
+       "solana"
+      ],
+      "transparency_page": "https://tether.to/en/transparency/",
+      "unit": "USD"
+     },
+     {
+      "asset": "XAUT",
+      "cadence": "quarterly",
+      "issuer": "Tether (TG Commodities)",
+      "name": "Tether Gold",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://gold.tether.to/",
+      "unit": "troy oz"
+     },
+     {
+      "asset": "PAXG",
+      "cadence": "monthly",
+      "issuer": "Paxos",
+      "name": "Pax Gold",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://www.paxos.com/paxg-transparency",
+      "unit": "troy oz"
+     },
+     {
+      "asset": "PYUSD",
+      "cadence": "monthly",
+      "issuer": "Paxos (for PayPal)",
+      "name": "PayPal USD",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum",
+       "arbitrum",
+       "solana"
+      ],
+      "transparency_page": "https://www.paxos.com/pyusd-transparency",
+      "unit": "USD"
+     },
+     {
+      "asset": "USDe",
+      "cadence": "daily",
+      "issuer": "Ethena",
+      "name": "Ethena USDe",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://app.ethena.fi/dashboards/transparency",
+      "unit": "USD"
+     }
+    ]
+   },
+   "receipt": "0x943234a4b6dc1a5c2ccd90ac028a2560cb604c7b70da094e3cd0771a951a6d77",
+   "signal": "0xa7d2a485fd83562f2b94f55a56f83b6667b57826253a8b50c942c8ca0b18d44f",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for total_supply"
+  },
+  {
+   "task": "supply-usdt",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "4955 zk-supply-guard",
+   "at": "2026-12-02T17:57:26.029Z",
+   "latencyMs": 5236,
+   "costUsd": 0.01,
+   "answer": {
+    "total_supply": 80281676136.94473
+   },
+   "receipt": "0x24f0111143211e42ba4d1af41c6223d562800ff0172117e9ab1f67f104e42b2c",
+   "signal": "0x738ca1320fdce7d99f00556e8e595e6e8a4edc4902072857c50eb15eeb01a281",
+   "value": 80281676136.94473,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "80281676136.94 within [80201394460.81, 80361957813.08]"
+  },
+  {
+   "task": "supply-usdt",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "5937 verifywire-token-total-supply",
+   "at": "2026-12-02T17:57:26.030Z",
+   "latencyMs": 3179,
+   "costUsd": 0,
+   "answer": null,
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "error_503",
+   "detail": "expected a 402 challenge, got 503"
+  },
+  {
+   "task": "supply-ustb",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "4865 por-attest",
+   "at": "2026-12-02T17:57:42.402Z",
+   "latencyMs": 5320,
+   "costUsd": 0.01,
+   "answer": {
+    "assets": [
+     {
+      "asset": "FBTC",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0xfb010c715Ff2B85DB9c896f0C030bF9329638905",
+      "heartbeat_seconds": 86400,
+      "name": "FBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "iBTC",
+      "chain": "arbitrum",
+      "comparable": true,
+      "feed": "0x0543Bb6b5A57E3e7569237b67321eAB773e41401",
+      "heartbeat_seconds": 86400,
+      "name": "iBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "AAVE.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x14C4c668E34c09E1FBA823aD5DB47F60aeBDD4F7",
+      "heartbeat_seconds": 86400,
+      "name": "AAVE.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "DAI.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x976D7fAc81A49FA71EF20694a3C56B9eFB93c30B",
+      "heartbeat_seconds": 86400,
+      "name": "DAI.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "LINK.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x943cEF1B112Ca9FD7EDaDC9A46477d3812a382b6",
+      "heartbeat_seconds": 86400,
+      "name": "LINK.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "BTC.b",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xaaac35A8E89aB5708B7310aBEe44796e09A9e104",
+      "heartbeat_seconds": 86400,
+      "name": "Lombard BTC.b Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDC.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x63769951E4cfDbDC653dD9BBde63D2Ce0746e5F2",
+      "heartbeat_seconds": 86400,
+      "name": "USDC.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDT.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x94D8c2548018C27F1aa078A23C4158206bE1CC72",
+      "heartbeat_seconds": 86400,
+      "name": "USDT.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WBTC.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xebEfEAA58636DF9B20a4fAd78Fad8759e6A20e87",
+      "heartbeat_seconds": 86400,
+      "name": "WBTC.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WETH.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xDDaf9290D057BfA12d7576e6dADC109421F31948",
+      "heartbeat_seconds": 86400,
+      "name": "WETH.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "cbBTC",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0x0F8E057D1D7b282EF968D26E9cB432617dF52519",
+      "heartbeat_seconds": 86400,
+      "name": "cbBTC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "FRNT",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0xB93901c344325f89630C56458eD1dD27a76a2FCd",
+      "heartbeat_seconds": 86400,
+      "name": "FRNT Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "GLDY",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0xf488FA1B4Ac8210bf0b2d212176ca28c48F86708",
+      "heartbeat_seconds": 86400,
+      "name": "GLDY Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "iBTC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x7FCED5198e43ec93Ef2179DFC70a8dcf494DcB80",
+      "heartbeat_seconds": 86400,
+      "name": "iBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDO",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0x5218Ebeb96bD2bAFe21F9b143f5672552629ba79",
+      "heartbeat_seconds": 86400,
+      "name": "USDO Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "enzoBTC",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0xEC5BF47f443d92b1BedF9058A472d91461e4F9b3",
+      "heartbeat_seconds": 86400,
+      "name": "enzoBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "bsc",
+      "comparable": false,
+      "feed": "0x81ca991cEf14e7bFB3fa8cc70303a2DEaEb09A42",
+      "heartbeat_seconds": 86400,
+      "name": "Solv Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "bsc",
+      "comparable": false,
+      "feed": "0x657b128a4936542A48a40C320BFfa3F44043583a",
+      "heartbeat_seconds": 86400,
+      "name": "SolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "U (United Stables)",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0xFa8e834DD2200923C706e6438d9030dB029B0c18",
+      "heartbeat_seconds": 86400,
+      "name": "United Stables U Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDu",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0x2577638066F86C235E2c93bcdE24D5BC849f337E",
+      "heartbeat_seconds": 86400,
+      "name": "USDu Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "BGBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xADcc914F882965Ef1B2f1043522b3B81ED081491",
+      "heartbeat_seconds": 86400,
+      "name": "BGBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "C1USD",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xAFa801e508613be7CA88D2d0fDB3F84f4c1B0384",
+      "heartbeat_seconds": 86400,
+      "name": "C1USD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "cbBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xcBe87Dc0Cf9d807848a3E703B01A90B28eCFb2a7",
+      "heartbeat_seconds": 86400,
+      "name": "cbBTC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "eETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xC8cd82067eA907EA4af81b625d2bB653E21b5156",
+      "heartbeat_seconds": 86400,
+      "name": "eETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "FBTC",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x75A0d3264a949C2C920d7F25Df174af1FaF73399",
+      "heartbeat_seconds": 86400,
+      "name": "FBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "HBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x0A8cD0115B1EE87EbA5b8E06A9a15ED93e230f7a",
+      "heartbeat_seconds": 259200,
+      "name": "HBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "KAG",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x3F0543aA057BcAeA152Fe9462Cb3ffaB305a6F8D",
+      "heartbeat_seconds": 86400,
+      "name": "KAG Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "KAU",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xaB5Dd7DD7669072a1Ef27c0ba241120A27A1aeC3",
+      "heartbeat_seconds": 86400,
+      "name": "KAU Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "LBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x70c158c7731Da2C14BC84aEBa39A4FF703DDc7d2",
+      "heartbeat_seconds": 86400,
+      "name": "Lombard Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xda9258AFc797Cd64d1b6FC651051224cdAB1B25E",
+      "heartbeat_seconds": 86400,
+      "name": "SolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "stETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xAd410E655C0fE4741F573152592eeb766e686CE7",
+      "heartbeat_seconds": 21600,
+      "name": "stETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "swETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x60cbE8D88EF519cF3C62414D76f50818D211fea1",
+      "heartbeat_seconds": 86400,
+      "name": "Swell ETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "rswETH",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x0c89c488e763AC2d69cB058CCAC7A8B283EE3DbA",
+      "heartbeat_seconds": 86400,
+      "name": "Swell Restaked ETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "TUSD",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xBE456fd14720C3aCCc30A2013Bffd782c9Cb75D5",
+      "heartbeat_seconds": 86400,
+      "name": "TUSD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "uniBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xc590D9fb8eE78a0909dFF341ccf717000b7b7fF2",
+      "heartbeat_seconds": 86400,
+      "name": "uniBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xa81FE04086865e63E12dD3776978E49DEEa2ea4e",
+      "heartbeat_seconds": 86400,
+      "name": "WBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "xSolvBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x461790bDAF5aeD3df6a88cB97Dec42DD0EFA73c0",
+      "heartbeat_seconds": 86400,
+      "name": "xSolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDx (Axis)",
+      "chain": "plasma",
+      "comparable": true,
+      "feed": "0x513952573a6d54140B21bbBe9edE7088340F9d8B",
+      "heartbeat_seconds": 86400,
+      "name": "Axis USDx Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bC3M",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x648E0fF6A36D58F6FCE5927cB77601b73cAdc2Af",
+      "heartbeat_seconds": 86400,
+      "name": "bC3M Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bCSPX",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x55e75d35c44A9EE1A5b05416640965EbcA4a8D33",
+      "heartbeat_seconds": 86400,
+      "name": "bCSPX Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bIB01",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0xad4395fc414Fc1575A7a38C20B0Bfdbdb09ee41A",
+      "heartbeat_seconds": 86400,
+      "name": "bIB01 Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bIBTA",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x4517002fCD31062Ea38680dF9Ee37f29528C2707",
+      "heartbeat_seconds": 86400,
+      "name": "bIBTA Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bNVDA",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x0fB2beD999da86Cb1Fdd97E746600A96141EeA09",
+      "heartbeat_seconds": 86400,
+      "name": "bNVDA Reserves / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "AoABT",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0x496DC5AAbf2f118D78816B7358e69dC784D3De65",
+      "heartbeat_seconds": 86400,
+      "name": "AoABT Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "dlcBTC",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0x47A2fBEb46553F01E7133686Fb1b5349d4823a0C",
+      "heartbeat_seconds": 86400,
+      "name": "dlcBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "RYT",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0xb966F82183E41208f594586BBF04bb6163571C48",
+      "heartbeat_seconds": 86400,
+      "name": "RYT Arbitrum / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "EmCH",
+      "chain": "avalanche",
+      "comparable": false,
+      "feed": "0x0d2807dc7FA52d3B38be564B64a2b37753C49AdD",
+      "heartbeat_seconds": 86400,
+      "name": "EmCH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "Re",
+      "chain": "avalanche",
+      "comparable": false,
+      "feed": "0xc79a363a3f849d8b3F6A1932f748eA9d4fB2f607",
+      "heartbeat_seconds": 86400,
+      "name": "Re Offchain Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARK_21Shares_BTC_ETF",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0xB366E8Efb9661323ff477CedF70f55F897D6cFeA",
+      "heartbeat_seconds": 86400,
+      "name": "ARKB Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARSx",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x4F2fe331C8EB0fb8A84A4d893C87Cf28A36Ab093",
+      "heartbeat_seconds": 86400,
+      "name": "ARSx Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "USPC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0xE1F1011D0043392174bF95F0725130E870AbACaa",
+      "heartbeat_seconds": 86400,
+      "name": "Coinshift USPC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "dlcBTC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x30A76F4E688Cf52f4A06D7AAd987A7037f3Ae6f7",
+      "heartbeat_seconds": 86400,
+      "name": "dlcBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "Tenbin Aggregated Off-Chain Reserves",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x7b1C8C60c05913aF3Aa21BaE3B32A02Ab4f39Bd3",
+      "heartbeat_seconds": 86400,
+      "name": "Tenbin Aggregated Off-Chain Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "21Shares_Ethereum_ETF",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x0b68ac37a1668DAaab1882543368E076C38C40e9",
+      "heartbeat_seconds": 86400,
+      "name": "TETH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ION",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x016E9B9FEF398Da65eF33346cD2E3d717185A8B2",
+      "heartbeat_seconds": 86400,
+      "name": "ION Digital Total Reserve Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "NXMTY",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0xCc72039A141c6e34a779eF93AEF5eB4C82A893c7",
+      "heartbeat_seconds": 86400,
+      "name": "Nexus wETH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "USDW",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0xe2c4E28D938aA42A5c5EDD5193f7BD2a972Bf7Bf",
+      "heartbeat_seconds": 43200,
+      "name": "USDW Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "rwaUSD",
+      "chain": "ink",
+      "comparable": false,
+      "feed": "0x4fB590Ab28D9aD7603775c8a85d2f18b796a6583",
+      "heartbeat_seconds": 86400,
+      "name": "Multipli rwaUSD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARB",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x9651C988e590E571b28561c05aF5598d3e73cA31",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Arbitrum ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "AVAX",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xa9d0B1F1D7b5C4129b27EcE9a4562B32dB33343C",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Avalanche ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "BTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x640349aa5A2A37ad628F9c934Dd78A3Dd45F7933",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Bitcoin ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "BTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x6C7f319E76456749Ee291EdB8bD0027e5E5d3298",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Bitcoin Prime ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ETH",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x8Ef4207CBC405085B6740fc931114cAFCD1d9158",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Chainlink ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "LTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x1e40d659b382B7e3504F6b218267eb7405F4AaA7",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Litecoin ETP Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "POL",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x4C92f5b4f8AE43D5DB11f4b87e6D9156e064F4F0",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Polygon ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ADA",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xaC6eCc82b5c30Cc6EC9FE97B0627B29863a36fcf",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Cardano ETP Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ETH",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x675aF77D9266BF28042b0965C11e223153C51aFd",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Ethereum ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "DOT",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x8d8bEC17703Ac4BbdB42d3e4741C933a0d9a7331",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Polkadot ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "SOL",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x895eAD698bc4C34ad2863a20932f0d5E7896F11c",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Solana ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "XLM",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xebE1590Be4700994b9b373c860BabeA57b681296",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Stellar ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "XRP",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xa29660E9B69da3399141cBDDFb819451b1d530Ae",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune XRP ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "CGT",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x4e9fc7480c16F3FE5d956C0759eE6b4808d1F5D7",
+      "heartbeat_seconds": 86400,
+      "name": "CGT Proof of Reserves (ETH)",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "COPW",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x1d22c334621364F16f050076eE15Acd5eb8225Ce",
+      "heartbeat_seconds": 86400,
+      "name": "COPW Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "RYT",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x6b20c92A1D73A9232383DEcD698Ff559eFa0c31A",
+      "heartbeat_seconds": 86400,
+      "name": "RYT Polygon Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     }
+    ],
+    "count": 74,
+    "issuer_attested": [
+     {
+      "asset": "USDC",
+      "cadence": "monthly",
+      "issuer": "Circle",
+      "name": "USD Coin",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum",
+       "base",
+       "arbitrum",
+       "polygon",
+       "avalanche",
+       "optimism",
+       "solana"
+      ],
+      "transparency_page": "https://www.circle.com/transparency",
+      "unit": "USD"
+     },
+     {
+      "asset": "USDT",
+      "cadence": "quarterly",
+      "issuer": "Tether",
+      "name": "Tether USD",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "tron",
+       "avalanche",
+       "ethereum",
+       "solana"
+      ],
+      "transparency_page": "https://tether.to/en/transparency/",
+      "unit": "USD"
+     },
+     {
+      "asset": "XAUT",
+      "cadence": "quarterly",
+      "issuer": "Tether (TG Commodities)",
+      "name": "Tether Gold",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://gold.tether.to/",
+      "unit": "troy oz"
+     },
+     {
+      "asset": "PAXG",
+      "cadence": "monthly",
+      "issuer": "Paxos",
+      "name": "Pax Gold",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://www.paxos.com/paxg-transparency",
+      "unit": "troy oz"
+     },
+     {
+      "asset": "PYUSD",
+      "cadence": "monthly",
+      "issuer": "Paxos (for PayPal)",
+      "name": "PayPal USD",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum",
+       "arbitrum",
+       "solana"
+      ],
+      "transparency_page": "https://www.paxos.com/pyusd-transparency",
+      "unit": "USD"
+     },
+     {
+      "asset": "USDe",
+      "cadence": "daily",
+      "issuer": "Ethena",
+      "name": "Ethena USDe",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://app.ethena.fi/dashboards/transparency",
+      "unit": "USD"
+     }
+    ]
+   },
+   "receipt": "0x91e4f0c8bea7fb9634b2abff297da0564fc499cd6e46eb8715e4b188d4654dc4",
+   "signal": "0xf380fcc8e9694fcfa2504092457aea9fd42d2b9061c4832494693c00b93666fd",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for total_supply"
+  },
+  {
+   "task": "supply-ustb",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "4955 zk-supply-guard",
+   "at": "2026-12-02T17:57:42.404Z",
+   "latencyMs": 5142,
+   "costUsd": 0.01,
+   "answer": {
+    "total_supply": 40249445.329351
+   },
+   "receipt": "0xa15998956390293f34536678c410f30deea574ccabbd1359262c33acd51b061f",
+   "signal": "0x1f43f080a566e51ef913468ac9013fc25f9c1d118386cd2b7972a3cc9231b163",
+   "value": 40249445.329351,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "40249445.33 within [40209195.88, 40289694.77]"
+  },
+  {
+   "task": "supply-ustb",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "5937 verifywire-token-total-supply",
+   "at": "2026-12-02T17:57:42.406Z",
+   "latencyMs": 7621,
+   "costUsd": 0.01,
+   "answer": {
+    "total_supply": 40249445.329351
+   },
+   "receipt": "0xa2d1feb1d693d7dde247f380044b9dde63d2a1ccdc88fce61c0c5462802809d7",
+   "signal": "0xce7052dcc7580a0de59e636341732c629f53799f99128705b16a17b80bf8f45b",
+   "value": 40249445.329351,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "40249445.33 within [40209195.88, 40289694.77]"
+  },
+  {
+   "task": "gas-ethereum",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:36:45.588Z",
+   "latencyMs": 4990,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 113,
+    "completion": 550,
+    "total": 663
+   },
+   "answer": {
+    "gas_price_gwei": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "gas-base",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:36:50.619Z",
+   "latencyMs": 2901,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 111,
+    "completion": 487,
+    "total": 598
+   },
+   "answer": {
+    "gas_price_gwei": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "gas-arbitrum",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:36:53.521Z",
+   "latencyMs": 4573,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 114,
+    "completion": 647,
+    "total": 761
+   },
+   "answer": {
+    "gas_price_gwei": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "gas-polygon",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:36:58.097Z",
+   "latencyMs": 2446,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 112,
+    "completion": 372,
+    "total": 484
+   },
+   "answer": {
+    "gas_price_gwei": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "price-btc",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:00.544Z",
+   "latencyMs": 3158,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 111,
+    "completion": 469,
+    "total": 580
+   },
+   "answer": {
+    "price_usd": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "price-eth",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:03.704Z",
+   "latencyMs": 3518,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 110,
+    "completion": 497,
+    "total": 607
+   },
+   "answer": {
+    "price_usd": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "price-sol",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:07.223Z",
+   "latencyMs": 3649,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 110,
+    "completion": 544,
+    "total": 654
+   },
+   "answer": {
+    "price_usd": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "price-bnb",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:10.873Z",
+   "latencyMs": 3306,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 111,
+    "completion": 486,
+    "total": 597
+   },
+   "answer": {
+    "price_usd": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "cve-2021-44228",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:14.180Z",
+   "latencyMs": 17446,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 136,
+    "completion": 1725,
+    "total": 1861
+   },
+   "answer": {
+    "cvss_score": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "cve-2014-0160",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:31.629Z",
+   "latencyMs": 11000,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 134,
+    "completion": 1298,
+    "total": 1432
+   },
+   "answer": {
+    "cvss_score": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "cve-2023-4863",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:42.630Z",
+   "latencyMs": 9231,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 134,
+    "completion": 1069,
+    "total": 1203
+   },
+   "answer": {
+    "cvss_score": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "cve-2024-3094",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:51.862Z",
+   "latencyMs": 6198,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 134,
+    "completion": 734,
+    "total": 868
+   },
+   "answer": {
+    "cvss_score": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "sanctions-garantex-europe",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:58.061Z",
+   "latencyMs": 2445,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 120,
+    "completion": 362,
+    "total": 482
+   },
+   "answer": {
+    "matched": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "sanctions-lazarus",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:00.507Z",
+   "latencyMs": 16433,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 116,
+    "completion": 811,
+    "total": 927
+   },
+   "answer": {
+    "matched": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "sanctions-grinex",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:16.942Z",
+   "latencyMs": 5630,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 114,
+    "completion": 570,
+    "total": 684
+   },
+   "answer": {
+    "matched": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "sanctions-nvidia",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:22.573Z",
+   "latencyMs": 3102,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 116,
+    "completion": 436,
+    "total": 552
+   },
+   "answer": {
+    "matched": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "supply-usdc",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:25.677Z",
+   "latencyMs": 4912,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 115,
+    "completion": 480,
+    "total": 595
+   },
+   "answer": {
+    "total_supply": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "supply-usdt",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:30.590Z",
+   "latencyMs": 3835,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 115,
+    "completion": 624,
+    "total": 739
+   },
+   "answer": {
+    "total_supply": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "supply-ustb",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:34.426Z",
+   "latencyMs": 4127,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 198,
+    "completion": 550,
+    "total": 748
+   },
+   "answer": {
+    "total_supply": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "fx-eur",
+   "intent": "FX_NOW_EUR",
+   "kind": "fx",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:38.556Z",
+   "latencyMs": 4231,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 116,
+    "completion": 411,
+    "total": 527
+   },
+   "answer": {
+    "rate": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "fx-cad",
+   "intent": "FX_NOW_CAD",
+   "kind": "fx",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:42.789Z",
+   "latencyMs": 3162,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 114,
+    "completion": 404,
+    "total": 518
+   },
+   "answer": {
+    "rate": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "weather-london",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:45.952Z",
+   "latencyMs": 2552,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 110,
+    "completion": 397,
+    "total": 507
+   },
+   "answer": {
+    "temperature_c": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "weather-tokyo",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:48.505Z",
+   "latencyMs": 2559,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 110,
+    "completion": 338,
+    "total": 448
+   },
+   "answer": {
+    "temperature_c": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "weather-lagos",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:51.065Z",
+   "latencyMs": 2282,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 111,
+    "completion": 402,
+    "total": 513
+   },
+   "answer": {
+    "temperature_c": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "gas-ethereum",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:38:53.348Z",
+   "latencyMs": 2922,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 113,
+    "completion": 97,
+    "total": 210
+   },
+   "answer": {
+    "gas_price_gwei": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "gas-base",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:38:56.271Z",
+   "latencyMs": 1556,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 111,
+    "completion": 64,
+    "total": 175
+   },
+   "answer": {
+    "gas_price_gwei": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "gas-arbitrum",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:38:57.829Z",
+   "latencyMs": 4281,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 114,
+    "completion": 132,
+    "total": 246
+   },
+   "answer": {
+    "gas_price_gwei": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "gas-polygon",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:02.111Z",
+   "latencyMs": 2290,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 112,
+    "completion": 133,
+    "total": 245
+   },
+   "answer": {
+    "gas_price_gwei": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "price-btc",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:04.403Z",
+   "latencyMs": 3216,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 111,
+    "completion": 129,
+    "total": 240
+   },
+   "answer": {
+    "price_usd": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "price-eth",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:07.620Z",
+   "latencyMs": 4307,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 110,
+    "completion": 129,
+    "total": 239
+   },
+   "answer": {
+    "price_usd": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "price-sol",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:11.928Z",
+   "latencyMs": 3660,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 110,
+    "completion": 128,
+    "total": 238
+   },
+   "answer": {
+    "price_usd": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "price-bnb",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:15.589Z",
+   "latencyMs": 2961,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 111,
+    "completion": 129,
+    "total": 240
+   },
+   "answer": {
+    "price_usd": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "cve-2021-44228",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:18.551Z",
+   "latencyMs": 31996,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 136,
+    "completion": 447,
+    "total": 583
+   },
+   "answer": {
+    "cvss_score": 10,
+    "as_of": "2021-12-10"
+   },
+   "value": 10,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "10 within [9.95, 10.05]"
+  },
+  {
+   "task": "cve-2014-0160",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:50.549Z",
+   "latencyMs": 14361,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 134,
+    "completion": 542,
+    "total": 676
+   },
+   "answer": {
+    "cvss_score": 7.5,
+    "as_of": "NVD"
+   },
+   "value": 7.5,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "7.5 within [7.45, 7.55]"
+  },
+  {
+   "task": "cve-2023-4863",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:04.917Z",
+   "latencyMs": 12517,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 134,
+    "completion": 532,
+    "total": 666
+   },
+   "answer": {
+    "cvss_score": 8.8,
+    "as_of": "2023-09-08"
+   },
+   "value": 8.8,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "8.8 within [8.75, 8.85]"
+  },
+  {
+   "task": "cve-2024-3094",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:17.435Z",
+   "latencyMs": 8989,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 134,
+    "completion": 270,
+    "total": 404
+   },
+   "answer": {
+    "cvss_score": 10,
+    "as_of": "2024-06 (knowledge cutoff)"
+   },
+   "value": 10,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "10 within [9.95, 10.05]"
+  },
+  {
+   "task": "sanctions-garantex-europe",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:26.425Z",
+   "latencyMs": 7094,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 120,
+    "completion": 448,
+    "total": 568
+   },
+   "answer": {
+    "matched": true,
+    "as_of": "2024-06"
+   },
+   "value": true,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "listed: 36025 GARANTEX EUROPE OU"
+  },
+  {
+   "task": "sanctions-lazarus",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:33.520Z",
+   "latencyMs": 9913,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 116,
+    "completion": 491,
+    "total": 607
+   },
+   "answer": {
+    "matched": true,
+    "as_of": "2024-06"
+   },
+   "value": true,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "listed: 27307 LAZARUS GROUP"
+  },
+  {
+   "task": "sanctions-grinex",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:43.435Z",
+   "latencyMs": 2275,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 114,
+    "completion": 112,
+    "total": 226
+   },
+   "answer": {
+    "matched": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "sanctions-nvidia",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:45.714Z",
+   "latencyMs": 2386,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 116,
+    "completion": 142,
+    "total": 258
+   },
+   "answer": {
+    "matched": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "supply-usdc",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:48.101Z",
+   "latencyMs": 3229,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 115,
+    "completion": 115,
+    "total": 230
+   },
+   "answer": {
+    "total_supply": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "supply-usdt",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:51.332Z",
+   "latencyMs": 5206,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 115,
+    "completion": 120,
+    "total": 235
+   },
+   "answer": {
+    "total_supply": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "supply-ustb",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:56.539Z",
+   "latencyMs": 11493,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 198,
+    "completion": 161,
+    "total": 359
+   },
+   "answer": {
+    "total_supply": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "fx-eur",
+   "intent": "FX_NOW_EUR",
+   "kind": "fx",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:41:08.034Z",
+   "latencyMs": 2675,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 116,
+    "completion": 132,
+    "total": 248
+   },
+   "answer": {
+    "rate": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "fx-cad",
+   "intent": "FX_NOW_CAD",
+   "kind": "fx",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:41:10.712Z",
+   "latencyMs": 4540,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 114,
+    "completion": 131,
+    "total": 245
+   },
+   "answer": {
+    "rate": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "weather-london",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:41:15.253Z",
+   "latencyMs": 4260,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 110,
+    "completion": 124,
+    "total": 234
+   },
+   "answer": {
+    "temperature_c": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "weather-tokyo",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:41:19.514Z",
+   "latencyMs": 2579,
+   "costUsd": 0,
+   "tokens": {
+    "prompt": 110,
+    "completion": 102,
+    "total": 212
+   },
+   "answer": {
+    "temperature_c": null,
+    "as_of": null
+   },
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "declined",
+   "detail": "the model gave no value (null or echoed the question)"
+  },
+  {
+   "task": "weather-lagos",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:41:22.096Z",
+   "latencyMs": 32,
+   "costUsd": 0,
+   "answer": null,
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "error",
+   "detail": "HTTP 502: {\"type\":\"about:blank\",\"title\":\"Bad Gateway\",\"status\":502,\"detail\":\"Upstream request failed.\"}\n"
+  },
+  {
+   "task": "gas-ethereum",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6194 truvian-onchain-truth",
+   "at": "2026-12-02T17:34:31.416Z",
+   "latencyMs": 11172,
+   "costUsd": 0.01,
+   "answer": {
+    "chain": "ethereum",
+    "gas_price_gwei": 0.159482699,
+    "transfer_fee_usd": null,
+    "as_of": "2026-12-02T17:34:23.000Z"
+   },
+   "receipt": "0xfe0ab15eea26c96ec18f3c134e2295ce6723fbfac16e75a917832762b2fef4ce",
+   "signal": "0x86e8788029c99801b651d08f1e1d04a0c254738f6cbceb765467e0e7b22256db",
+   "value": 0.159482699,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 0.159483 within [0.0777413, 0.242323]"
+  },
+  {
+   "task": "gas-base",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6194 truvian-onchain-truth",
+   "at": "2026-12-02T17:34:45.209Z",
+   "latencyMs": 42316,
+   "costUsd": 0.02,
+   "answer": {
+    "chain": "base",
+    "gas_price_gwei": 0.006,
+    "transfer_fee_usd": null,
+    "as_of": "2026-12-02T17:34:47.000Z"
+   },
+   "receipt": "0xc1b8011d2bd64b4636021a18debced4c7a33624c74a008bbfddb7ed0762d82e1",
+   "signal": "0xba40d39c6fe8e68a66e32d12815cfb6ce3c00c2234a6ebdeda800ad0f3a6c95f",
+   "value": 0.006,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 0.006 within [0.001, 0.011]"
+  },
+  {
+   "task": "gas-arbitrum",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6194 truvian-onchain-truth",
+   "at": "2026-12-02T17:35:16.047Z",
+   "latencyMs": 48287,
+   "costUsd": 0.02,
+   "answer": {
+    "chain": "arbitrum",
+    "gas_price_gwei": 0.020002,
+    "transfer_fee_usd": null,
+    "as_of": "2026-12-02T17:35:19.000Z"
+   },
+   "receipt": "0x8fa8f657424aab1e0171d1b8adf1edcc779f8e977817810d15340a66d5d59f88",
+   "signal": "0xe49a1034ee21c1e6308b485842aba2c6442d3096cecfc1ff4ef0f7415ed6a8eb",
+   "value": 0.020002,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 0.020002 within [0.008, 0.032051]"
+  },
+  {
+   "task": "gas-polygon",
+   "intent": "GAS_PRICE_GENERAL",
+   "kind": "gas",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6194 truvian-onchain-truth",
+   "at": "2026-12-02T17:35:54.493Z",
+   "latencyMs": 10913,
+   "costUsd": 0.01,
+   "answer": {
+    "chain": "polygon",
+    "gas_price_gwei": 279.68096012,
+    "transfer_fee_usd": null,
+    "as_of": "2026-12-02T17:35:58.000Z"
+   },
+   "receipt": "0x367d58eb34df0a786ae13489b1c76a4f4a6fef09d4d0dae99c62ab86fb39b125",
+   "signal": "0xddcb8ee847cc14e915bfd5359c9975335b2a2b25cd24e156e9b2fff582f0cea6",
+   "value": 279.68096012,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 279.681 within [138.176, 425.605]"
+  },
+  {
+   "task": "price-btc",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6282 0-zk-usd-price",
+   "at": "2026-12-02T17:36:05.932Z",
+   "latencyMs": 3680,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 59489.8
+   },
+   "receipt": "0x1b90fd82cd40b42f1b9cc9f706baa2454aca1d55f664a1d59e26dff5909caa4c",
+   "signal": "0x9fdc149224844befdd416ab9f967c77187a30b593fed23c51fedf66f688f6c35",
+   "value": 59489.8,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 1 used after 1 paid ask(s): 59489.80 within [58861.90, 60082.88]"
+  },
+  {
+   "task": "price-eth",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6282 0-zk-usd-price",
+   "at": "2026-12-02T17:36:15.089Z",
+   "latencyMs": 2589,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 1667.66
+   },
+   "receipt": "0x30e40a392bcc13e5d01017f8bd2330350be9765667ba8a926fa31d3d2bb01c22",
+   "signal": "0x9917ae3c435c971096f8849e854d4ea620936bef9fef47e5358be8e5b6c331ec",
+   "value": 1667.66,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 1 used after 1 paid ask(s): 1667.66 within [1650.05, 1684.12]"
+  },
+  {
+   "task": "price-sol",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6282 0-zk-usd-price",
+   "at": "2026-12-02T17:36:23.923Z",
+   "latencyMs": 3049,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 72.25
+   },
+   "receipt": "0xd7a97c8209eda9f7e182b7c0475f9a2133b56b58de0c1f376db007dd41a0cd9b",
+   "signal": "0x2e4ac8a4a70727d2a45e429caca69735da32e9b8420594cda7af6c23dece87a6",
+   "value": null,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "no_truth",
+   "detail": "rank 1 used after 1 paid ask(s): only 1 of 2 sources answered"
+  },
+  {
+   "task": "price-bnb",
+   "intent": "CRYPTO_PRICE_USD",
+   "kind": "crypto",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6282 0-zk-usd-price",
+   "at": "2026-12-02T17:36:32.810Z",
+   "latencyMs": 2864,
+   "costUsd": 0.01,
+   "answer": {
+    "price_usd": 563.58
+   },
+   "receipt": "0xfd13dddba8a556d7bd0a81eac02e898bd29ab8fe4d66688a8f2fc30f2eb8b68c",
+   "signal": "0x05aa6447da61374bbeda714cba59c9632b7dcb97257e8eee64a1dd8cc09ac63b",
+   "value": null,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "no_truth",
+   "detail": "rank 1 used after 1 paid ask(s): only 1 of 2 sources answered"
+  },
+  {
+   "task": "cve-2021-44228",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-routed",
+   "who": "6227 nightshift-cve",
+   "at": "2026-12-02T17:36:42.329Z",
+   "latencyMs": 46950,
+   "costUsd": 0.02,
+   "answer": {
+    "cve_id": "CVE-2021-44228",
+    "cvss_score": 10,
+    "severity": "CRITICAL",
+    "description": "Apache Log4j2 2.0-beta9 through 2.15.0 (excluding security releases 2.12.2, 2.12.3, and 2.3.1) JNDI features used in configuration, log messages, and parameters do not protect against attacker controlled LDAP and other JNDI related endpoints. An attacker who can control log messages or log message parameters can execute arbitrary code loaded from LDAP servers when message lookup substitution is enabled. From log4j 2.15.0, this behavior has been disabled by default. From version 2.16.0 (along with 2.12.2, 2.12.3, and 2.3.1), this functionality has been completely removed. Note that this vulnerability is specific to log4j-core and does not affect log4net, log4cxx, or other Apache Logging Services projects.",
+    "published": "2021-12-10T10:15:09.143",
+    "references": null
+   },
+   "receipt": "0x8bcb38e6dfbef940106bdef7046abab3f83339930a432c2690a4c3f5c352822b",
+   "signal": "0x3ac494d877ad833658791981a9bafe8c4b31325379c96f5783859bf90b72b024",
+   "value": 10,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 10 within [9.95, 10.05]"
+  },
+  {
+   "task": "cve-2014-0160",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-routed",
+   "who": "6227 nightshift-cve",
+   "at": "2026-12-02T17:37:14.380Z",
+   "latencyMs": 40515,
+   "costUsd": 0.02,
+   "answer": {
+    "cve_id": "CVE-2014-0160",
+    "cvss_score": 7.5,
+    "severity": "HIGH",
+    "description": "The (1) TLS and (2) DTLS implementations in OpenSSL 1.0.1 before 1.0.1g do not properly handle Heartbeat Extension packets, which allows remote attackers to obtain sensitive information from process memory via crafted packets that trigger a buffer over-read, as demonstrated by reading private keys, related to d1_both.c and t1_lib.c, aka the Heartbleed bug.",
+    "published": "2014-04-07T22:55:03.893",
+    "references": null
+   },
+   "receipt": "0x6abd5116ba71ab01d0a839d2ad6de788e62fcd2412868ca5fdc00c6a433c4b78",
+   "signal": "0x63b9bfbdf4d74d8494ea018242c518ea87cbf2c98bd8c48f6541568903a773ec",
+   "value": 7.5,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 7.5 within [7.45, 7.55]"
+  },
+  {
+   "task": "cve-2023-4863",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-routed",
+   "who": "6227 nightshift-cve",
+   "at": "2026-12-02T17:37:47.151Z",
+   "latencyMs": 40917,
+   "costUsd": 0.02,
+   "answer": {
+    "cve_id": "CVE-2023-4863",
+    "cvss_score": 8.8,
+    "severity": "HIGH",
+    "description": "Heap buffer overflow in libwebp in Google Chrome prior to 116.0.5845.187 and libwebp 1.3.2 allowed a remote attacker to perform an out of bounds memory write via a crafted HTML page. (Chromium security severity: Critical)",
+    "published": "2023-09-12T15:15:24.327",
+    "references": null
+   },
+   "receipt": "0xb94c4c9c16be4d85aa458dc49cfe4977b573af264fa84960bcca01968f7a509d",
+   "signal": "0x7490bb37169a37903fbd19fa5ce3abb8c0e2f5da5d0fe1e22d9f8968cdf0103d",
+   "value": 8.8,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 8.8 within [8.75, 8.85]"
+  },
+  {
+   "task": "cve-2024-3094",
+   "intent": "CVE_LOOKUP_CVSS",
+   "kind": "cve",
+   "live": false,
+   "provider": "telegraph-routed",
+   "who": "6227 nightshift-cve",
+   "at": "2026-12-02T17:38:19.254Z",
+   "latencyMs": 42438,
+   "costUsd": 0.02,
+   "answer": {
+    "cve_id": "CVE-2024-3094",
+    "cvss_score": 10,
+    "severity": "CRITICAL",
+    "description": "Malicious code was discovered in the upstream tarballs of xz, starting with version 5.6.0. \r\nThrough a series of complex obfuscations, the liblzma build process extracts a prebuilt object file from a disguised test file existing in the source code, which is then used to modify specific functions in the liblzma code. This results in a modified liblzma library that can be used by any software linked against this library, intercepting and modifying the data interaction with this library.",
+    "published": "2024-03-29T17:15:21.150",
+    "references": null
+   },
+   "receipt": "0xcbceaa2c6b98ada0d55bd828ec3b0f67a768b2bf6140a8376967dd525e8cba11",
+   "signal": "0x23dc8c2ef2019fe8c2f495f9dc3916abc943ef8cd46bb9fcdaf9db2eaf5efc45",
+   "value": 10,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 10 within [9.95, 10.05]"
+  },
+  {
+   "task": "sanctions-garantex-europe",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-routed",
+   "who": "6209 cachet-sanctions",
+   "at": "2026-12-02T17:39:09.742Z",
+   "latencyMs": 19440,
+   "costUsd": 0.01,
+   "answer": {
+    "name": "Garantex Europe OU",
+    "matched": true,
+    "matches": [
+     "GARANTEX EUROPE OU | OFAC SDN entry 36025 | programme CYBER4, RUSSIA-EO14024 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36025",
+     "GARANTEX EUROPE OU | UK Sanctions List entry RUS1421 | programme The Russia (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list"
+    ],
+    "lists": [
+     "OFAC SDN (2026-11-23)",
+     "UK Sanctions List (2026-12-01)"
+    ],
+    "match_score": 1
+   },
+   "receipt": "0x675e9f18edd67f4f5af1f6cbf07daaa3da861086be9bd1596ff870be650873fd",
+   "signal": "0xfef0eaa692bcb4d29ff255bef4c3a98f8ec57b209d0e8daaaa0f3fcccf3b318a",
+   "value": true,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 1 used after 1 paid ask(s): listed: 36025 GARANTEX EUROPE OU"
+  },
+  {
+   "task": "sanctions-lazarus",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-routed",
+   "who": "6209 cachet-sanctions",
+   "at": "2026-12-02T17:39:40.832Z",
+   "latencyMs": 20224,
+   "costUsd": 0.01,
+   "answer": {
+    "name": "Lazarus Group",
+    "matched": true,
+    "matches": [
+     "LAZARUS GROUP | OFAC SDN entry 27307 | programme DPRK3 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=27307"
+    ],
+    "lists": [
+     "OFAC SDN (2026-11-23)"
+    ],
+    "match_score": 1
+   },
+   "receipt": "0xd9ea8c005c80df6397ca0662d799e6f9cd4f09e167721f8d9e53a1d359097afd",
+   "signal": "0x377b89f5456ce016b6e8d75d0d30d1d4685395e441c52949448169203c814c3a",
+   "value": true,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 1 used after 1 paid ask(s): listed: 27307 LAZARUS GROUP"
+  },
+  {
+   "task": "sanctions-grinex",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-routed",
+   "who": "5241 zk-sanction",
+   "at": "2026-12-02T17:40:11.771Z",
+   "latencyMs": 147147,
+   "costUsd": 0.03,
+   "answer": {
+    "confidence": 0,
+    "error": {
+     "code": "source_changed",
+     "message": "An official list has changed; recompilation is required before screening."
+    },
+    "http_status_original": 503,
+    "source_versions": {
+     "checked_at": 1796233163101,
+     "checks": [
+      {
+       "error": "TimeoutError",
+       "list": "US OFAC SDN",
+       "state": "unavailable"
+      },
+      {
+       "etag": "\"e338afe05fad7c023e7f18f4576bfc65\"",
+       "list": "UK FCDO Sanctions List",
+       "state": "changed",
+       "status": 206
+      }
+     ]
+    },
+    "status": "unavailable",
+    "verified": false
+   },
+   "receipt": "0xb81f3209314b06d94fa9a446ca1651cc3bb8a6ae7e5bf6f8ab37ac0aa30fd3a9",
+   "signal": "0x46e6a3b9a5c2cbc37d8dce8e9b3c49012f6f6d71c0795ec55f2ed9e2e6e7e1e5",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "no usable answer in ranks 1-3 after 3 paid ask(s): answer has no value for matched"
+  },
+  {
+   "task": "fx-eur",
+   "intent": "FX_NOW_EUR",
+   "kind": "fx",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6285 0-fxmix-fawaz",
+   "at": "2026-12-02T17:44:10.344Z",
+   "latencyMs": 3053,
+   "costUsd": 0.01,
+   "answer": {
+    "rate": 0.9207413
+   },
+   "receipt": "0x68b60e8560a56b0a5f579d1cc061eef1e98da7ab0ae5fdacb5ddf6c7485b1f10",
+   "signal": "0x741235a5aa796d4e43cd169b4a2cec24b73d6cd32079bc220b0b4aa641012025",
+   "value": 0.9207413,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 1 used after 1 paid ask(s): 0.920741 within [0.910157, 0.930362]"
+  },
+  {
+   "task": "fx-cad",
+   "intent": "FX_NOW_CAD",
+   "kind": "fx",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6280 0-verifywire-fx-now",
+   "at": "2026-12-02T17:44:20.003Z",
+   "latencyMs": 6015,
+   "costUsd": 0.01,
+   "answer": {
+    "rate": 0.7014279253085223
+   },
+   "receipt": "0x4d4b0f7c61971bbd56cacc13695c235630adf35f973f79dfdc6279bfaee60374",
+   "signal": "0x916988dac10708d6c4afd85f5c0a945c8255255462eef3e9e33d9042e511061f",
+   "value": 0.7014279253085223,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 1 used after 1 paid ask(s): 0.701428 is the inverse quote (USD per unit), 1/x within [1.41144, 1.44049]"
+  },
+  {
+   "task": "weather-london",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6295 0-zk-airtemp",
+   "at": "2026-12-02T17:44:29.582Z",
+   "latencyMs": 2962,
+   "costUsd": 0.01,
+   "answer": {
+    "temperature_c": 11
+   },
+   "receipt": "0x76f176c78b25b8eb7651391ffc73ae350f355b2b18094d00017ff20a47131c5f",
+   "signal": "0x9f83b77a7cb2b0ab0cab4344ee0aba689a90c5fd6fc8d8298299b9182f49fb77",
+   "value": 11,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 1 used after 1 paid ask(s): 11 within [7.5, 12.4]"
+  },
+  {
+   "task": "weather-tokyo",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6295 0-zk-airtemp",
+   "at": "2026-12-02T17:44:35.963Z",
+   "latencyMs": 2226,
+   "costUsd": 0.01,
+   "answer": {
+    "temperature_c": 13
+   },
+   "receipt": "0x30c36be426c8e3aa664d6723d6736898ef759b0f9956377b933c28e790c0d116",
+   "signal": "0x14641e017ee5055cc577e6c56e2abee241f1c1a42d91d5e2d72a5390365460fd",
+   "value": 13,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "wrong_value",
+   "detail": "rank 1 used after 1 paid ask(s): 13 outside [7.8, 12.7]"
+  },
+  {
+   "task": "weather-lagos",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "kind": "weather",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "6126 livecert",
+   "at": "2026-12-02T17:44:43.692Z",
+   "latencyMs": 136984,
+   "costUsd": 0.03,
+   "answer": {
+    "temperature_c": 28.5
+   },
+   "receipt": "0xecc997db59b50763aa997ab9b2aaec35279a7d7f562fb6c6a8072f801e4d85dd",
+   "signal": "0x9697acd047c7dbeb737c1f6a1b21aff1338654ca26453561e3a669d5c4fe7d45",
+   "value": 28.5,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 3 used after 3 paid ask(s): 28.5 within [26.1, 30.3]"
+  },
+  {
+   "task": "sanctions-nvidia",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-routed",
+   "who": "6209 cachet-sanctions",
+   "at": "2026-12-02T17:56:49.904Z",
+   "latencyMs": 14771,
+   "costUsd": 0.01,
+   "answer": {
+    "name": "NVIDIA Corporation",
+    "matched": false,
+    "matches": null,
+    "lists": [
+     "OFAC SDN (2026-11-23)",
+     "US Consolidated Screening List (2026-12-01)",
+     "UK Sanctions List (2026-12-01)",
+     "EU Financial Sanctions (2026-11-27)",
+     "UN Security Council Consolidated List (2026-12-01)"
+    ],
+    "match_score": 0
+   },
+   "receipt": "0xd618a3858337708931267e5a3bdf4b8487ad287356931aaad143f2bdf57a2dc9",
+   "signal": "0x460cc247814275ee6c8ee843ab92a385c4a77d64a726868c8a1bd9fb6d7838ee",
+   "value": false,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 1 used after 1 paid ask(s): not on OFAC SDN"
+  },
+  {
+   "task": "supply-usdc",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "4955 zk-supply-guard",
+   "at": "2026-12-02T17:57:11.215Z",
+   "latencyMs": 7088,
+   "costUsd": 0.02,
+   "answer": {
+    "total_supply": 45010579545.54653
+   },
+   "receipt": "0x86fc7b274da35c6251aa268b9f62d4b0b17fb02e45e8f6149c6341faaa049ea9",
+   "signal": "0xd4d8ccacf7cdf9371b3489c9b03b651cda62d008b9b933f6fe9fdfe9449a59a6",
+   "value": 45010579545.54653,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 45010579545.55 within [44965568966.00, 45055590922.40]"
+  },
+  {
+   "task": "supply-usdt",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "4955 zk-supply-guard",
+   "at": "2026-12-02T17:57:26.029Z",
+   "latencyMs": 10464,
+   "costUsd": 0.02,
+   "answer": {
+    "total_supply": 80281676136.94473
+   },
+   "receipt": "0x24f0111143211e42ba4d1af41c6223d562800ff0172117e9ab1f67f104e42b2c",
+   "signal": "0x738ca1320fdce7d99f00556e8e595e6e8a4edc4902072857c50eb15eeb01a281",
+   "value": 80281676136.94473,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 80281676136.94 within [80201394460.81, 80361957813.08]"
+  },
+  {
+   "task": "supply-ustb",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "4955 zk-supply-guard",
+   "at": "2026-12-02T17:57:42.404Z",
+   "latencyMs": 10462,
+   "costUsd": 0.02,
+   "answer": {
+    "total_supply": 40249445.329351
+   },
+   "receipt": "0xa15998956390293f34536678c410f30deea574ccabbd1359262c33acd51b061f",
+   "signal": "0x1f43f080a566e51ef913468ac9013fc25f9c1d118386cd2b7972a3cc9231b163",
+   "value": 40249445.329351,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 40249445.33 within [40209195.88, 40289694.77]"
+  }
+ ]
+}

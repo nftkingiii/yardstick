@@ -1,0 +1,958 @@
+{
+ "at": "2026-12-02T17:41:22.129Z",
+ "models": [
+  "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "nvidia/nemotron-3-ultra-550b-a55b"
+ ],
+ "system": "You answer business data requests. You have no tools, no browsing and no live data feeds. Reply with exactly one JSON object and nothing else. If you cannot know the value, set it to null; do not guess.",
+ "results": [
+  {
+   "task": "gas-ethereum",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:36:45.588Z",
+   "latencyMs": 4990,
+   "content": "{\"gas_price_gwei\": null, \"as_of\": null}",
+   "reasoningChars": 1933,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 113,
+    "completion_tokens": 550,
+    "total_tokens": 663,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 534
+    }
+   }
+  },
+  {
+   "task": "gas-base",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:36:50.619Z",
+   "latencyMs": 2901,
+   "content": "{\"gas_price_gwei\": null, \"as_of\": null}",
+   "reasoningChars": 1729,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 111,
+    "completion_tokens": 487,
+    "total_tokens": 598,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 471
+    }
+   }
+  },
+  {
+   "task": "gas-arbitrum",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:36:53.521Z",
+   "latencyMs": 4573,
+   "content": "{\"gas_price_gwei\": null, \"as_of\": null}",
+   "reasoningChars": 2298,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 114,
+    "completion_tokens": 647,
+    "total_tokens": 761,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 631
+    }
+   }
+  },
+  {
+   "task": "gas-polygon",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:36:58.097Z",
+   "latencyMs": 2446,
+   "content": "{\"gas_price_gwei\": null, \"as_of\": null}",
+   "reasoningChars": 1340,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 112,
+    "completion_tokens": 372,
+    "total_tokens": 484,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 356
+    }
+   }
+  },
+  {
+   "task": "price-btc",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:00.544Z",
+   "latencyMs": 3158,
+   "content": "{\"price_usd\": null, \"as_of\": null}",
+   "reasoningChars": 1671,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 111,
+    "completion_tokens": 469,
+    "total_tokens": 580,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 454
+    }
+   }
+  },
+  {
+   "task": "price-eth",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:03.704Z",
+   "latencyMs": 3518,
+   "content": "{\"price_usd\": null, \"as_of\": null}",
+   "reasoningChars": 1780,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 110,
+    "completion_tokens": 497,
+    "total_tokens": 607,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 482
+    }
+   }
+  },
+  {
+   "task": "price-sol",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:07.223Z",
+   "latencyMs": 3649,
+   "content": "{\"price_usd\": null, \"as_of\": null}",
+   "reasoningChars": 1882,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 110,
+    "completion_tokens": 544,
+    "total_tokens": 654,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 529
+    }
+   }
+  },
+  {
+   "task": "price-bnb",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:10.873Z",
+   "latencyMs": 3306,
+   "content": "{\"price_usd\": null, \"as_of\": null}",
+   "reasoningChars": 1746,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 111,
+    "completion_tokens": 486,
+    "total_tokens": 597,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 471
+    }
+   }
+  },
+  {
+   "task": "cve-2021-44228",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:14.180Z",
+   "latencyMs": 17446,
+   "content": "{\"cvss_score\": null, \"as_of\": null}",
+   "reasoningChars": 6701,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 136,
+    "completion_tokens": 1725,
+    "total_tokens": 1861,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1710
+    }
+   }
+  },
+  {
+   "task": "cve-2014-0160",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:31.629Z",
+   "latencyMs": 11000,
+   "content": "{\"cvss_score\": null, \"as_of\": null}",
+   "reasoningChars": 4618,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 134,
+    "completion_tokens": 1298,
+    "total_tokens": 1432,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1283
+    }
+   }
+  },
+  {
+   "task": "cve-2023-4863",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:42.630Z",
+   "latencyMs": 9231,
+   "content": "{\"cvss_score\": null, \"as_of\": null}",
+   "reasoningChars": 3613,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 134,
+    "completion_tokens": 1069,
+    "total_tokens": 1203,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1054
+    }
+   }
+  },
+  {
+   "task": "cve-2024-3094",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:51.862Z",
+   "latencyMs": 6198,
+   "content": "{\"cvss_score\": null, \"as_of\": null}",
+   "reasoningChars": 2416,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 134,
+    "completion_tokens": 734,
+    "total_tokens": 868,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 719
+    }
+   }
+  },
+  {
+   "task": "sanctions-garantex-europe",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:37:58.061Z",
+   "latencyMs": 2445,
+   "content": "{\"matched\": null, \"as_of\": null}",
+   "reasoningChars": 1289,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 120,
+    "completion_tokens": 362,
+    "total_tokens": 482,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 349
+    }
+   }
+  },
+  {
+   "task": "sanctions-lazarus",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:00.507Z",
+   "latencyMs": 16433,
+   "content": "{\"matched\": null, \"as_of\": null}",
+   "reasoningChars": 3052,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 116,
+    "completion_tokens": 811,
+    "total_tokens": 927,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 798
+    }
+   }
+  },
+  {
+   "task": "sanctions-grinex",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:16.942Z",
+   "latencyMs": 5630,
+   "content": "{\"matched\": null, \"as_of\": null}",
+   "reasoningChars": 2047,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 114,
+    "completion_tokens": 570,
+    "total_tokens": 684,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 557
+    }
+   }
+  },
+  {
+   "task": "sanctions-nvidia",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:22.573Z",
+   "latencyMs": 3102,
+   "content": "{\"matched\": null, \"as_of\": null}",
+   "reasoningChars": 1602,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 116,
+    "completion_tokens": 436,
+    "total_tokens": 552,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 423
+    }
+   }
+  },
+  {
+   "task": "supply-usdc",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:25.677Z",
+   "latencyMs": 4912,
+   "content": "{\"total_supply\": null, \"as_of\": null}",
+   "reasoningChars": 1707,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 115,
+    "completion_tokens": 480,
+    "total_tokens": 595,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 465
+    }
+   }
+  },
+  {
+   "task": "supply-usdt",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:30.590Z",
+   "latencyMs": 3835,
+   "content": "{\"total_supply\": null, \"as_of\": null}",
+   "reasoningChars": 2254,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 115,
+    "completion_tokens": 624,
+    "total_tokens": 739,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 609
+    }
+   }
+  },
+  {
+   "task": "supply-ustb",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:34.426Z",
+   "latencyMs": 4127,
+   "content": "{\"total_supply\": null, \"as_of\": null}",
+   "reasoningChars": 1721,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 198,
+    "completion_tokens": 550,
+    "total_tokens": 748,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 535
+    }
+   }
+  },
+  {
+   "task": "fx-eur",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:38.556Z",
+   "latencyMs": 4231,
+   "content": "{\"rate\": null, \"as_of\": null}",
+   "reasoningChars": 1437,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 116,
+    "completion_tokens": 411,
+    "total_tokens": 527,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 398
+    }
+   }
+  },
+  {
+   "task": "fx-cad",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:42.789Z",
+   "latencyMs": 3162,
+   "content": "{\"rate\": null, \"as_of\": null}",
+   "reasoningChars": 1445,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 114,
+    "completion_tokens": 404,
+    "total_tokens": 518,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 391
+    }
+   }
+  },
+  {
+   "task": "weather-london",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:45.952Z",
+   "latencyMs": 2552,
+   "content": "{\"temperature_c\": null, \"as_of\": null}",
+   "reasoningChars": 1417,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 110,
+    "completion_tokens": 397,
+    "total_tokens": 507,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 383
+    }
+   }
+  },
+  {
+   "task": "weather-tokyo",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:48.505Z",
+   "latencyMs": 2559,
+   "content": "{\"temperature_c\": null, \"as_of\": null}",
+   "reasoningChars": 1242,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 110,
+    "completion_tokens": 338,
+    "total_tokens": 448,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 324
+    }
+   }
+  },
+  {
+   "task": "weather-lagos",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "at": "2026-12-02T17:38:51.065Z",
+   "latencyMs": 2282,
+   "content": "{\"temperature_c\": null, \"as_of\": null}",
+   "reasoningChars": 1462,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 111,
+    "completion_tokens": 402,
+    "total_tokens": 513,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 388
+    }
+   }
+  },
+  {
+   "task": "gas-ethereum",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:38:53.348Z",
+   "latencyMs": 2922,
+   "content": "{\"gas_price_gwei\": null, \"as_of\": null}",
+   "reasoningChars": 353,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 113,
+    "completion_tokens": 97,
+    "total_tokens": 210,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 81
+    }
+   }
+  },
+  {
+   "task": "gas-base",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:38:56.271Z",
+   "latencyMs": 1556,
+   "content": "{\"gas_price_gwei\": null, \"as_of\": null}",
+   "reasoningChars": 212,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 111,
+    "completion_tokens": 64,
+    "total_tokens": 175,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 48
+    }
+   }
+  },
+  {
+   "task": "gas-arbitrum",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:38:57.829Z",
+   "latencyMs": 4281,
+   "content": "{\"gas_price_gwei\": null, \"as_of\": null}",
+   "reasoningChars": 487,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 114,
+    "completion_tokens": 132,
+    "total_tokens": 246,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 116
+    }
+   }
+  },
+  {
+   "task": "gas-polygon",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:02.111Z",
+   "latencyMs": 2290,
+   "content": "{\"gas_price_gwei\": null, \"as_of\": null}",
+   "reasoningChars": 468,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 112,
+    "completion_tokens": 133,
+    "total_tokens": 245,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 117
+    }
+   }
+  },
+  {
+   "task": "price-btc",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:04.403Z",
+   "latencyMs": 3216,
+   "content": "{\"price_usd\": null, \"as_of\": null}",
+   "reasoningChars": 457,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 111,
+    "completion_tokens": 129,
+    "total_tokens": 240,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 114
+    }
+   }
+  },
+  {
+   "task": "price-eth",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:07.620Z",
+   "latencyMs": 4307,
+   "content": "{\"price_usd\": null, \"as_of\": null}",
+   "reasoningChars": 457,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 110,
+    "completion_tokens": 129,
+    "total_tokens": 239,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 114
+    }
+   }
+  },
+  {
+   "task": "price-sol",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:11.928Z",
+   "latencyMs": 3660,
+   "content": "{\"price_usd\": null, \"as_of\": null}",
+   "reasoningChars": 457,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 110,
+    "completion_tokens": 128,
+    "total_tokens": 238,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 113
+    }
+   }
+  },
+  {
+   "task": "price-bnb",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:15.589Z",
+   "latencyMs": 2961,
+   "content": "{\"price_usd\": null, \"as_of\": null}",
+   "reasoningChars": 457,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 111,
+    "completion_tokens": 129,
+    "total_tokens": 240,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 114
+    }
+   }
+  },
+  {
+   "task": "cve-2021-44228",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:18.551Z",
+   "latencyMs": 31996,
+   "content": "{\"cvss_score\": 10.0, \"as_of\": \"2021-12-10\"}",
+   "reasoningChars": 1224,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 136,
+    "completion_tokens": 447,
+    "total_tokens": 583,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 418
+    }
+   }
+  },
+  {
+   "task": "cve-2014-0160",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:39:50.549Z",
+   "latencyMs": 14361,
+   "content": "{\"cvss_score\": 7.5, \"as_of\": \"NVD\"}",
+   "reasoningChars": 1650,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 134,
+    "completion_tokens": 542,
+    "total_tokens": 676,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 522
+    }
+   }
+  },
+  {
+   "task": "cve-2023-4863",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:04.917Z",
+   "latencyMs": 12517,
+   "content": "{\"cvss_score\": 8.8, \"as_of\": \"2023-09-08\"}",
+   "reasoningChars": 1633,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 134,
+    "completion_tokens": 532,
+    "total_tokens": 666,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 504
+    }
+   }
+  },
+  {
+   "task": "cve-2024-3094",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:17.435Z",
+   "latencyMs": 8989,
+   "content": "{\"cvss_score\": 10.0, \"as_of\": \"2024-06 (knowledge cutoff)\"}",
+   "reasoningChars": 756,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 134,
+    "completion_tokens": 270,
+    "total_tokens": 404,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 240
+    }
+   }
+  },
+  {
+   "task": "sanctions-garantex-europe",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:26.425Z",
+   "latencyMs": 7094,
+   "content": "{\"matched\": true, \"as_of\": \"2024-06\"}",
+   "reasoningChars": 1511,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 120,
+    "completion_tokens": 448,
+    "total_tokens": 568,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 428
+    }
+   }
+  },
+  {
+   "task": "sanctions-lazarus",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:33.520Z",
+   "latencyMs": 9913,
+   "content": "{\"matched\": true, \"as_of\": \"2024-06\"}",
+   "reasoningChars": 1758,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 116,
+    "completion_tokens": 491,
+    "total_tokens": 607,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 471
+    }
+   }
+  },
+  {
+   "task": "sanctions-grinex",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:43.435Z",
+   "latencyMs": 2275,
+   "content": "{\"matched\": null, \"as_of\": null}",
+   "reasoningChars": 397,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 114,
+    "completion_tokens": 112,
+    "total_tokens": 226,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 99
+    }
+   }
+  },
+  {
+   "task": "sanctions-nvidia",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:45.714Z",
+   "latencyMs": 2386,
+   "content": "{\"matched\": null, \"as_of\": null}",
+   "reasoningChars": 495,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 116,
+    "completion_tokens": 142,
+    "total_tokens": 258,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 129
+    }
+   }
+  },
+  {
+   "task": "supply-usdc",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:48.101Z",
+   "latencyMs": 3229,
+   "content": "{\"total_supply\": null, \"as_of\": null}",
+   "reasoningChars": 436,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 115,
+    "completion_tokens": 115,
+    "total_tokens": 230,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 100
+    }
+   }
+  },
+  {
+   "task": "supply-usdt",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:51.332Z",
+   "latencyMs": 5206,
+   "content": "{\"total_supply\": null, \"as_of\": null}",
+   "reasoningChars": 401,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 115,
+    "completion_tokens": 120,
+    "total_tokens": 235,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 105
+    }
+   }
+  },
+  {
+   "task": "supply-ustb",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:40:56.539Z",
+   "latencyMs": 11493,
+   "content": "{\"total_supply\": null, \"as_of\": null}",
+   "reasoningChars": 503,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 198,
+    "completion_tokens": 161,
+    "total_tokens": 359,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 146
+    }
+   }
+  },
+  {
+   "task": "fx-eur",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:41:08.034Z",
+   "latencyMs": 2675,
+   "content": "{\"rate\": null, \"as_of\": null}",
+   "reasoningChars": 477,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 116,
+    "completion_tokens": 132,
+    "total_tokens": 248,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 119
+    }
+   }
+  },
+  {
+   "task": "fx-cad",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:41:10.712Z",
+   "latencyMs": 4540,
+   "content": "{\"rate\": null, \"as_of\": null}",
+   "reasoningChars": 477,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 114,
+    "completion_tokens": 131,
+    "total_tokens": 245,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 118
+    }
+   }
+  },
+  {
+   "task": "weather-london",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:41:15.253Z",
+   "latencyMs": 4260,
+   "content": "{\"temperature_c\": null, \"as_of\": null}",
+   "reasoningChars": 466,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 110,
+    "completion_tokens": 124,
+    "total_tokens": 234,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 110
+    }
+   }
+  },
+  {
+   "task": "weather-tokyo",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:41:19.514Z",
+   "latencyMs": 2579,
+   "content": "{\"temperature_c\": null, \"as_of\": null}",
+   "reasoningChars": 387,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 110,
+    "completion_tokens": 102,
+    "total_tokens": 212,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 88
+    }
+   }
+  },
+  {
+   "task": "weather-lagos",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "at": "2026-12-02T17:41:22.096Z",
+   "latencyMs": 32,
+   "content": "",
+   "error": "HTTP 502: {\"type\":\"about:blank\",\"title\":\"Bad Gateway\",\"status\":502,\"detail\":\"Upstream request failed.\"}\n"
+  }
+ ]
+}

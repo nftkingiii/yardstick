@@ -1,0 +1,3206 @@
+{
+ "schema": "yardstick/1",
+ "generatedAt": "2026-12-02T17:58:00.288Z",
+ "runs": [
+  "telegraph 2026-12-02T17:58:00.212Z"
+ ],
+ "providers": {
+  "telegraph-r1": "Telegraph rank-1 miner for the intent (live ranking, latest epoch), paid in test USDC via escrow (Sepolia)",
+  "telegraph-r2": "Telegraph rank-2 miner for the intent (live ranking, latest epoch), paid in test USDC via escrow (Sepolia)",
+  "telegraph-r3": "Telegraph rank-3 miner for the intent (live ranking, latest epoch), paid in test USDC via escrow (Sepolia)",
+  "telegraph-routed": "Ranks 1-3 in order, first answer that passes the usability check (Kiosk routing); pays for every answer bought"
+ },
+ "overall": {
+  "telegraph-r1": {
+   "n": 4,
+   "usable": 1,
+   "correct": 0,
+   "fulfilled": 0,
+   "spendUsd": 0.04,
+   "costPerFulfilledUsd": null,
+   "latencyP50Ms": 5320,
+   "latencyP90Ms": 14771,
+   "tokens": 0,
+   "modes": {
+    "no_truth": 1,
+    "missing_field": 3
+   }
+  },
+  "telegraph-r2": {
+   "n": 4,
+   "usable": 4,
+   "correct": 3,
+   "fulfilled": 3,
+   "spendUsd": 0.04,
+   "costPerFulfilledUsd": 0.013333,
+   "latencyP50Ms": 5236,
+   "latencyP90Ms": 16961,
+   "tokens": 0,
+   "modes": {
+    "no_truth": 1,
+    "ok": 3
+   }
+  },
+  "telegraph-r3": {
+   "n": 4,
+   "usable": 2,
+   "correct": 2,
+   "fulfilled": 2,
+   "spendUsd": 0.03,
+   "costPerFulfilledUsd": 0.015,
+   "latencyP50Ms": 7621,
+   "latencyP90Ms": 13258,
+   "tokens": 0,
+   "modes": {
+    "missing_field": 1,
+    "ok": 2,
+    "error_503": 1
+   }
+  },
+  "telegraph-routed": {
+   "n": 4,
+   "usable": 4,
+   "correct": 3,
+   "fulfilled": 3,
+   "spendUsd": 0.07,
+   "costPerFulfilledUsd": 0.023333,
+   "latencyP50Ms": 10464,
+   "latencyP90Ms": 14771,
+   "tokens": 0,
+   "modes": {
+    "no_truth": 1,
+    "ok": 3
+   }
+  }
+ },
+ "byClass": {
+  "live": {
+   "telegraph-r1": {
+    "n": 3,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.03,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 5228,
+    "latencyP90Ms": 5320,
+    "tokens": 0,
+    "modes": {
+     "missing_field": 3
+    }
+   },
+   "telegraph-r2": {
+    "n": 3,
+    "usable": 3,
+    "correct": 3,
+    "fulfilled": 3,
+    "spendUsd": 0.03,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 5142,
+    "latencyP90Ms": 5236,
+    "tokens": 0,
+    "modes": {
+     "ok": 3
+    }
+   },
+   "telegraph-r3": {
+    "n": 3,
+    "usable": 2,
+    "correct": 2,
+    "fulfilled": 2,
+    "spendUsd": 0.02,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 7245,
+    "latencyP90Ms": 7621,
+    "tokens": 0,
+    "modes": {
+     "ok": 2,
+     "error_503": 1
+    }
+   },
+   "telegraph-routed": {
+    "n": 3,
+    "usable": 3,
+    "correct": 3,
+    "fulfilled": 3,
+    "spendUsd": 0.06,
+    "costPerFulfilledUsd": 0.02,
+    "latencyP50Ms": 10462,
+    "latencyP90Ms": 10464,
+    "tokens": 0,
+    "modes": {
+     "ok": 3
+    }
+   }
+  },
+  "static": {
+   "telegraph-r1": {
+    "n": 1,
+    "usable": 1,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 14771,
+    "latencyP90Ms": 14771,
+    "tokens": 0,
+    "modes": {
+     "no_truth": 1
+    }
+   },
+   "telegraph-r2": {
+    "n": 1,
+    "usable": 1,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 16961,
+    "latencyP90Ms": 16961,
+    "tokens": 0,
+    "modes": {
+     "no_truth": 1
+    }
+   },
+   "telegraph-r3": {
+    "n": 1,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 13258,
+    "latencyP90Ms": 13258,
+    "tokens": 0,
+    "modes": {
+     "missing_field": 1
+    }
+   },
+   "telegraph-routed": {
+    "n": 1,
+    "usable": 1,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 14771,
+    "latencyP90Ms": 14771,
+    "tokens": 0,
+    "modes": {
+     "no_truth": 1
+    }
+   }
+  }
+ },
+ "byIntent": {
+  "SANCTIONS_SCREENING_MATCH_GENERAL": {
+   "telegraph-r1": {
+    "n": 1,
+    "usable": 1,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 14771,
+    "latencyP90Ms": 14771,
+    "tokens": 0,
+    "modes": {
+     "no_truth": 1
+    }
+   },
+   "telegraph-r2": {
+    "n": 1,
+    "usable": 1,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 16961,
+    "latencyP90Ms": 16961,
+    "tokens": 0,
+    "modes": {
+     "no_truth": 1
+    }
+   },
+   "telegraph-r3": {
+    "n": 1,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 13258,
+    "latencyP90Ms": 13258,
+    "tokens": 0,
+    "modes": {
+     "missing_field": 1
+    }
+   },
+   "telegraph-routed": {
+    "n": 1,
+    "usable": 1,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.01,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 14771,
+    "latencyP90Ms": 14771,
+    "tokens": 0,
+    "modes": {
+     "no_truth": 1
+    }
+   }
+  },
+  "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL": {
+   "telegraph-r1": {
+    "n": 3,
+    "usable": 0,
+    "correct": 0,
+    "fulfilled": 0,
+    "spendUsd": 0.03,
+    "costPerFulfilledUsd": null,
+    "latencyP50Ms": 5228,
+    "latencyP90Ms": 5320,
+    "tokens": 0,
+    "modes": {
+     "missing_field": 3
+    }
+   },
+   "telegraph-r2": {
+    "n": 3,
+    "usable": 3,
+    "correct": 3,
+    "fulfilled": 3,
+    "spendUsd": 0.03,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 5142,
+    "latencyP90Ms": 5236,
+    "tokens": 0,
+    "modes": {
+     "ok": 3
+    }
+   },
+   "telegraph-r3": {
+    "n": 3,
+    "usable": 2,
+    "correct": 2,
+    "fulfilled": 2,
+    "spendUsd": 0.02,
+    "costPerFulfilledUsd": 0.01,
+    "latencyP50Ms": 7245,
+    "latencyP90Ms": 7621,
+    "tokens": 0,
+    "modes": {
+     "ok": 2,
+     "error_503": 1
+    }
+   },
+   "telegraph-routed": {
+    "n": 3,
+    "usable": 3,
+    "correct": 3,
+    "fulfilled": 3,
+    "spendUsd": 0.06,
+    "costPerFulfilledUsd": 0.02,
+    "latencyP50Ms": 10462,
+    "latencyP90Ms": 10464,
+    "tokens": 0,
+    "modes": {
+     "ok": 3
+    }
+   }
+  }
+ },
+ "records": [
+  {
+   "task": "sanctions-nvidia",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r1",
+   "who": "6209 cachet-sanctions",
+   "at": "2026-12-02T17:56:49.904Z",
+   "latencyMs": 14771,
+   "costUsd": 0.01,
+   "answer": {
+    "name": "NVIDIA Corporation",
+    "matched": false,
+    "matches": null,
+    "lists": [
+     "OFAC SDN (2026-11-23)",
+     "US Consolidated Screening List (2026-12-01)",
+     "UK Sanctions List (2026-12-01)",
+     "EU Financial Sanctions (2026-11-27)",
+     "UN Security Council Consolidated List (2026-12-01)"
+    ],
+    "match_score": 0
+   },
+   "receipt": "0xd618a3858337708931267e5a3bdf4b8487ad287356931aaad143f2bdf57a2dc9",
+   "signal": "0x460cc247814275ee6c8ee843ab92a385c4a77d64a726868c8a1bd9fb6d7838ee",
+   "value": null,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "no_truth",
+   "detail": "truth unavailable"
+  },
+  {
+   "task": "sanctions-nvidia",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r2",
+   "who": "4860 zk-sanctions",
+   "at": "2026-12-02T17:56:49.913Z",
+   "latencyMs": 16961,
+   "costUsd": 0.01,
+   "answer": {
+    "name": "NVIDIA Corporation",
+    "matched": false,
+    "matches": null,
+    "lists": [
+     "OFAC SDN",
+     "OFAC Consolidated (non-SDN)",
+     "UK Sanctions List (entities only)",
+     "Canada autonomous sanctions (entities only)",
+     "EU Financial Sanctions (entities only)",
+     "US BIS Entity List (export controls)",
+     "US BIS Military End User List (export controls)",
+     "US BIS Denied Persons List (dated standard export-denial orders)",
+     "UK Sanctions List (ships)",
+     "US BIS Entity List (additional primary-row corroborated records)",
+     "Canada autonomous sanctions (November 5 additional entities)",
+     "Canada autonomous sanctions (corroborated ships)",
+     "Canada autonomous sanctions (November 5 Iranian entity amendment)"
+    ],
+    "match_score": 0
+   },
+   "receipt": "0x999fbecd17dbdd656f6f11a5aa92a49001b8c1c55fe755bde25c8be740b61fb0",
+   "signal": "0x30e583fd67603bf45872c6ce8cb4513c632ae41df6f46b0619052ac299461f58",
+   "value": null,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "no_truth",
+   "detail": "truth unavailable"
+  },
+  {
+   "task": "sanctions-nvidia",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-r3",
+   "who": "5241 zk-sanction",
+   "at": "2026-12-02T17:56:49.914Z",
+   "latencyMs": 13258,
+   "costUsd": 0.01,
+   "answer": {
+    "confidence": 0,
+    "error": {
+     "code": "source_changed",
+     "message": "An official list has changed; recompilation is required before screening."
+    },
+    "http_status_original": 503,
+    "source_versions": {
+     "checked_at": 1796234223527,
+     "checks": [
+      {
+       "error": "TimeoutError",
+       "list": "US OFAC SDN",
+       "state": "unavailable"
+      },
+      {
+       "etag": "\"e338afe05fad7c023e7f18f4576bfc65\"",
+       "list": "UK FCDO Sanctions List",
+       "state": "changed",
+       "status": 206
+      }
+     ]
+    },
+    "status": "unavailable",
+    "verified": false
+   },
+   "receipt": "0x438c8b6d9c4aa5c5d4d0895f6d7c1b592033115834f69fbe04aeebe6158b29d8",
+   "signal": "0x519c26d9ff452fff1475bdb076e7c28ca6ea66eb31ba2beb956b95e00f0a796b",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for matched"
+  },
+  {
+   "task": "supply-usdc",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "4865 por-attest",
+   "at": "2026-12-02T17:57:11.214Z",
+   "latencyMs": 2667,
+   "costUsd": 0.01,
+   "answer": {
+    "assets": [
+     {
+      "asset": "FBTC",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0xfb010c715Ff2B85DB9c896f0C030bF9329638905",
+      "heartbeat_seconds": 86400,
+      "name": "FBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "iBTC",
+      "chain": "arbitrum",
+      "comparable": true,
+      "feed": "0x0543Bb6b5A57E3e7569237b67321eAB773e41401",
+      "heartbeat_seconds": 86400,
+      "name": "iBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "AAVE.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x14C4c668E34c09E1FBA823aD5DB47F60aeBDD4F7",
+      "heartbeat_seconds": 86400,
+      "name": "AAVE.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "DAI.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x976D7fAc81A49FA71EF20694a3C56B9eFB93c30B",
+      "heartbeat_seconds": 86400,
+      "name": "DAI.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "LINK.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x943cEF1B112Ca9FD7EDaDC9A46477d3812a382b6",
+      "heartbeat_seconds": 86400,
+      "name": "LINK.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "BTC.b",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xaaac35A8E89aB5708B7310aBEe44796e09A9e104",
+      "heartbeat_seconds": 86400,
+      "name": "Lombard BTC.b Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDC.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x63769951E4cfDbDC653dD9BBde63D2Ce0746e5F2",
+      "heartbeat_seconds": 86400,
+      "name": "USDC.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDT.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x94D8c2548018C27F1aa078A23C4158206bE1CC72",
+      "heartbeat_seconds": 86400,
+      "name": "USDT.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WBTC.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xebEfEAA58636DF9B20a4fAd78Fad8759e6A20e87",
+      "heartbeat_seconds": 86400,
+      "name": "WBTC.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WETH.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xDDaf9290D057BfA12d7576e6dADC109421F31948",
+      "heartbeat_seconds": 86400,
+      "name": "WETH.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "cbBTC",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0x0F8E057D1D7b282EF968D26E9cB432617dF52519",
+      "heartbeat_seconds": 86400,
+      "name": "cbBTC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "FRNT",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0xB93901c344325f89630C56458eD1dD27a76a2FCd",
+      "heartbeat_seconds": 86400,
+      "name": "FRNT Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "GLDY",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0xf488FA1B4Ac8210bf0b2d212176ca28c48F86708",
+      "heartbeat_seconds": 86400,
+      "name": "GLDY Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "iBTC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x7FCED5198e43ec93Ef2179DFC70a8dcf494DcB80",
+      "heartbeat_seconds": 86400,
+      "name": "iBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDO",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0x5218Ebeb96bD2bAFe21F9b143f5672552629ba79",
+      "heartbeat_seconds": 86400,
+      "name": "USDO Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "enzoBTC",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0xEC5BF47f443d92b1BedF9058A472d91461e4F9b3",
+      "heartbeat_seconds": 86400,
+      "name": "enzoBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "bsc",
+      "comparable": false,
+      "feed": "0x81ca991cEf14e7bFB3fa8cc70303a2DEaEb09A42",
+      "heartbeat_seconds": 86400,
+      "name": "Solv Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "bsc",
+      "comparable": false,
+      "feed": "0x657b128a4936542A48a40C320BFfa3F44043583a",
+      "heartbeat_seconds": 86400,
+      "name": "SolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "U (United Stables)",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0xFa8e834DD2200923C706e6438d9030dB029B0c18",
+      "heartbeat_seconds": 86400,
+      "name": "United Stables U Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDu",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0x2577638066F86C235E2c93bcdE24D5BC849f337E",
+      "heartbeat_seconds": 86400,
+      "name": "USDu Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "BGBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xADcc914F882965Ef1B2f1043522b3B81ED081491",
+      "heartbeat_seconds": 86400,
+      "name": "BGBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "C1USD",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xAFa801e508613be7CA88D2d0fDB3F84f4c1B0384",
+      "heartbeat_seconds": 86400,
+      "name": "C1USD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "cbBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xcBe87Dc0Cf9d807848a3E703B01A90B28eCFb2a7",
+      "heartbeat_seconds": 86400,
+      "name": "cbBTC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "eETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xC8cd82067eA907EA4af81b625d2bB653E21b5156",
+      "heartbeat_seconds": 86400,
+      "name": "eETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "FBTC",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x75A0d3264a949C2C920d7F25Df174af1FaF73399",
+      "heartbeat_seconds": 86400,
+      "name": "FBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "HBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x0A8cD0115B1EE87EbA5b8E06A9a15ED93e230f7a",
+      "heartbeat_seconds": 259200,
+      "name": "HBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "KAG",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x3F0543aA057BcAeA152Fe9462Cb3ffaB305a6F8D",
+      "heartbeat_seconds": 86400,
+      "name": "KAG Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "KAU",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xaB5Dd7DD7669072a1Ef27c0ba241120A27A1aeC3",
+      "heartbeat_seconds": 86400,
+      "name": "KAU Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "LBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x70c158c7731Da2C14BC84aEBa39A4FF703DDc7d2",
+      "heartbeat_seconds": 86400,
+      "name": "Lombard Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xda9258AFc797Cd64d1b6FC651051224cdAB1B25E",
+      "heartbeat_seconds": 86400,
+      "name": "SolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "stETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xAd410E655C0fE4741F573152592eeb766e686CE7",
+      "heartbeat_seconds": 21600,
+      "name": "stETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "swETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x60cbE8D88EF519cF3C62414D76f50818D211fea1",
+      "heartbeat_seconds": 86400,
+      "name": "Swell ETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "rswETH",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x0c89c488e763AC2d69cB058CCAC7A8B283EE3DbA",
+      "heartbeat_seconds": 86400,
+      "name": "Swell Restaked ETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "TUSD",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xBE456fd14720C3aCCc30A2013Bffd782c9Cb75D5",
+      "heartbeat_seconds": 86400,
+      "name": "TUSD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "uniBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xc590D9fb8eE78a0909dFF341ccf717000b7b7fF2",
+      "heartbeat_seconds": 86400,
+      "name": "uniBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xa81FE04086865e63E12dD3776978E49DEEa2ea4e",
+      "heartbeat_seconds": 86400,
+      "name": "WBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "xSolvBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x461790bDAF5aeD3df6a88cB97Dec42DD0EFA73c0",
+      "heartbeat_seconds": 86400,
+      "name": "xSolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDx (Axis)",
+      "chain": "plasma",
+      "comparable": true,
+      "feed": "0x513952573a6d54140B21bbBe9edE7088340F9d8B",
+      "heartbeat_seconds": 86400,
+      "name": "Axis USDx Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bC3M",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x648E0fF6A36D58F6FCE5927cB77601b73cAdc2Af",
+      "heartbeat_seconds": 86400,
+      "name": "bC3M Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bCSPX",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x55e75d35c44A9EE1A5b05416640965EbcA4a8D33",
+      "heartbeat_seconds": 86400,
+      "name": "bCSPX Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bIB01",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0xad4395fc414Fc1575A7a38C20B0Bfdbdb09ee41A",
+      "heartbeat_seconds": 86400,
+      "name": "bIB01 Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bIBTA",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x4517002fCD31062Ea38680dF9Ee37f29528C2707",
+      "heartbeat_seconds": 86400,
+      "name": "bIBTA Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bNVDA",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x0fB2beD999da86Cb1Fdd97E746600A96141EeA09",
+      "heartbeat_seconds": 86400,
+      "name": "bNVDA Reserves / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "AoABT",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0x496DC5AAbf2f118D78816B7358e69dC784D3De65",
+      "heartbeat_seconds": 86400,
+      "name": "AoABT Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "dlcBTC",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0x47A2fBEb46553F01E7133686Fb1b5349d4823a0C",
+      "heartbeat_seconds": 86400,
+      "name": "dlcBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "RYT",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0xb966F82183E41208f594586BBF04bb6163571C48",
+      "heartbeat_seconds": 86400,
+      "name": "RYT Arbitrum / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "EmCH",
+      "chain": "avalanche",
+      "comparable": false,
+      "feed": "0x0d2807dc7FA52d3B38be564B64a2b37753C49AdD",
+      "heartbeat_seconds": 86400,
+      "name": "EmCH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "Re",
+      "chain": "avalanche",
+      "comparable": false,
+      "feed": "0xc79a363a3f849d8b3F6A1932f748eA9d4fB2f607",
+      "heartbeat_seconds": 86400,
+      "name": "Re Offchain Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARK_21Shares_BTC_ETF",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0xB366E8Efb9661323ff477CedF70f55F897D6cFeA",
+      "heartbeat_seconds": 86400,
+      "name": "ARKB Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARSx",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x4F2fe331C8EB0fb8A84A4d893C87Cf28A36Ab093",
+      "heartbeat_seconds": 86400,
+      "name": "ARSx Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "USPC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0xE1F1011D0043392174bF95F0725130E870AbACaa",
+      "heartbeat_seconds": 86400,
+      "name": "Coinshift USPC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "dlcBTC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x30A76F4E688Cf52f4A06D7AAd987A7037f3Ae6f7",
+      "heartbeat_seconds": 86400,
+      "name": "dlcBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "Tenbin Aggregated Off-Chain Reserves",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x7b1C8C60c05913aF3Aa21BaE3B32A02Ab4f39Bd3",
+      "heartbeat_seconds": 86400,
+      "name": "Tenbin Aggregated Off-Chain Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "21Shares_Ethereum_ETF",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x0b68ac37a1668DAaab1882543368E076C38C40e9",
+      "heartbeat_seconds": 86400,
+      "name": "TETH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ION",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x016E9B9FEF398Da65eF33346cD2E3d717185A8B2",
+      "heartbeat_seconds": 86400,
+      "name": "ION Digital Total Reserve Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "NXMTY",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0xCc72039A141c6e34a779eF93AEF5eB4C82A893c7",
+      "heartbeat_seconds": 86400,
+      "name": "Nexus wETH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "USDW",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0xe2c4E28D938aA42A5c5EDD5193f7BD2a972Bf7Bf",
+      "heartbeat_seconds": 43200,
+      "name": "USDW Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "rwaUSD",
+      "chain": "ink",
+      "comparable": false,
+      "feed": "0x4fB590Ab28D9aD7603775c8a85d2f18b796a6583",
+      "heartbeat_seconds": 86400,
+      "name": "Multipli rwaUSD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARB",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x9651C988e590E571b28561c05aF5598d3e73cA31",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Arbitrum ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "AVAX",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xa9d0B1F1D7b5C4129b27EcE9a4562B32dB33343C",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Avalanche ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "BTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x640349aa5A2A37ad628F9c934Dd78A3Dd45F7933",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Bitcoin ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "BTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x6C7f319E76456749Ee291EdB8bD0027e5E5d3298",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Bitcoin Prime ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ETH",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x8Ef4207CBC405085B6740fc931114cAFCD1d9158",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Chainlink ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "LTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x1e40d659b382B7e3504F6b218267eb7405F4AaA7",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Litecoin ETP Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "POL",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x4C92f5b4f8AE43D5DB11f4b87e6D9156e064F4F0",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Polygon ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ADA",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xaC6eCc82b5c30Cc6EC9FE97B0627B29863a36fcf",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Cardano ETP Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ETH",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x675aF77D9266BF28042b0965C11e223153C51aFd",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Ethereum ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "DOT",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x8d8bEC17703Ac4BbdB42d3e4741C933a0d9a7331",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Polkadot ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "SOL",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x895eAD698bc4C34ad2863a20932f0d5E7896F11c",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Solana ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "XLM",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xebE1590Be4700994b9b373c860BabeA57b681296",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Stellar ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "XRP",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xa29660E9B69da3399141cBDDFb819451b1d530Ae",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune XRP ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "CGT",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x4e9fc7480c16F3FE5d956C0759eE6b4808d1F5D7",
+      "heartbeat_seconds": 86400,
+      "name": "CGT Proof of Reserves (ETH)",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "COPW",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x1d22c334621364F16f050076eE15Acd5eb8225Ce",
+      "heartbeat_seconds": 86400,
+      "name": "COPW Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "RYT",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x6b20c92A1D73A9232383DEcD698Ff559eFa0c31A",
+      "heartbeat_seconds": 86400,
+      "name": "RYT Polygon Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     }
+    ],
+    "count": 74,
+    "issuer_attested": [
+     {
+      "asset": "USDC",
+      "cadence": "monthly",
+      "issuer": "Circle",
+      "name": "USD Coin",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum",
+       "base",
+       "arbitrum",
+       "polygon",
+       "avalanche",
+       "optimism",
+       "solana"
+      ],
+      "transparency_page": "https://www.circle.com/transparency",
+      "unit": "USD"
+     },
+     {
+      "asset": "USDT",
+      "cadence": "quarterly",
+      "issuer": "Tether",
+      "name": "Tether USD",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "tron",
+       "avalanche",
+       "ethereum",
+       "solana"
+      ],
+      "transparency_page": "https://tether.to/en/transparency/",
+      "unit": "USD"
+     },
+     {
+      "asset": "XAUT",
+      "cadence": "quarterly",
+      "issuer": "Tether (TG Commodities)",
+      "name": "Tether Gold",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://gold.tether.to/",
+      "unit": "troy oz"
+     },
+     {
+      "asset": "PAXG",
+      "cadence": "monthly",
+      "issuer": "Paxos",
+      "name": "Pax Gold",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://www.paxos.com/paxg-transparency",
+      "unit": "troy oz"
+     },
+     {
+      "asset": "PYUSD",
+      "cadence": "monthly",
+      "issuer": "Paxos (for PayPal)",
+      "name": "PayPal USD",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum",
+       "arbitrum",
+       "solana"
+      ],
+      "transparency_page": "https://www.paxos.com/pyusd-transparency",
+      "unit": "USD"
+     },
+     {
+      "asset": "USDe",
+      "cadence": "daily",
+      "issuer": "Ethena",
+      "name": "Ethena USDe",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://app.ethena.fi/dashboards/transparency",
+      "unit": "USD"
+     }
+    ]
+   },
+   "receipt": "0x7b98e816ca0e8af952c2c8bc63ec2fec9041a2209242a2524efe214349796894",
+   "signal": "0x69c8522ce8276fc9680bbd75b0e1e8e981812b1edb1fe752f3d7f70f00802a57",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for total_supply"
+  },
+  {
+   "task": "supply-usdc",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "4955 zk-supply-guard",
+   "at": "2026-12-02T17:57:11.215Z",
+   "latencyMs": 4421,
+   "costUsd": 0.01,
+   "answer": {
+    "total_supply": 45010579545.54653
+   },
+   "receipt": "0x86fc7b274da35c6251aa268b9f62d4b0b17fb02e45e8f6149c6341faaa049ea9",
+   "signal": "0xd4d8ccacf7cdf9371b3489c9b03b651cda62d008b9b933f6fe9fdfe9449a59a6",
+   "value": 45010579545.54653,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "45010579545.55 within [44965568966.00, 45055590922.40]"
+  },
+  {
+   "task": "supply-usdc",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "5937 verifywire-token-total-supply",
+   "at": "2026-12-02T17:57:11.216Z",
+   "latencyMs": 7245,
+   "costUsd": 0.01,
+   "answer": {
+    "total_supply": 45010579545.54653
+   },
+   "receipt": "0xcac810fdca0455daa0dc71fb71b370bb9dadf2d2f38781f029555d4c099af5dd",
+   "signal": "0xd4f121d1ba71e1bfaea6845c7db649c7315186e35cd52793dce37c2ae8cd296e",
+   "value": 45010579545.54653,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "45010579545.55 within [44965568966.00, 45055590922.40]"
+  },
+  {
+   "task": "supply-usdt",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "4865 por-attest",
+   "at": "2026-12-02T17:57:26.029Z",
+   "latencyMs": 5228,
+   "costUsd": 0.01,
+   "answer": {
+    "assets": [
+     {
+      "asset": "FBTC",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0xfb010c715Ff2B85DB9c896f0C030bF9329638905",
+      "heartbeat_seconds": 86400,
+      "name": "FBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "iBTC",
+      "chain": "arbitrum",
+      "comparable": true,
+      "feed": "0x0543Bb6b5A57E3e7569237b67321eAB773e41401",
+      "heartbeat_seconds": 86400,
+      "name": "iBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "AAVE.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x14C4c668E34c09E1FBA823aD5DB47F60aeBDD4F7",
+      "heartbeat_seconds": 86400,
+      "name": "AAVE.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "DAI.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x976D7fAc81A49FA71EF20694a3C56B9eFB93c30B",
+      "heartbeat_seconds": 86400,
+      "name": "DAI.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "LINK.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x943cEF1B112Ca9FD7EDaDC9A46477d3812a382b6",
+      "heartbeat_seconds": 86400,
+      "name": "LINK.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "BTC.b",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xaaac35A8E89aB5708B7310aBEe44796e09A9e104",
+      "heartbeat_seconds": 86400,
+      "name": "Lombard BTC.b Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDC.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x63769951E4cfDbDC653dD9BBde63D2Ce0746e5F2",
+      "heartbeat_seconds": 86400,
+      "name": "USDC.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDT.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x94D8c2548018C27F1aa078A23C4158206bE1CC72",
+      "heartbeat_seconds": 86400,
+      "name": "USDT.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WBTC.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xebEfEAA58636DF9B20a4fAd78Fad8759e6A20e87",
+      "heartbeat_seconds": 86400,
+      "name": "WBTC.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WETH.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xDDaf9290D057BfA12d7576e6dADC109421F31948",
+      "heartbeat_seconds": 86400,
+      "name": "WETH.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "cbBTC",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0x0F8E057D1D7b282EF968D26E9cB432617dF52519",
+      "heartbeat_seconds": 86400,
+      "name": "cbBTC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "FRNT",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0xB93901c344325f89630C56458eD1dD27a76a2FCd",
+      "heartbeat_seconds": 86400,
+      "name": "FRNT Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "GLDY",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0xf488FA1B4Ac8210bf0b2d212176ca28c48F86708",
+      "heartbeat_seconds": 86400,
+      "name": "GLDY Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "iBTC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x7FCED5198e43ec93Ef2179DFC70a8dcf494DcB80",
+      "heartbeat_seconds": 86400,
+      "name": "iBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDO",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0x5218Ebeb96bD2bAFe21F9b143f5672552629ba79",
+      "heartbeat_seconds": 86400,
+      "name": "USDO Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "enzoBTC",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0xEC5BF47f443d92b1BedF9058A472d91461e4F9b3",
+      "heartbeat_seconds": 86400,
+      "name": "enzoBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "bsc",
+      "comparable": false,
+      "feed": "0x81ca991cEf14e7bFB3fa8cc70303a2DEaEb09A42",
+      "heartbeat_seconds": 86400,
+      "name": "Solv Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "bsc",
+      "comparable": false,
+      "feed": "0x657b128a4936542A48a40C320BFfa3F44043583a",
+      "heartbeat_seconds": 86400,
+      "name": "SolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "U (United Stables)",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0xFa8e834DD2200923C706e6438d9030dB029B0c18",
+      "heartbeat_seconds": 86400,
+      "name": "United Stables U Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDu",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0x2577638066F86C235E2c93bcdE24D5BC849f337E",
+      "heartbeat_seconds": 86400,
+      "name": "USDu Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "BGBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xADcc914F882965Ef1B2f1043522b3B81ED081491",
+      "heartbeat_seconds": 86400,
+      "name": "BGBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "C1USD",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xAFa801e508613be7CA88D2d0fDB3F84f4c1B0384",
+      "heartbeat_seconds": 86400,
+      "name": "C1USD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "cbBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xcBe87Dc0Cf9d807848a3E703B01A90B28eCFb2a7",
+      "heartbeat_seconds": 86400,
+      "name": "cbBTC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "eETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xC8cd82067eA907EA4af81b625d2bB653E21b5156",
+      "heartbeat_seconds": 86400,
+      "name": "eETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "FBTC",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x75A0d3264a949C2C920d7F25Df174af1FaF73399",
+      "heartbeat_seconds": 86400,
+      "name": "FBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "HBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x0A8cD0115B1EE87EbA5b8E06A9a15ED93e230f7a",
+      "heartbeat_seconds": 259200,
+      "name": "HBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "KAG",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x3F0543aA057BcAeA152Fe9462Cb3ffaB305a6F8D",
+      "heartbeat_seconds": 86400,
+      "name": "KAG Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "KAU",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xaB5Dd7DD7669072a1Ef27c0ba241120A27A1aeC3",
+      "heartbeat_seconds": 86400,
+      "name": "KAU Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "LBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x70c158c7731Da2C14BC84aEBa39A4FF703DDc7d2",
+      "heartbeat_seconds": 86400,
+      "name": "Lombard Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xda9258AFc797Cd64d1b6FC651051224cdAB1B25E",
+      "heartbeat_seconds": 86400,
+      "name": "SolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "stETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xAd410E655C0fE4741F573152592eeb766e686CE7",
+      "heartbeat_seconds": 21600,
+      "name": "stETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "swETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x60cbE8D88EF519cF3C62414D76f50818D211fea1",
+      "heartbeat_seconds": 86400,
+      "name": "Swell ETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "rswETH",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x0c89c488e763AC2d69cB058CCAC7A8B283EE3DbA",
+      "heartbeat_seconds": 86400,
+      "name": "Swell Restaked ETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "TUSD",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xBE456fd14720C3aCCc30A2013Bffd782c9Cb75D5",
+      "heartbeat_seconds": 86400,
+      "name": "TUSD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "uniBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xc590D9fb8eE78a0909dFF341ccf717000b7b7fF2",
+      "heartbeat_seconds": 86400,
+      "name": "uniBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xa81FE04086865e63E12dD3776978E49DEEa2ea4e",
+      "heartbeat_seconds": 86400,
+      "name": "WBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "xSolvBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x461790bDAF5aeD3df6a88cB97Dec42DD0EFA73c0",
+      "heartbeat_seconds": 86400,
+      "name": "xSolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDx (Axis)",
+      "chain": "plasma",
+      "comparable": true,
+      "feed": "0x513952573a6d54140B21bbBe9edE7088340F9d8B",
+      "heartbeat_seconds": 86400,
+      "name": "Axis USDx Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bC3M",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x648E0fF6A36D58F6FCE5927cB77601b73cAdc2Af",
+      "heartbeat_seconds": 86400,
+      "name": "bC3M Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bCSPX",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x55e75d35c44A9EE1A5b05416640965EbcA4a8D33",
+      "heartbeat_seconds": 86400,
+      "name": "bCSPX Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bIB01",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0xad4395fc414Fc1575A7a38C20B0Bfdbdb09ee41A",
+      "heartbeat_seconds": 86400,
+      "name": "bIB01 Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bIBTA",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x4517002fCD31062Ea38680dF9Ee37f29528C2707",
+      "heartbeat_seconds": 86400,
+      "name": "bIBTA Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bNVDA",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x0fB2beD999da86Cb1Fdd97E746600A96141EeA09",
+      "heartbeat_seconds": 86400,
+      "name": "bNVDA Reserves / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "AoABT",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0x496DC5AAbf2f118D78816B7358e69dC784D3De65",
+      "heartbeat_seconds": 86400,
+      "name": "AoABT Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "dlcBTC",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0x47A2fBEb46553F01E7133686Fb1b5349d4823a0C",
+      "heartbeat_seconds": 86400,
+      "name": "dlcBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "RYT",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0xb966F82183E41208f594586BBF04bb6163571C48",
+      "heartbeat_seconds": 86400,
+      "name": "RYT Arbitrum / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "EmCH",
+      "chain": "avalanche",
+      "comparable": false,
+      "feed": "0x0d2807dc7FA52d3B38be564B64a2b37753C49AdD",
+      "heartbeat_seconds": 86400,
+      "name": "EmCH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "Re",
+      "chain": "avalanche",
+      "comparable": false,
+      "feed": "0xc79a363a3f849d8b3F6A1932f748eA9d4fB2f607",
+      "heartbeat_seconds": 86400,
+      "name": "Re Offchain Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARK_21Shares_BTC_ETF",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0xB366E8Efb9661323ff477CedF70f55F897D6cFeA",
+      "heartbeat_seconds": 86400,
+      "name": "ARKB Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARSx",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x4F2fe331C8EB0fb8A84A4d893C87Cf28A36Ab093",
+      "heartbeat_seconds": 86400,
+      "name": "ARSx Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "USPC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0xE1F1011D0043392174bF95F0725130E870AbACaa",
+      "heartbeat_seconds": 86400,
+      "name": "Coinshift USPC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "dlcBTC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x30A76F4E688Cf52f4A06D7AAd987A7037f3Ae6f7",
+      "heartbeat_seconds": 86400,
+      "name": "dlcBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "Tenbin Aggregated Off-Chain Reserves",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x7b1C8C60c05913aF3Aa21BaE3B32A02Ab4f39Bd3",
+      "heartbeat_seconds": 86400,
+      "name": "Tenbin Aggregated Off-Chain Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "21Shares_Ethereum_ETF",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x0b68ac37a1668DAaab1882543368E076C38C40e9",
+      "heartbeat_seconds": 86400,
+      "name": "TETH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ION",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x016E9B9FEF398Da65eF33346cD2E3d717185A8B2",
+      "heartbeat_seconds": 86400,
+      "name": "ION Digital Total Reserve Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "NXMTY",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0xCc72039A141c6e34a779eF93AEF5eB4C82A893c7",
+      "heartbeat_seconds": 86400,
+      "name": "Nexus wETH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "USDW",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0xe2c4E28D938aA42A5c5EDD5193f7BD2a972Bf7Bf",
+      "heartbeat_seconds": 43200,
+      "name": "USDW Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "rwaUSD",
+      "chain": "ink",
+      "comparable": false,
+      "feed": "0x4fB590Ab28D9aD7603775c8a85d2f18b796a6583",
+      "heartbeat_seconds": 86400,
+      "name": "Multipli rwaUSD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARB",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x9651C988e590E571b28561c05aF5598d3e73cA31",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Arbitrum ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "AVAX",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xa9d0B1F1D7b5C4129b27EcE9a4562B32dB33343C",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Avalanche ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "BTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x640349aa5A2A37ad628F9c934Dd78A3Dd45F7933",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Bitcoin ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "BTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x6C7f319E76456749Ee291EdB8bD0027e5E5d3298",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Bitcoin Prime ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ETH",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x8Ef4207CBC405085B6740fc931114cAFCD1d9158",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Chainlink ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "LTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x1e40d659b382B7e3504F6b218267eb7405F4AaA7",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Litecoin ETP Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "POL",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x4C92f5b4f8AE43D5DB11f4b87e6D9156e064F4F0",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Polygon ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ADA",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xaC6eCc82b5c30Cc6EC9FE97B0627B29863a36fcf",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Cardano ETP Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ETH",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x675aF77D9266BF28042b0965C11e223153C51aFd",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Ethereum ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "DOT",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x8d8bEC17703Ac4BbdB42d3e4741C933a0d9a7331",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Polkadot ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "SOL",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x895eAD698bc4C34ad2863a20932f0d5E7896F11c",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Solana ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "XLM",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xebE1590Be4700994b9b373c860BabeA57b681296",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Stellar ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "XRP",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xa29660E9B69da3399141cBDDFb819451b1d530Ae",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune XRP ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "CGT",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x4e9fc7480c16F3FE5d956C0759eE6b4808d1F5D7",
+      "heartbeat_seconds": 86400,
+      "name": "CGT Proof of Reserves (ETH)",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "COPW",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x1d22c334621364F16f050076eE15Acd5eb8225Ce",
+      "heartbeat_seconds": 86400,
+      "name": "COPW Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "RYT",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x6b20c92A1D73A9232383DEcD698Ff559eFa0c31A",
+      "heartbeat_seconds": 86400,
+      "name": "RYT Polygon Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     }
+    ],
+    "count": 74,
+    "issuer_attested": [
+     {
+      "asset": "USDC",
+      "cadence": "monthly",
+      "issuer": "Circle",
+      "name": "USD Coin",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum",
+       "base",
+       "arbitrum",
+       "polygon",
+       "avalanche",
+       "optimism",
+       "solana"
+      ],
+      "transparency_page": "https://www.circle.com/transparency",
+      "unit": "USD"
+     },
+     {
+      "asset": "USDT",
+      "cadence": "quarterly",
+      "issuer": "Tether",
+      "name": "Tether USD",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "tron",
+       "avalanche",
+       "ethereum",
+       "solana"
+      ],
+      "transparency_page": "https://tether.to/en/transparency/",
+      "unit": "USD"
+     },
+     {
+      "asset": "XAUT",
+      "cadence": "quarterly",
+      "issuer": "Tether (TG Commodities)",
+      "name": "Tether Gold",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://gold.tether.to/",
+      "unit": "troy oz"
+     },
+     {
+      "asset": "PAXG",
+      "cadence": "monthly",
+      "issuer": "Paxos",
+      "name": "Pax Gold",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://www.paxos.com/paxg-transparency",
+      "unit": "troy oz"
+     },
+     {
+      "asset": "PYUSD",
+      "cadence": "monthly",
+      "issuer": "Paxos (for PayPal)",
+      "name": "PayPal USD",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum",
+       "arbitrum",
+       "solana"
+      ],
+      "transparency_page": "https://www.paxos.com/pyusd-transparency",
+      "unit": "USD"
+     },
+     {
+      "asset": "USDe",
+      "cadence": "daily",
+      "issuer": "Ethena",
+      "name": "Ethena USDe",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://app.ethena.fi/dashboards/transparency",
+      "unit": "USD"
+     }
+    ]
+   },
+   "receipt": "0x943234a4b6dc1a5c2ccd90ac028a2560cb604c7b70da094e3cd0771a951a6d77",
+   "signal": "0xa7d2a485fd83562f2b94f55a56f83b6667b57826253a8b50c942c8ca0b18d44f",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for total_supply"
+  },
+  {
+   "task": "supply-usdt",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "4955 zk-supply-guard",
+   "at": "2026-12-02T17:57:26.029Z",
+   "latencyMs": 5236,
+   "costUsd": 0.01,
+   "answer": {
+    "total_supply": 80281676136.94473
+   },
+   "receipt": "0x24f0111143211e42ba4d1af41c6223d562800ff0172117e9ab1f67f104e42b2c",
+   "signal": "0x738ca1320fdce7d99f00556e8e595e6e8a4edc4902072857c50eb15eeb01a281",
+   "value": 80281676136.94473,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "80281676136.94 within [80201394460.81, 80361957813.08]"
+  },
+  {
+   "task": "supply-usdt",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "5937 verifywire-token-total-supply",
+   "at": "2026-12-02T17:57:26.030Z",
+   "latencyMs": 3179,
+   "costUsd": 0,
+   "answer": null,
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "error_503",
+   "detail": "expected a 402 challenge, got 503"
+  },
+  {
+   "task": "supply-ustb",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r1",
+   "who": "4865 por-attest",
+   "at": "2026-12-02T17:57:42.402Z",
+   "latencyMs": 5320,
+   "costUsd": 0.01,
+   "answer": {
+    "assets": [
+     {
+      "asset": "FBTC",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0xfb010c715Ff2B85DB9c896f0C030bF9329638905",
+      "heartbeat_seconds": 86400,
+      "name": "FBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "iBTC",
+      "chain": "arbitrum",
+      "comparable": true,
+      "feed": "0x0543Bb6b5A57E3e7569237b67321eAB773e41401",
+      "heartbeat_seconds": 86400,
+      "name": "iBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "AAVE.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x14C4c668E34c09E1FBA823aD5DB47F60aeBDD4F7",
+      "heartbeat_seconds": 86400,
+      "name": "AAVE.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "DAI.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x976D7fAc81A49FA71EF20694a3C56B9eFB93c30B",
+      "heartbeat_seconds": 86400,
+      "name": "DAI.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "LINK.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x943cEF1B112Ca9FD7EDaDC9A46477d3812a382b6",
+      "heartbeat_seconds": 86400,
+      "name": "LINK.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "BTC.b",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xaaac35A8E89aB5708B7310aBEe44796e09A9e104",
+      "heartbeat_seconds": 86400,
+      "name": "Lombard BTC.b Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDC.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x63769951E4cfDbDC653dD9BBde63D2Ce0746e5F2",
+      "heartbeat_seconds": 86400,
+      "name": "USDC.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDT.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0x94D8c2548018C27F1aa078A23C4158206bE1CC72",
+      "heartbeat_seconds": 86400,
+      "name": "USDT.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WBTC.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xebEfEAA58636DF9B20a4fAd78Fad8759e6A20e87",
+      "heartbeat_seconds": 86400,
+      "name": "WBTC.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WETH.e",
+      "chain": "avalanche",
+      "comparable": true,
+      "feed": "0xDDaf9290D057BfA12d7576e6dADC109421F31948",
+      "heartbeat_seconds": 86400,
+      "name": "WETH.e Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "cbBTC",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0x0F8E057D1D7b282EF968D26E9cB432617dF52519",
+      "heartbeat_seconds": 86400,
+      "name": "cbBTC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "FRNT",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0xB93901c344325f89630C56458eD1dD27a76a2FCd",
+      "heartbeat_seconds": 86400,
+      "name": "FRNT Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "GLDY",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0xf488FA1B4Ac8210bf0b2d212176ca28c48F86708",
+      "heartbeat_seconds": 86400,
+      "name": "GLDY Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "iBTC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x7FCED5198e43ec93Ef2179DFC70a8dcf494DcB80",
+      "heartbeat_seconds": 86400,
+      "name": "iBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDO",
+      "chain": "base",
+      "comparable": true,
+      "feed": "0x5218Ebeb96bD2bAFe21F9b143f5672552629ba79",
+      "heartbeat_seconds": 86400,
+      "name": "USDO Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "enzoBTC",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0xEC5BF47f443d92b1BedF9058A472d91461e4F9b3",
+      "heartbeat_seconds": 86400,
+      "name": "enzoBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "bsc",
+      "comparable": false,
+      "feed": "0x81ca991cEf14e7bFB3fa8cc70303a2DEaEb09A42",
+      "heartbeat_seconds": 86400,
+      "name": "Solv Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "bsc",
+      "comparable": false,
+      "feed": "0x657b128a4936542A48a40C320BFfa3F44043583a",
+      "heartbeat_seconds": 86400,
+      "name": "SolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "U (United Stables)",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0xFa8e834DD2200923C706e6438d9030dB029B0c18",
+      "heartbeat_seconds": 86400,
+      "name": "United Stables U Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDu",
+      "chain": "bsc",
+      "comparable": true,
+      "feed": "0x2577638066F86C235E2c93bcdE24D5BC849f337E",
+      "heartbeat_seconds": 86400,
+      "name": "USDu Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "BGBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xADcc914F882965Ef1B2f1043522b3B81ED081491",
+      "heartbeat_seconds": 86400,
+      "name": "BGBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "C1USD",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xAFa801e508613be7CA88D2d0fDB3F84f4c1B0384",
+      "heartbeat_seconds": 86400,
+      "name": "C1USD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "cbBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xcBe87Dc0Cf9d807848a3E703B01A90B28eCFb2a7",
+      "heartbeat_seconds": 86400,
+      "name": "cbBTC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "eETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xC8cd82067eA907EA4af81b625d2bB653E21b5156",
+      "heartbeat_seconds": 86400,
+      "name": "eETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "FBTC",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x75A0d3264a949C2C920d7F25Df174af1FaF73399",
+      "heartbeat_seconds": 86400,
+      "name": "FBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "HBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x0A8cD0115B1EE87EbA5b8E06A9a15ED93e230f7a",
+      "heartbeat_seconds": 259200,
+      "name": "HBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "KAG",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x3F0543aA057BcAeA152Fe9462Cb3ffaB305a6F8D",
+      "heartbeat_seconds": 86400,
+      "name": "KAG Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "KAU",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xaB5Dd7DD7669072a1Ef27c0ba241120A27A1aeC3",
+      "heartbeat_seconds": 86400,
+      "name": "KAU Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "LBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x70c158c7731Da2C14BC84aEBa39A4FF703DDc7d2",
+      "heartbeat_seconds": 86400,
+      "name": "Lombard Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "SolvBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xda9258AFc797Cd64d1b6FC651051224cdAB1B25E",
+      "heartbeat_seconds": 86400,
+      "name": "SolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "stETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xAd410E655C0fE4741F573152592eeb766e686CE7",
+      "heartbeat_seconds": 21600,
+      "name": "stETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "swETH",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x60cbE8D88EF519cF3C62414D76f50818D211fea1",
+      "heartbeat_seconds": 86400,
+      "name": "Swell ETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "rswETH",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x0c89c488e763AC2d69cB058CCAC7A8B283EE3DbA",
+      "heartbeat_seconds": 86400,
+      "name": "Swell Restaked ETH Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "TUSD",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xBE456fd14720C3aCCc30A2013Bffd782c9Cb75D5",
+      "heartbeat_seconds": 86400,
+      "name": "TUSD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "uniBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xc590D9fb8eE78a0909dFF341ccf717000b7b7fF2",
+      "heartbeat_seconds": 86400,
+      "name": "uniBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "WBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0xa81FE04086865e63E12dD3776978E49DEEa2ea4e",
+      "heartbeat_seconds": 86400,
+      "name": "WBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "xSolvBTC",
+      "chain": "ethereum",
+      "comparable": true,
+      "feed": "0x461790bDAF5aeD3df6a88cB97Dec42DD0EFA73c0",
+      "heartbeat_seconds": 86400,
+      "name": "xSolvBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "USDx (Axis)",
+      "chain": "plasma",
+      "comparable": true,
+      "feed": "0x513952573a6d54140B21bbBe9edE7088340F9d8B",
+      "heartbeat_seconds": 86400,
+      "name": "Axis USDx Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bC3M",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x648E0fF6A36D58F6FCE5927cB77601b73cAdc2Af",
+      "heartbeat_seconds": 86400,
+      "name": "bC3M Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bCSPX",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x55e75d35c44A9EE1A5b05416640965EbcA4a8D33",
+      "heartbeat_seconds": 86400,
+      "name": "bCSPX Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bIB01",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0xad4395fc414Fc1575A7a38C20B0Bfdbdb09ee41A",
+      "heartbeat_seconds": 86400,
+      "name": "bIB01 Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bIBTA",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x4517002fCD31062Ea38680dF9Ee37f29528C2707",
+      "heartbeat_seconds": 86400,
+      "name": "bIBTA Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "bNVDA",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x0fB2beD999da86Cb1Fdd97E746600A96141EeA09",
+      "heartbeat_seconds": 86400,
+      "name": "bNVDA Reserves / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": true
+     },
+     {
+      "asset": "AoABT",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0x496DC5AAbf2f118D78816B7358e69dC784D3De65",
+      "heartbeat_seconds": 86400,
+      "name": "AoABT Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "dlcBTC",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0x47A2fBEb46553F01E7133686Fb1b5349d4823a0C",
+      "heartbeat_seconds": 86400,
+      "name": "dlcBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "RYT",
+      "chain": "arbitrum",
+      "comparable": false,
+      "feed": "0xb966F82183E41208f594586BBF04bb6163571C48",
+      "heartbeat_seconds": 86400,
+      "name": "RYT Arbitrum / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "EmCH",
+      "chain": "avalanche",
+      "comparable": false,
+      "feed": "0x0d2807dc7FA52d3B38be564B64a2b37753C49AdD",
+      "heartbeat_seconds": 86400,
+      "name": "EmCH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "Re",
+      "chain": "avalanche",
+      "comparable": false,
+      "feed": "0xc79a363a3f849d8b3F6A1932f748eA9d4fB2f607",
+      "heartbeat_seconds": 86400,
+      "name": "Re Offchain Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARK_21Shares_BTC_ETF",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0xB366E8Efb9661323ff477CedF70f55F897D6cFeA",
+      "heartbeat_seconds": 86400,
+      "name": "ARKB Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARSx",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x4F2fe331C8EB0fb8A84A4d893C87Cf28A36Ab093",
+      "heartbeat_seconds": 86400,
+      "name": "ARSx Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "USPC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0xE1F1011D0043392174bF95F0725130E870AbACaa",
+      "heartbeat_seconds": 86400,
+      "name": "Coinshift USPC Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "dlcBTC",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x30A76F4E688Cf52f4A06D7AAd987A7037f3Ae6f7",
+      "heartbeat_seconds": 86400,
+      "name": "dlcBTC Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "Tenbin Aggregated Off-Chain Reserves",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x7b1C8C60c05913aF3Aa21BaE3B32A02Ab4f39Bd3",
+      "heartbeat_seconds": 86400,
+      "name": "Tenbin Aggregated Off-Chain Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "21Shares_Ethereum_ETF",
+      "chain": "base",
+      "comparable": false,
+      "feed": "0x0b68ac37a1668DAaab1882543368E076C38C40e9",
+      "heartbeat_seconds": 86400,
+      "name": "TETH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ION",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0x016E9B9FEF398Da65eF33346cD2E3d717185A8B2",
+      "heartbeat_seconds": 86400,
+      "name": "ION Digital Total Reserve Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "NXMTY",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0xCc72039A141c6e34a779eF93AEF5eB4C82A893c7",
+      "heartbeat_seconds": 86400,
+      "name": "Nexus wETH Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "USDW",
+      "chain": "ethereum",
+      "comparable": false,
+      "feed": "0xe2c4E28D938aA42A5c5EDD5193f7BD2a972Bf7Bf",
+      "heartbeat_seconds": 43200,
+      "name": "USDW Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "rwaUSD",
+      "chain": "ink",
+      "comparable": false,
+      "feed": "0x4fB590Ab28D9aD7603775c8a85d2f18b796a6583",
+      "heartbeat_seconds": 86400,
+      "name": "Multipli rwaUSD Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ARB",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x9651C988e590E571b28561c05aF5598d3e73cA31",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Arbitrum ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "AVAX",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xa9d0B1F1D7b5C4129b27EcE9a4562B32dB33343C",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Avalanche ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "BTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x640349aa5A2A37ad628F9c934Dd78A3Dd45F7933",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Bitcoin ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "BTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x6C7f319E76456749Ee291EdB8bD0027e5E5d3298",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Bitcoin Prime ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ETH",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x8Ef4207CBC405085B6740fc931114cAFCD1d9158",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Chainlink ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "LTC",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x1e40d659b382B7e3504F6b218267eb7405F4AaA7",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Litecoin ETP Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "POL",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x4C92f5b4f8AE43D5DB11f4b87e6D9156e064F4F0",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Polygon ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ADA",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xaC6eCc82b5c30Cc6EC9FE97B0627B29863a36fcf",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Cardano ETP Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "ETH",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x675aF77D9266BF28042b0965C11e223153C51aFd",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Ethereum ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "DOT",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x8d8bEC17703Ac4BbdB42d3e4741C933a0d9a7331",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Polkadot ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "SOL",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0x895eAD698bc4C34ad2863a20932f0d5E7896F11c",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Staked Solana ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "XLM",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xebE1590Be4700994b9b373c860BabeA57b681296",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune Stellar ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "XRP",
+      "chain": "optimism",
+      "comparable": false,
+      "feed": "0xa29660E9B69da3399141cBDDFb819451b1d530Ae",
+      "heartbeat_seconds": 86400,
+      "name": "Virtune XRP ETP / Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "CGT",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x4e9fc7480c16F3FE5d956C0759eE6b4808d1F5D7",
+      "heartbeat_seconds": 86400,
+      "name": "CGT Proof of Reserves (ETH)",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "COPW",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x1d22c334621364F16f050076eE15Acd5eb8225Ce",
+      "heartbeat_seconds": 86400,
+      "name": "COPW Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     },
+     {
+      "asset": "RYT",
+      "chain": "polygon",
+      "comparable": false,
+      "feed": "0x6b20c92A1D73A9232383DEcD698Ff559eFa0c31A",
+      "heartbeat_seconds": 86400,
+      "name": "RYT Polygon Proof of Reserves",
+      "source_type": "chainlink_por",
+      "supply_mapped": false
+     }
+    ],
+    "count": 74,
+    "issuer_attested": [
+     {
+      "asset": "USDC",
+      "cadence": "monthly",
+      "issuer": "Circle",
+      "name": "USD Coin",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum",
+       "base",
+       "arbitrum",
+       "polygon",
+       "avalanche",
+       "optimism",
+       "solana"
+      ],
+      "transparency_page": "https://www.circle.com/transparency",
+      "unit": "USD"
+     },
+     {
+      "asset": "USDT",
+      "cadence": "quarterly",
+      "issuer": "Tether",
+      "name": "Tether USD",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "tron",
+       "avalanche",
+       "ethereum",
+       "solana"
+      ],
+      "transparency_page": "https://tether.to/en/transparency/",
+      "unit": "USD"
+     },
+     {
+      "asset": "XAUT",
+      "cadence": "quarterly",
+      "issuer": "Tether (TG Commodities)",
+      "name": "Tether Gold",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://gold.tether.to/",
+      "unit": "troy oz"
+     },
+     {
+      "asset": "PAXG",
+      "cadence": "monthly",
+      "issuer": "Paxos",
+      "name": "Pax Gold",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://www.paxos.com/paxg-transparency",
+      "unit": "troy oz"
+     },
+     {
+      "asset": "PYUSD",
+      "cadence": "monthly",
+      "issuer": "Paxos (for PayPal)",
+      "name": "PayPal USD",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum",
+       "arbitrum",
+       "solana"
+      ],
+      "transparency_page": "https://www.paxos.com/pyusd-transparency",
+      "unit": "USD"
+     },
+     {
+      "asset": "USDe",
+      "cadence": "daily",
+      "issuer": "Ethena",
+      "name": "Ethena USDe",
+      "source_type": "issuer_attestation",
+      "supply_chains": [
+       "ethereum"
+      ],
+      "transparency_page": "https://app.ethena.fi/dashboards/transparency",
+      "unit": "USD"
+     }
+    ]
+   },
+   "receipt": "0x91e4f0c8bea7fb9634b2abff297da0564fc499cd6e46eb8715e4b188d4654dc4",
+   "signal": "0xf380fcc8e9694fcfa2504092457aea9fd42d2b9061c4832494693c00b93666fd",
+   "value": null,
+   "usable": false,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "missing_field",
+   "detail": "answer has no value for total_supply"
+  },
+  {
+   "task": "supply-ustb",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r2",
+   "who": "4955 zk-supply-guard",
+   "at": "2026-12-02T17:57:42.404Z",
+   "latencyMs": 5142,
+   "costUsd": 0.01,
+   "answer": {
+    "total_supply": 40249445.329351
+   },
+   "receipt": "0xa15998956390293f34536678c410f30deea574ccabbd1359262c33acd51b061f",
+   "signal": "0x1f43f080a566e51ef913468ac9013fc25f9c1d118386cd2b7972a3cc9231b163",
+   "value": 40249445.329351,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "40249445.33 within [40209195.88, 40289694.77]"
+  },
+  {
+   "task": "supply-ustb",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-r3",
+   "who": "5937 verifywire-token-total-supply",
+   "at": "2026-12-02T17:57:42.406Z",
+   "latencyMs": 7621,
+   "costUsd": 0.01,
+   "answer": {
+    "total_supply": 40249445.329351
+   },
+   "receipt": "0xa2d1feb1d693d7dde247f380044b9dde63d2a1ccdc88fce61c0c5462802809d7",
+   "signal": "0xce7052dcc7580a0de59e636341732c629f53799f99128705b16a17b80bf8f45b",
+   "value": 40249445.329351,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "40249445.33 within [40209195.88, 40289694.77]"
+  },
+  {
+   "task": "sanctions-nvidia",
+   "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+   "kind": "sanctions",
+   "live": false,
+   "provider": "telegraph-routed",
+   "who": "6209 cachet-sanctions",
+   "at": "2026-12-02T17:56:49.904Z",
+   "latencyMs": 14771,
+   "costUsd": 0.01,
+   "answer": {
+    "name": "NVIDIA Corporation",
+    "matched": false,
+    "matches": null,
+    "lists": [
+     "OFAC SDN (2026-11-23)",
+     "US Consolidated Screening List (2026-12-01)",
+     "UK Sanctions List (2026-12-01)",
+     "EU Financial Sanctions (2026-11-27)",
+     "UN Security Council Consolidated List (2026-12-01)"
+    ],
+    "match_score": 0
+   },
+   "receipt": "0xd618a3858337708931267e5a3bdf4b8487ad287356931aaad143f2bdf57a2dc9",
+   "signal": "0x460cc247814275ee6c8ee843ab92a385c4a77d64a726868c8a1bd9fb6d7838ee",
+   "value": null,
+   "usable": true,
+   "correct": false,
+   "fulfilled": false,
+   "mode": "no_truth",
+   "detail": "rank 1 used after 1 paid ask(s): truth unavailable"
+  },
+  {
+   "task": "supply-usdc",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "4955 zk-supply-guard",
+   "at": "2026-12-02T17:57:11.215Z",
+   "latencyMs": 7088,
+   "costUsd": 0.02,
+   "answer": {
+    "total_supply": 45010579545.54653
+   },
+   "receipt": "0x86fc7b274da35c6251aa268b9f62d4b0b17fb02e45e8f6149c6341faaa049ea9",
+   "signal": "0xd4d8ccacf7cdf9371b3489c9b03b651cda62d008b9b933f6fe9fdfe9449a59a6",
+   "value": 45010579545.54653,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 45010579545.55 within [44965568966.00, 45055590922.40]"
+  },
+  {
+   "task": "supply-usdt",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "4955 zk-supply-guard",
+   "at": "2026-12-02T17:57:26.029Z",
+   "latencyMs": 10464,
+   "costUsd": 0.02,
+   "answer": {
+    "total_supply": 80281676136.94473
+   },
+   "receipt": "0x24f0111143211e42ba4d1af41c6223d562800ff0172117e9ab1f67f104e42b2c",
+   "signal": "0x738ca1320fdce7d99f00556e8e595e6e8a4edc4902072857c50eb15eeb01a281",
+   "value": 80281676136.94473,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 80281676136.94 within [80201394460.81, 80361957813.08]"
+  },
+  {
+   "task": "supply-ustb",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "kind": "supply",
+   "live": true,
+   "provider": "telegraph-routed",
+   "who": "4955 zk-supply-guard",
+   "at": "2026-12-02T17:57:42.404Z",
+   "latencyMs": 10462,
+   "costUsd": 0.02,
+   "answer": {
+    "total_supply": 40249445.329351
+   },
+   "receipt": "0xa15998956390293f34536678c410f30deea574ccabbd1359262c33acd51b061f",
+   "signal": "0x1f43f080a566e51ef913468ac9013fc25f9c1d118386cd2b7972a3cc9231b163",
+   "value": 40249445.329351,
+   "usable": true,
+   "correct": true,
+   "fulfilled": true,
+   "mode": "ok",
+   "detail": "rank 2 used after 2 paid ask(s): 40249445.33 within [40209195.88, 40289694.77]"
+  }
+ ]
+}

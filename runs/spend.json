@@ -1,0 +1,476 @@
+{
+ "capUsd": 0.8,
+ "perAskUsd": 0.05,
+ "committedUsd": 0.67,
+ "entries": [
+  {
+   "at": "2026-12-02T17:34:33.125Z",
+   "task": "gas-ethereum",
+   "minerId": "6194",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:34:45.849Z",
+   "task": "gas-base",
+   "minerId": "4756",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:34:46.734Z",
+   "task": "gas-base",
+   "minerId": "6194",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:34:48.985Z",
+   "task": "gas-base",
+   "minerId": "3386",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:35:17.794Z",
+   "task": "gas-arbitrum",
+   "minerId": "3386",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:35:18.988Z",
+   "task": "gas-arbitrum",
+   "minerId": "6194",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:35:19.080Z",
+   "task": "gas-arbitrum",
+   "minerId": "4756",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:35:57.214Z",
+   "task": "gas-polygon",
+   "minerId": "6194",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:07.796Z",
+   "task": "price-btc",
+   "minerId": "6282",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:07.913Z",
+   "task": "price-btc",
+   "minerId": "5406",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:08.061Z",
+   "task": "price-btc",
+   "minerId": "193",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:16.699Z",
+   "task": "price-eth",
+   "minerId": "6282",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:16.776Z",
+   "task": "price-eth",
+   "minerId": "5406",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:17.827Z",
+   "task": "price-eth",
+   "minerId": "193",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:25.904Z",
+   "task": "price-sol",
+   "minerId": "5406",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:25.989Z",
+   "task": "price-sol",
+   "minerId": "6282",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:27.058Z",
+   "task": "price-sol",
+   "minerId": "193",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:34.505Z",
+   "task": "price-bnb",
+   "minerId": "6282",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:35.408Z",
+   "task": "price-bnb",
+   "minerId": "5406",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:35.669Z",
+   "task": "price-bnb",
+   "minerId": "193",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:42.942Z",
+   "task": "cve-2021-44228",
+   "minerId": "6186",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:44.052Z",
+   "task": "cve-2021-44228",
+   "minerId": "5021",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:36:45.223Z",
+   "task": "cve-2021-44228",
+   "minerId": "6227",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:37:15.009Z",
+   "task": "cve-2014-0160",
+   "minerId": "6186",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:37:17.376Z",
+   "task": "cve-2014-0160",
+   "minerId": "5021",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:37:17.429Z",
+   "task": "cve-2014-0160",
+   "minerId": "6227",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:37:47.777Z",
+   "task": "cve-2023-4863",
+   "minerId": "6186",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:37:50.010Z",
+   "task": "cve-2023-4863",
+   "minerId": "5021",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:37:50.484Z",
+   "task": "cve-2023-4863",
+   "minerId": "6227",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:38:19.896Z",
+   "task": "cve-2024-3094",
+   "minerId": "6186",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:38:21.674Z",
+   "task": "cve-2024-3094",
+   "minerId": "6227",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:38:21.915Z",
+   "task": "cve-2024-3094",
+   "minerId": "5021",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:39:12.539Z",
+   "task": "sanctions-garantex-europe",
+   "minerId": "6209",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:39:12.554Z",
+   "task": "sanctions-garantex-europe",
+   "minerId": "4860",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:39:12.568Z",
+   "task": "sanctions-garantex-europe",
+   "minerId": "5241",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:39:43.336Z",
+   "task": "sanctions-lazarus",
+   "minerId": "6209",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:39:43.773Z",
+   "task": "sanctions-lazarus",
+   "minerId": "4860",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:39:43.782Z",
+   "task": "sanctions-lazarus",
+   "minerId": "5241",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:40:16.968Z",
+   "task": "sanctions-grinex",
+   "minerId": "6209",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:40:17.231Z",
+   "task": "sanctions-grinex",
+   "minerId": "5241",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:40:17.583Z",
+   "task": "sanctions-grinex",
+   "minerId": "4860",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:11.641Z",
+   "task": "fx-eur",
+   "minerId": "6285",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:11.969Z",
+   "task": "fx-eur",
+   "minerId": "5291",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:14.410Z",
+   "task": "fx-eur",
+   "minerId": "1402",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:20.567Z",
+   "task": "fx-cad",
+   "minerId": "4961",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:21.807Z",
+   "task": "fx-cad",
+   "minerId": "6280",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:22.867Z",
+   "task": "fx-cad",
+   "minerId": "6255",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:31.266Z",
+   "task": "weather-london",
+   "minerId": "6126",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:31.304Z",
+   "task": "weather-london",
+   "minerId": "6295",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:32.341Z",
+   "task": "weather-london",
+   "minerId": "5057",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:36.524Z",
+   "task": "weather-tokyo",
+   "minerId": "6126",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:37.613Z",
+   "task": "weather-tokyo",
+   "minerId": "6295",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:37.632Z",
+   "task": "weather-tokyo",
+   "minerId": "5057",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:45.068Z",
+   "task": "weather-lagos",
+   "minerId": "6126",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:45.235Z",
+   "task": "weather-lagos",
+   "minerId": "6295",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:44:46.581Z",
+   "task": "weather-lagos",
+   "minerId": "5057",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:56:52.685Z",
+   "task": "sanctions-nvidia",
+   "minerId": "5241",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:56:52.754Z",
+   "task": "sanctions-nvidia",
+   "minerId": "4860",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:56:52.798Z",
+   "task": "sanctions-nvidia",
+   "minerId": "6209",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:57:12.903Z",
+   "task": "supply-usdc",
+   "minerId": "4955",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:57:12.922Z",
+   "task": "supply-usdc",
+   "minerId": "4865",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:57:13.436Z",
+   "task": "supply-usdc",
+   "minerId": "5937",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:57:28.835Z",
+   "task": "supply-usdt",
+   "minerId": "4865",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:57:28.943Z",
+   "task": "supply-usdt",
+   "minerId": "4955",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:57:44.616Z",
+   "task": "supply-ustb",
+   "minerId": "4865",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:57:45.301Z",
+   "task": "supply-ustb",
+   "minerId": "5937",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  },
+  {
+   "at": "2026-12-02T17:57:45.378Z",
+   "task": "supply-ustb",
+   "minerId": "4955",
+   "quoteUsd": 0.01,
+   "status": "committed"
+  }
+ ]
+}

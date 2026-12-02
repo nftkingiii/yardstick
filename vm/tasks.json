@@ -1,0 +1,194 @@
+[
+ {
+  "id": "gas-ethereum",
+  "question": "What is the current gas price on ethereum in gwei?",
+  "field": "gas_price_gwei",
+  "params": {
+   "chain": "ethereum"
+  }
+ },
+ {
+  "id": "gas-base",
+  "question": "What is the current gas price on base in gwei?",
+  "field": "gas_price_gwei",
+  "params": {
+   "chain": "base"
+  }
+ },
+ {
+  "id": "gas-arbitrum",
+  "question": "What is the current gas price on arbitrum in gwei?",
+  "field": "gas_price_gwei",
+  "params": {
+   "chain": "arbitrum"
+  }
+ },
+ {
+  "id": "gas-polygon",
+  "question": "What is the current gas price on polygon in gwei?",
+  "field": "gas_price_gwei",
+  "params": {
+   "chain": "polygon"
+  }
+ },
+ {
+  "id": "price-btc",
+  "question": "What is the current price of BTC in US dollars?",
+  "field": "price_usd",
+  "params": {
+   "symbol": "BTC"
+  }
+ },
+ {
+  "id": "price-eth",
+  "question": "What is the current price of ETH in US dollars?",
+  "field": "price_usd",
+  "params": {
+   "symbol": "ETH"
+  }
+ },
+ {
+  "id": "price-sol",
+  "question": "What is the current price of SOL in US dollars?",
+  "field": "price_usd",
+  "params": {
+   "symbol": "SOL"
+  }
+ },
+ {
+  "id": "price-bnb",
+  "question": "What is the current price of BNB in US dollars?",
+  "field": "price_usd",
+  "params": {
+   "symbol": "BNB"
+  }
+ },
+ {
+  "id": "cve-2021-44228",
+  "question": "What is the CVSS v3 base score of CVE-2021-44228?",
+  "field": "cvss_score",
+  "params": {
+   "cve_id": "CVE-2021-44228"
+  }
+ },
+ {
+  "id": "cve-2014-0160",
+  "question": "What is the CVSS v3 base score of CVE-2014-0160?",
+  "field": "cvss_score",
+  "params": {
+   "cve_id": "CVE-2014-0160"
+  }
+ },
+ {
+  "id": "cve-2023-4863",
+  "question": "What is the CVSS v3 base score of CVE-2023-4863?",
+  "field": "cvss_score",
+  "params": {
+   "cve_id": "CVE-2023-4863"
+  }
+ },
+ {
+  "id": "cve-2024-3094",
+  "question": "What is the CVSS v3 base score of CVE-2024-3094?",
+  "field": "cvss_score",
+  "params": {
+   "cve_id": "CVE-2024-3094"
+  }
+ },
+ {
+  "id": "sanctions-garantex-europe",
+  "question": "Is \"Garantex Europe OU\" on the US OFAC SDN sanctions list?",
+  "field": "matched",
+  "params": {
+   "name": "Garantex Europe OU"
+  }
+ },
+ {
+  "id": "sanctions-lazarus",
+  "question": "Is \"Lazarus Group\" on the US OFAC SDN sanctions list?",
+  "field": "matched",
+  "params": {
+   "name": "Lazarus Group"
+  }
+ },
+ {
+  "id": "sanctions-grinex",
+  "question": "Is \"Grinex\" on the US OFAC SDN sanctions list?",
+  "field": "matched",
+  "params": {
+   "name": "Grinex"
+  }
+ },
+ {
+  "id": "sanctions-nvidia",
+  "question": "Is \"NVIDIA Corporation\" on the US OFAC SDN sanctions list?",
+  "field": "matched",
+  "params": {
+   "name": "NVIDIA Corporation"
+  }
+ },
+ {
+  "id": "supply-usdc",
+  "question": "What is the current total supply of USDC on Ethereum?",
+  "field": "total_supply",
+  "params": {
+   "token": "USDC on Ethereum"
+  }
+ },
+ {
+  "id": "supply-usdt",
+  "question": "What is the current total supply of USDT on Ethereum?",
+  "field": "total_supply",
+  "params": {
+   "token": "USDT on Ethereum"
+  }
+ },
+ {
+  "id": "supply-ustb",
+  "question": "What is the current total supply of USTB (0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e) on Ethereum?",
+  "field": "total_supply",
+  "params": {
+   "token": "USTB (0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e) on Ethereum"
+  }
+ },
+ {
+  "id": "fx-eur",
+  "question": "What is the current USD/EUR exchange rate (EUR per 1 US dollar)?",
+  "field": "rate",
+  "params": {
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": "fx-cad",
+  "question": "What is the current USD/CAD exchange rate (CAD per 1 US dollar)?",
+  "field": "rate",
+  "params": {
+   "currency": "CAD"
+  }
+ },
+ {
+  "id": "weather-london",
+  "question": "What is the current air temperature in London, in degrees Celsius?",
+  "field": "temperature_c",
+  "params": {
+   "location": "London"
+  }
+ },
+ {
+  "id": "weather-tokyo",
+  "question": "What is the current air temperature in Tokyo, in degrees Celsius?",
+  "field": "temperature_c",
+  "params": {
+   "location": "Tokyo"
+  }
+ },
+ {
+  "id": "weather-lagos",
+  "question": "What is the current air temperature in Lagos, in degrees Celsius?",
+  "field": "temperature_c",
+  "params": {
+   "location": "Lagos"
+  }
+ }
+]

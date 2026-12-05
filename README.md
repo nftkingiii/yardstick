@@ -1,5 +1,7 @@
 # Yardstick
 
+Walkthrough video: https://youtu.be/G7sYuBn99mM
+
 Measures intelligence providers on real business tasks. For each answer it records whether the answer is usable, whether it is correct against ground truth read at run time, how long it took, and what it cost. The headline number is **cost per fulfilled task**: total spend divided by the answers that were both usable and correct. It also shows where NVIDIA Nemotron with no tools matches Telegraph and where it can't.
 
 Telegraph commercial use case #22 (NVIDIA: Enterprise AI Performance & Economics Intelligence).

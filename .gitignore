@@ -3,3 +3,4 @@ node_modules/
 .secrets/
 runs/*/raw-ofac/
 runs/spend.json.lock
+video/

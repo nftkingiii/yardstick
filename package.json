@@ -8,6 +8,7 @@
     "plan": "tsx src/cli.ts plan",
     "once": "tsx src/cli.ts once",
     "score": "tsx src/cli.ts score",
+    "economics": "tsx src/economics.ts",
     "schedule": "tsx src/cli.ts schedule",
     "test": "tsx --test test/*.test.ts",
     "typecheck": "tsc --noEmit"

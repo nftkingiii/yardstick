@@ -1,0 +1,19 @@
+{
+ "source": "https://openrouter.ai/api/v1/models",
+ "fetchedAt": "2026-12-05T17:51:54Z",
+ "note": "Public list prices for hosted Nemotron. Our runs used NVIDIA's free developer tier, so these are what the same tokens would cost at list price, not what we paid.",
+ "map": {
+  "nvidia/nemotron-3.5-lightning-30b-a3b": "nvidia/nemotron-3.5-lightning",
+  "nvidia/nemotron-3-ultra-550b-a55b": "nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "prices": {
+  "nvidia/nemotron-3.5-lightning": {
+   "promptUsdPerToken": 6e-08,
+   "completionUsdPerToken": 1.6e-07
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+   "promptUsdPerToken": 5e-07,
+   "completionUsdPerToken": 2.15e-06
+  }
+ }
+}

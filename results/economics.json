@@ -1,0 +1,272 @@
+{
+ "schema": "yardstick-economics/1",
+ "from": [
+  "telegraph 2026-12-02T17:47:00.794Z",
+  "nemotron 2026-12-02T17:41:22.129Z"
+ ],
+ "prices": {
+  "source": "https://openrouter.ai/api/v1/models",
+  "fetchedAt": "2026-12-05T17:51:54Z",
+  "note": "Public list prices for hosted Nemotron. Our runs used NVIDIA's free developer tier, so these are what the same tokens would cost at list price, not what we paid.",
+  "map": {
+   "nvidia/nemotron-3.5-lightning-30b-a3b": "nvidia/nemotron-3.5-lightning",
+   "nvidia/nemotron-3-ultra-550b-a55b": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "prices": {
+   "nvidia/nemotron-3.5-lightning": {
+    "promptUsdPerToken": 6e-8,
+    "completionUsdPerToken": 1.6e-7
+   },
+   "nvidia/nemotron-3-ultra-550b-a55b": {
+    "promptUsdPerToken": 5e-7,
+    "completionUsdPerToken": 0.00000215
+   }
+  }
+ },
+ "models": [
+  {
+   "provider": "nemotron-small",
+   "who": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "n": 24,
+   "prompt": 2885,
+   "completion": 14663,
+   "listUsd": 0.00251918,
+   "wastedUsd": 0.00251918,
+   "perTaskUsd": 0.00010496583333333334
+  },
+  {
+   "provider": "nemotron-large",
+   "who": "nvidia/nemotron-3-ultra-550b-a55b",
+   "n": 24,
+   "prompt": 2774,
+   "completion": 4810,
+   "listUsd": 0.011728500000000001,
+   "wastedUsd": 0.005472,
+   "perTaskUsd": 0.0004886875000000001
+  }
+ ],
+ "policies": [
+  {
+   "label": "Telegraph rank 1 only",
+   "id": "telegraph-r1",
+   "all": {
+    "n": 24,
+    "fulfilled": 8,
+    "acceptedWrong": 3,
+    "telegraphUsd": 0.22000000000000006,
+    "modelUsd": 0,
+    "totalUsd": 0.22000000000000006,
+    "perFulfilled": 0.027500000000000007,
+    "latencyP50Ms": 5320,
+    "telegraphAsks": 24
+   },
+   "live": {
+    "n": 16,
+    "fulfilled": 5,
+    "acceptedWrong": 3,
+    "telegraphUsd": 0.13999999999999999,
+    "modelUsd": 0,
+    "totalUsd": 0.13999999999999999,
+    "perFulfilled": 0.027999999999999997,
+    "latencyP50Ms": 3049,
+    "telegraphAsks": 16
+   },
+   "static": {
+    "n": 8,
+    "fulfilled": 3,
+    "acceptedWrong": 0,
+    "telegraphUsd": 0.08,
+    "modelUsd": 0,
+    "totalUsd": 0.08,
+    "perFulfilled": 0.02666666666666667,
+    "latencyP50Ms": 27085,
+    "telegraphAsks": 8
+   }
+  },
+  {
+   "label": "Telegraph routed (ranks 1-3 + check)",
+   "id": "telegraph-routed",
+   "all": {
+    "n": 24,
+    "fulfilled": 20,
+    "acceptedWrong": 3,
+    "telegraphUsd": 0.3700000000000001,
+    "modelUsd": 0,
+    "totalUsd": 0.3700000000000001,
+    "perFulfilled": 0.018500000000000006,
+    "latencyP50Ms": 10913,
+    "telegraphAsks": 24
+   },
+   "live": {
+    "n": 16,
+    "fulfilled": 13,
+    "acceptedWrong": 3,
+    "telegraphUsd": 0.22999999999999995,
+    "modelUsd": 0,
+    "totalUsd": 0.22999999999999995,
+    "perFulfilled": 0.017692307692307688,
+    "latencyP50Ms": 6015,
+    "telegraphAsks": 16
+   },
+   "static": {
+    "n": 8,
+    "fulfilled": 7,
+    "acceptedWrong": 0,
+    "telegraphUsd": 0.14,
+    "modelUsd": 0,
+    "totalUsd": 0.14,
+    "perFulfilled": 0.02,
+    "latencyP50Ms": 40515,
+    "telegraphAsks": 8
+   }
+  },
+  {
+   "label": "Nemotron Lightning alone",
+   "id": "nemotron-small",
+   "all": {
+    "n": 24,
+    "fulfilled": 0,
+    "acceptedWrong": 0,
+    "telegraphUsd": 0,
+    "modelUsd": 0.0025191800000000006,
+    "totalUsd": 0.0025191800000000006,
+    "perFulfilled": null,
+    "latencyP50Ms": 3649,
+    "telegraphAsks": 0
+   },
+   "live": {
+    "n": 16,
+    "fulfilled": 0,
+    "acceptedWrong": 0,
+    "telegraphUsd": 0,
+    "modelUsd": 0.0013381399999999998,
+    "totalUsd": 0.0013381399999999998,
+    "perFulfilled": null,
+    "latencyP50Ms": 3306,
+    "telegraphAsks": 0
+   },
+   "static": {
+    "n": 8,
+    "fulfilled": 0,
+    "acceptedWrong": 0,
+    "telegraphUsd": 0,
+    "modelUsd": 0.00118104,
+    "totalUsd": 0.00118104,
+    "perFulfilled": null,
+    "latencyP50Ms": 6198,
+    "telegraphAsks": 0
+   }
+  },
+  {
+   "label": "Nemotron Ultra alone",
+   "id": "nemotron-large",
+   "all": {
+    "n": 24,
+    "fulfilled": 6,
+    "acceptedWrong": 0,
+    "telegraphUsd": 0,
+    "modelUsd": 0.011728500000000001,
+    "totalUsd": 0.011728500000000001,
+    "perFulfilled": 0.0019547500000000003,
+    "latencyP50Ms": 3660,
+    "telegraphAsks": 0
+   },
+   "live": {
+    "n": 16,
+    "fulfilled": 0,
+    "acceptedWrong": 0,
+    "telegraphUsd": 0,
+    "modelUsd": 0.004810900000000001,
+    "totalUsd": 0.004810900000000001,
+    "perFulfilled": null,
+    "latencyP50Ms": 3216,
+    "telegraphAsks": 0
+   },
+   "static": {
+    "n": 8,
+    "fulfilled": 6,
+    "acceptedWrong": 0,
+    "telegraphUsd": 0,
+    "modelUsd": 0.006917600000000001,
+    "totalUsd": 0.006917600000000001,
+    "perFulfilled": 0.0011529333333333335,
+    "latencyP50Ms": 8989,
+    "telegraphAsks": 0
+   }
+  },
+  {
+   "label": "Lightning first, Telegraph routed if it declines",
+   "id": "lightning-first",
+   "all": {
+    "n": 24,
+    "fulfilled": 20,
+    "acceptedWrong": 3,
+    "telegraphUsd": 0.3700000000000001,
+    "modelUsd": 0.0025191800000000006,
+    "totalUsd": 0.3725191800000001,
+    "perFulfilled": 0.018625959000000004,
+    "latencyP50Ms": 14589,
+    "telegraphAsks": 24
+   },
+   "live": {
+    "n": 16,
+    "fulfilled": 13,
+    "acceptedWrong": 3,
+    "telegraphUsd": 0.22999999999999995,
+    "modelUsd": 0.0013381399999999998,
+    "totalUsd": 0.23133813999999994,
+    "perFulfilled": 0.017795241538461536,
+    "latencyP50Ms": 9177,
+    "telegraphAsks": 16
+   },
+   "static": {
+    "n": 8,
+    "fulfilled": 7,
+    "acceptedWrong": 0,
+    "telegraphUsd": 0.14,
+    "modelUsd": 0.00118104,
+    "totalUsd": 0.14118104,
+    "perFulfilled": 0.02016872,
+    "latencyP50Ms": 48636,
+    "telegraphAsks": 8
+   }
+  },
+  {
+   "label": "Ultra first, Telegraph routed if it declines",
+   "id": "ultra-first",
+   "all": {
+    "n": 24,
+    "fulfilled": 20,
+    "acceptedWrong": 3,
+    "telegraphUsd": 0.2700000000000001,
+    "modelUsd": 0.011728500000000001,
+    "totalUsd": 0.28172850000000005,
+    "perFulfilled": 0.014086425000000003,
+    "latencyP50Ms": 10555,
+    "telegraphAsks": 18
+   },
+   "live": {
+    "n": 16,
+    "fulfilled": 13,
+    "acceptedWrong": 3,
+    "telegraphUsd": 0.22999999999999995,
+    "modelUsd": 0.004810900000000001,
+    "totalUsd": 0.23481089999999996,
+    "perFulfilled": 0.01806237692307692,
+    "latencyP50Ms": 10317,
+    "telegraphAsks": 16
+   },
+   "static": {
+    "n": 8,
+    "fulfilled": 7,
+    "acceptedWrong": 0,
+    "telegraphUsd": 0.04,
+    "modelUsd": 0.006917600000000001,
+    "totalUsd": 0.046917600000000004,
+    "perFulfilled": 0.006702514285714286,
+    "latencyP50Ms": 12517,
+    "telegraphAsks": 2
+   }
+  }
+ ]
+}

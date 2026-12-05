@@ -4,7 +4,7 @@ Walkthrough video: https://youtu.be/G7sYuBn99mM
 
 Measures intelligence providers on real business tasks. For each answer it records whether the answer is usable, whether it is correct against ground truth read at run time, how long it took, and what it cost. The headline number is **cost per fulfilled task**: total spend divided by the answers that were both usable and correct. It also shows where NVIDIA Nemotron with no tools matches Telegraph and where it can't.
 
-Telegraph commercial use case #22 (NVIDIA: Enterprise AI Performance & Economics Intelligence).
+Telegraph commercial use cases #22 (NVIDIA: Enterprise AI Performance & Economics Intelligence) and #24 (GPU Infrastructure & Inference Economics Intelligence, see [Inference economics](#inference-economics)).
 
 ## Results (single run, 2026-12-02 17:34–17:58 UTC)
 
@@ -62,6 +62,23 @@ CRYPTO_PRICE_USD shows 2/4 because SOL and BNB had **no truth**: CoinGecko answe
 
 Full hashes are in `results/scorecard.json`. Disclosure: miner 6186 (Plumb) is ours. Its CVE answers had the right score but failed the check because `cve_id` came back null.
 
+## Inference economics
+
+The scorecard above prices Nemotron at $0 because we used NVIDIA's free tier. `npm run economics` re-prices the tokens each Nemotron answer actually used at public list prices (OpenRouter, fetched 2026-12-05, snapshot in [`data/model-prices.json`](data/model-prices.json)) and replays routing policies over the recorded answers. Nothing is asked again. Full output: [`results/economics.md`](results/economics.md).
+
+| Policy | Fulfilled | Telegraph | Model (list price) | Cost per fulfilled task |
+|---|---|---|---|---|
+| Telegraph routed (ranks 1-3 + check) | 20/24 | $0.370 | $0 | $0.0185 |
+| Nemotron Ultra alone | 6/24 | $0 | $0.0117 | $0.0020 |
+| Nemotron Lightning alone | 0/24 | $0 | $0.0025 | n/a |
+| Lightning first, Telegraph if it declines | 20/24 | $0.370 | $0.0025 | $0.0186 |
+| **Ultra first, Telegraph if it declines** | **20/24** | **$0.270** | **$0.0117** | **$0.0141** |
+
+- Asking Ultra first and buying from Telegraph only when it declines kept all 20 fulfilled tasks and cut cost per fulfilled task by 24% ($0.0185 to $0.0141). Ultra answered 6 static facts (CVE scores, known sanctioned entities) for about a tenth of a cent each, so those Telegraph asks weren't needed.
+- Lightning answered nothing. Its 14,663 completion tokens (mostly reasoning) were pure overhead: $0.0025 at list price, small but never useful.
+- On live facts no model answer was usable, so the live cost is Telegraph's: $0.0177 per fulfilled task routed.
+- The saving relies on Ultra declining rather than guessing. In this run it gave no wrong usable answer; a model that guesses would need the same check Telegraph answers get, or the saving becomes accepted errors.
+
 ## Method
 
 **Tasks** (`src/tasks.ts`). Each task is a question with ground truth that can be read free, at run time, from a public source:
@@ -104,6 +121,7 @@ npx tsx src/cli.ts once                    # paid: truth, ranks 1-3 per task, tr
 npx tsx src/cli.ts schedule --every 6      # continuous reassessment; stops when the cap refuses asks
 npx tsx src/cli.ts fill-static runs/<ts>   # retry static truths (CVE, OFAC) and signal lookups that failed on our side
 npx tsx src/cli.ts score runs/<ts>         # combine telegraph.json + nemotron.json into scorecard.{json,md}
+npm run economics                          # free: model tokens at list price + routing replay -> results/economics.{md,json}
 ```
 
 The signer key is read from `RECKON_SIGNER_KEY` or `../.secrets/reckon-signer.env`, held in memory, and never printed. Nemotron baseline: `npx tsx src/cli.ts vm-tasks`, copy `vm/nemotron.mjs` and `vm/tasks.json` to a host with `NVIDIA_API_KEY`, run `node nemotron.mjs tasks.json nemotron.json`, then copy `nemotron.json` back into the run folder.
@@ -115,4 +133,4 @@ The signer key is read from `RECKON_SIGNER_KEY` or `../.secrets/reckon-signer.en
 - **The run was split.** Our local network dropped mid-run, so 4 tasks (NVIDIA sanctions, three supply tasks) never reached a miner and were re-asked 22 minutes later. That pass was merged in (`telegraph.json` → `merged`). The sanctions-NVIDIA truth (OFAC download failed) and 2 signal records were fetched again after the run with `fill-static`. Both are static or permanent records.
 - **Ground truth has its own limits.** Weather truth is gridded model output at the city centre. All three Tokyo miners said 13 °C from the METAR at Haneda (17 km away), against our band of 7.8–12.7 °C. They are scored wrong by our stated rule, but that is as likely our truth source's error as theirs. The FX truths are daily reference rates. Gas is volatile, so its band is wide (±50%).
 - **Kiosk's check is strict.** A correct CVSS score with a null `cve_id` counts as unusable (7 answers from miners 6186 and 5021). With that rule relaxed, rank 1 would gain 4 CVE tasks and rank 3 would gain 3.
-- **NVIDIA cost is $0** only because we used the free developer tier. A paid or self-hosted NIM has a real per-token or per-GPU cost, which we did not measure. The models had no tools. Nemotron with a retrieval tool (for example, with Telegraph as the tool, as in Conduit) is a different provider and was not tested here.
+- **NVIDIA cost is $0** only because we used the free developer tier. A paid or self-hosted NIM has a real per-token or per-GPU cost, which we did not measure (see [Inference economics](#inference-economics) for list-price token costs; GPU hours for self-hosting are still not modelled). The models had no tools. Nemotron with a retrieval tool (for example, with Telegraph as the tool, as in Conduit) is a different provider and was not tested here.
